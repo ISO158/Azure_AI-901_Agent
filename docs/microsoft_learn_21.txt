@@ -1,0 +1,463 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que Ã© Azure Document Intelligence nas Ferramentas de Foundry?
+
+Azure Document Intelligence in Foundry Tools Ã© um serviÃ§o de
+
+baseado em nuvem que vocÃª pode usar para criar soluÃ§Ãµes inteligentes de processamento de documentos. Grandes quantidades de dados, abrangendo vÃ¡rios tipos de dados, sÃ£o armazenadas em formulÃ¡rios e documentos. VocÃª pode usar Azure Document Intelligence para gerenciar efetivamente a velocidade com que os dados sÃ£o coletados e processados. Azure Document Intelligence Ã© fundamental para operaÃ§Ãµes aprimoradas, decisÃµes controladas por dados informadas e inovaÃ§Ã£o esclarecida. Para obter informaÃ§Ãµes sobre o acesso Ã  regiÃ£o, consulte
+
+a disponibilidade do produto por regiÃ£o
+
+A API REST do Document Intelligence v2.1
+
+A API REST do Document Intelligence 2022-08-31 v3.0
+
+Para evitar interrupÃ§Ãµes na produÃ§Ã£o, use
+
+Azure Document Intelligence 2024-11-30 v4.0
+
+para todo o novo desenvolvimento e migre cargas de trabalho existentes para
+
+Azure Document Intelligence 2024-11-30 v4.0
+
+antes dessas datas de desativaÃ§Ã£o. Para obter mais informaÃ§Ãµes, consulte o
+
+guia de migraÃ§Ã£o do Document Intelligence
+
+Azure Document Intelligence in Foundry Tools Ã© um serviÃ§o de
+
+baseado em nuvem que vocÃª pode usar para criar soluÃ§Ãµes inteligentes de processamento de documentos. Grandes quantidades de dados, abrangendo vÃ¡rios tipos de dados, sÃ£o armazenadas em formulÃ¡rios e documentos. VocÃª pode usar Azure Document Intelligence para gerenciar efetivamente a velocidade com que os dados sÃ£o coletados e processados. Azure Document Intelligence Ã© fundamental para operaÃ§Ãµes aprimoradas, decisÃµes controladas por dados informadas e inovaÃ§Ã£o esclarecida. Para obter informaÃ§Ãµes sobre o acesso Ã  regiÃ£o, consulte
+
+a disponibilidade do produto por regiÃ£o
+
+Modelos de anÃ¡lise de documento
+
+Como parte de Azure recursos de CompreensÃ£o de ConteÃºdo, o Azure Document Intelligence fornece alta precisÃ£o e extraÃ§Ã£o determinÃ­stica confiÃ¡vel de documentos estruturados.
+
+Content Understanding tambÃ©m oferece analisadores baseados em LLM para conteÃºdo complexo, nÃ£o estruturado e multimodal.
+
+Juntos, eles facilitam a preparaÃ§Ã£o de dados para agentes inteligentes e aplicativos que podem ler, analisar e responder a conteÃºdo do mundo real com precisÃ£o e velocidade.
+
+Para comparar os dois serviÃ§os e determinar qual melhor se ajusta ao seu cenÃ¡rio, consulte
+
+Conseque a ferramenta de IA de Azure correta para processamento de documentos
+
+Modelos de anÃ¡lise de documentos
+
+Os modelos de anÃ¡lise de documentos (extraÃ§Ã£o geral) permitem a extraÃ§Ã£o de texto de formulÃ¡rios e documentos e retornam conteÃºdo estruturado pronto para negÃ³cios para a aÃ§Ã£o, o uso ou o desenvolvimento da sua organizaÃ§Ã£o.
+
+Extraia texto impresso e manuscrito.
+
+Extraia texto, tabelas e estrutura de documentos.
+
+Extraia texto impresso e manuscrito.
+
+Extraia texto, tabelas e estrutura de documentos.
+
+Extraia texto, estrutura e pares chave-valor.
+
+VocÃª pode usar modelos predefinidos para adicionar processamento inteligente de documentos a seus aplicativos e fluxos sem precisar treinar e criar seus prÃ³prios modelos.
+
+ServiÃ§os financeiros e jurÃ­dicos
+
+Extraia dados e detalhes da conta de extratos bancÃ¡rios.
+
+Extraia informaÃ§Ãµes relevantes de verificaÃ§Ãµes.
+
+Extraia os detalhes do acordo e das partes.
+
+Extraia informaÃ§Ãµes do cartÃ£o de pagamento.
+
+Extraia os detalhes do cliente e do fornecedor.
+
+Extraia detalhes da transaÃ§Ã£o de vendas.
+
+Extraia de qualquer formulÃ¡rio fiscal dos EUA compatÃ­vel.
+
+Extrair detalhes de compensaÃ§Ã£o tributÃ¡veis.
+
+Extraia detalhes da variaÃ§Ã£o 1098.
+
+Extraia detalhes da variaÃ§Ã£o 1099.
+
+Extraia os detalhes da variaÃ§Ã£o 1040.
+
+Extraia os detalhes da solicitaÃ§Ã£o de emprÃ©stimo.
+
+Extraia informaÃ§Ãµes da avaliaÃ§Ã£o.
+
+Extraia informaÃ§Ãµes da verificaÃ§Ã£o de vÃ­nculo empregatÃ­cio.
+
+Extraia detalhes de remessa de emprÃ©stimo.
+
+InformaÃ§Ãµes sobre hipoteca dos EUA
+
+Extraia as condiÃ§Ãµes finais do emprÃ©stimo.
+
+Extraia os detalhes da cobertura do seguro.
+
+Extraia os detalhes da verificaÃ§Ã£o.
+
+Extraia informaÃ§Ãµes da certidÃ£o de casamento.
+
+Extraia os detalhes do cliente e do fornecedor.
+
+Extraia detalhes da transaÃ§Ã£o de vendas.
+
+Extraia detalhes de identificaÃ§Ã£o e verificaÃ§Ã£o.
+
+Extraia detalhes do seguro de saÃºde.
+
+Extraia informaÃ§Ãµes de contato comercial.
+
+Extraia os detalhes do acordo e das partes.
+
+Extrair detalhes de compensaÃ§Ã£o tributÃ¡veis.
+
+Extraia detalhes da variaÃ§Ã£o 1098.
+
+Os modelos personalizados sÃ£o treinados usando seus conjuntos de dados rotulados para extrair dados distintos de formulÃ¡rios e documentos especÃ­ficos para seus casos de uso. VocÃª pode combinar modelos personalizados autÃ´nomos para criar modelos compostos.
+
+Modelos de extraÃ§Ã£o de campos em documentos
+
+âï¸ Os modelos de extraÃ§Ã£o de campo de documento sÃ£o treinados para extrair campos rotulados de documentos.
+
+Extraia dados de documentos de tipo misto.
+
+Extraia dados de layouts estÃ¡ticos.
+
+Extraia dados usando uma coleÃ§Ã£o de modelos.
+
+Modelos de classificaÃ§Ã£o personalizados
+
+âï¸ Classificadores personalizados identificam tipos de documento antes de invocar um modelo de extraÃ§Ã£o.
+
+Identifique os tipos de documento designados (classes) antes de invocar um modelo de extraÃ§Ã£o.
+
+O Document Intelligence retorna valores de campo extraÃ­dos em tipos de dados bem definidos. Cada campo na resposta de extraÃ§Ã£o carrega um tipo de valor, como
+
+, que determina como o texto bruto Ã© normalizado e exibido na resposta da API.
+
+: para modelos predefinidos como
+
+, os esquemas de campo sÃ£o definidos e mantidos por Microsoft. Os campos comuns sÃ£o mapeados para tipos especÃ­ficos, por exemplo,
+
+, portanto, a normalizaÃ§Ã£o ocorre automaticamente sem nenhuma configuraÃ§Ã£o.
+
+: ao treinar um modelo de extraÃ§Ã£o personalizado, vocÃª define o esquema de campo. Para cada campo rotulado, vocÃª atribui explicitamente um tipo (
+
+). Em seguida, o modelo usa essa definiÃ§Ã£o de tipo para normalizar automaticamente os valores extraÃ­dos durante a inferÃªncia.
+
+Para obter a referÃªncia completa do esquema de campo, consulte
+
+Document Intelligence supported schema
+
+O Document Intelligence dÃ¡ suporte a recursos opcionais que vocÃª pode habilitar ou desabilitar dependendo do cenÃ¡rio de extraÃ§Ã£o de documentos:
+
+Read model support for searchable PDF
+
+prebuilt-healthInsuranceCard.us
+
+prebuilt-marriageCertificate.us
+
+prebuilt-mortgage.us.closingDisclosure
+
+* â Os recursos Premium incorrem em custos extras
+
+Modelos e opÃ§Ãµes de desenvolvimento
+
+Use o Document Intelligence para automatizar o processamento de documentos em aplicativos e fluxos de trabalho, aprimorar estratÃ©gias controladas por dados e enriquecer recursos de pesquisa de documentos. Use os links na tabela para saber mais sobre cada modelo e procurar opÃ§Ãµes de desenvolvimento.
+
+â Extrair texto de documentos.
+
+â Digitalizando qualquer documento
+
+< Processando anotaÃ§Ãµes manuscritas antes da traduÃ§Ã£o
+
+â Extraia informaÃ§Ãµes de texto e layout de documentos.
+
+â IndexaÃ§Ã£o e recuperaÃ§Ã£o de documentos por estrutura
+
+< AnÃ¡lise de relatÃ³rio financeiro e mÃ©dico
+
+Documento geral (obsoleto em 2023-10-31-preview)
+
+â Extraia texto, layout e pares de chave/valor de documentos.
+
+â ExtraÃ§Ã£o de par chave/valor
+
+â Processamento de formulÃ¡rios
+
+â Coleta e anÃ¡lise de dados da pesquisa
+
+â Extraia informaÃ§Ãµes importantes de faturas.
+
+â Processamento de contas a pagar
+
+< Registro e relatÃ³rio de impostos automatizados
+
+â Extraia informaÃ§Ãµes importantes de recibos.
+
+â O modelo de recibo v3.0 dÃ¡ suporte ao processamento de recibos de hotel de pÃ¡gina Ãºnica.
+
+de dados de comportamento do consumidor< Programa de fidelidade do cliente
+
+mercadorias< Registro e relatÃ³rio de impostos automatizados
+
+â Extraia informaÃ§Ãµes importantes de passaportes e cartÃµes de identificaÃ§Ã£o.
+
+â Extraia endosso, restriÃ§Ãµes e classificaÃ§Ãµes de veÃ­culos das carteiras de motorista dos EUA.
+
+â Conformidade com as diretrizes de serviÃ§os financeiros de ConheÃ§a Seu Cliente (KYC)
+
+â Gerenciamento de contas mÃ©dicas
+
+â Postos de controle e portais de identidade
+
+â Extraia informaÃ§Ãµes importantes de verificaÃ§Ãµes.
+
+â Gerenciamento automatizado de credores
+
+â Extrai informaÃ§Ãµes importantes de holerites.
+
+detalhada da folha de pagamento dos funcionÃ¡rios< DetecÃ§Ã£o de fraudes para o emprego
+
+< Processamento tributÃ¡rio automatizado
+
+â Extraia informaÃ§Ãµes importantes de extratos bancÃ¡rios.
+
+â Casos de uso de processamento de impostos
+
+â Gerenciamento automatizado de contabilidade
+
+â Gerenciamento de crÃ©dito e dÃ©bito
+
+â Processamento da documentaÃ§Ã£o de emprÃ©stimo
+
+prebuilt-healthInsuranceCard.us
+
+â Extraia informaÃ§Ãµes importantes de cartÃµes de seguro de saÃºde dos EUA.
+
+â VerificaÃ§Ã£o de cobertura e elegibilidade
+
+â AnÃ¡lises baseadas em valor
+
+â Extraia os detalhes do acordo contratual e das partes.
+
+â Extraia os detalhes do contrato e das partes envolvidas.
+
+Modelo de certificado de casamento
+
+prebuilt-marriageCertificate.us
+
+â Extraia os detalhes do contrato e das partes envolvidas.
+
+FormulÃ¡rio de hipoteca 1003 dos EUA
+
+â Extraia informaÃ§Ãµes importantes de 1003 pedidos de emprÃ©stimo.
+
+Requisitos de documentaÃ§Ã£o de Fannie Mae e Freddie Mac
+
+FormulÃ¡rio de hipoteca 1004 dos EUA
+
+â Extraia informaÃ§Ãµes importantes de 1004 avaliaÃ§Ãµes.
+
+â Requisitos de documentaÃ§Ã£o de Fannie Mae e Freddie Mac
+
+â RelatÃ³rio de avaliaÃ§Ã£o residencial uniforme para ajudar o credor/cliente com o valor de mercado da propriedade em questÃ£o
+
+FormulÃ¡rio de hipoteca 1005 dos EUA
+
+â Extrai informaÃ§Ãµes importantes da validaÃ§Ã£o de emprego do 1005.
+
+de documentaÃ§Ã£o de Fannie Mae e Freddie Mac â VerificaÃ§Ã£o do documento de emprego para determinar a qualificaÃ§Ã£o como um potencial mortgagor
+
+FormulÃ¡rio de hipoteca 1008 dos EUA
+
+â Extrai informaÃ§Ãµes importantes do Uniform Underwriting and Transmittal Summary.
+
+. Processamento de anÃ¡lise de crÃ©dito do emprÃ©stimo usando dados resumidos
+
+FormulÃ¡rio de divulgaÃ§Ã£o de hipotecas dos EUA
+
+prebuilt-mortgage.us.closingDisclosure
+
+â Extrai informaÃ§Ãµes importantes do Uniform Underwriting and Transmittal Summary.
+
+Requisitos de detalhes finais do emprÃ©stimo hipotecÃ¡rio
+
+Extraia informaÃ§Ãµes importantes dos formulÃ¡rios fiscais do IRS US W2 (anos 2018-2021).
+
+â Gerenciamento automatizado de documentos fiscais
+
+â Processamento de solicitaÃ§Ã£o de hipoteca
+
+FormulÃ¡rios de impostos dos EUA 1098 (e variaÃ§Ãµes)
+
+Extraia informaÃ§Ãµes importantes de variaÃ§Ãµes de formulÃ¡rios 1098.
+
+FormulÃ¡rios de impostos dos EUA 1099 (e variaÃ§Ãµes)
+
+Extraia informaÃ§Ãµes das variaÃ§Ãµes do formulÃ¡rio 1099.
+
+FormulÃ¡rios de impostos dos EUA 1040 (e variaÃ§Ãµes)
+
+Extrai informaÃ§Ãµes de variaÃ§Ãµes do formulÃ¡rio 1040.
+
+FormulÃ¡rios fiscais unificados dos EUA
+
+Extraia informaÃ§Ãµes de qualquer um dos formulÃ¡rios fiscais dos EUA suportados.
+
+â Extraia informaÃ§Ãµes importantes de cartÃµes de visita.
+
+LideranÃ§a de vendas e gerenciamento de marketing
+
+VisÃ£o geral do modelo personalizado
+
+Extraia informaÃ§Ãµes de formulÃ¡rios e documentos em dados estruturados com base em um modelo criado a partir de um conjunto de conjuntos de documentos de treinamento representativos.
+
+Extraia dados distintos de formulÃ¡rios e documentos especÃ­ficos para sua empresa e casos de uso.
+
+Retornar aos tipos de modelo personalizados
+
+Para treinar um modelo neural personalizado, defina a
+
+. Para obter mais informaÃ§Ãµes, consulte
+
+Treinamento de um modelo neural
+
+Extraia dados rotulados de documentos estruturados (pesquisas, questionÃ¡rios), semiestruturados (faturas, pedidos de compra) e documentos nÃ£o estruturados (contratos, cartas).
+
+Extraia dados de texto, caixas de seleÃ§Ã£o e campos tabulares de documentos estruturados e nÃ£o estruturados.
+
+Retornar aos tipos de modelo personalizados
+
+Para treinar um modelo de um modelo personalizado, defina a propriedade
+
+. Para obter mais informaÃ§Ãµes, consulte
+
+Treinamento de um modelo de template
+
+Extraia valores e campos rotulados de documentos estruturados e semiestruturados.
+
+Extraia dados importantes de documentos altamente estruturados com modelos visuais definidos ou layouts visuais e formulÃ¡rios comuns.
+
+Retornar aos tipos de modelo personalizados
+
+Modelos personalizados compostos
+
+Um modelo composto Ã© criado usando uma coleÃ§Ã£o de modelos personalizados e atribuindo-os a um Ãºnico modelo criado a partir de seus tipos de formulÃ¡rio.
+
+Ãtil quando vocÃª treina vÃ¡rios modelos e deseja agrupÃ¡-los para analisar tipos de formulÃ¡rio semelhantes, como pedidos de compra
+
+Retornar aos tipos de modelo personalizados
+
+Modelo de classificaÃ§Ã£o personalizada
+
+Modelo de classificaÃ§Ã£o composta
+
+Modelos de classificaÃ§Ã£o personalizados combinam recursos de layout e idioma para detectar, identificar e classificar documentos em um arquivo de entrada.
+
+â Um pacote de solicitaÃ§Ã£o de emprÃ©stimo que contÃ©m formulÃ¡rios de solicitaÃ§Ã£o, boletos de pagamento e extratos bancÃ¡rios
+
+â Uma coleÃ§Ã£o de faturas digitalizadas
+
+Retornar aos tipos de modelo personalizados
+
+O Azure Document Intelligence Ã© um conjunto de
+
+baseado na nuvem que permite aos desenvolvedores criar soluÃ§Ãµes inteligentes de processamento de documentos. Azure Document Intelligence aplica o OCR (reconhecimento Ã³ptico de caracteres) com base no aprendizado de mÃ¡quina, juntamente com tecnologias de compreensÃ£o de documentos para extrair texto, tabelas, estrutura e pares chave/valor de documentos. VocÃª tambÃ©m pode rotular e treinar modelos personalizados para automatizar a extraÃ§Ã£o de dados de documentos estruturados, semiestruturados e nÃ£o estruturados. Para saber mais sobre cada modelo, consulte os artigos de conceitos.
+
+Modelo de anÃ¡lise de documento
+
+Modelo de documento de identidade (ID)
+
+Modelos e opÃ§Ãµes de desenvolvimento do Document Intelligence
+
+Para obter uma experiÃªncia aprimorada e qualidade avanÃ§ada do modelo, experimente o
+
+O Studio dÃ¡ suporte a qualquer modelo treinado com dados rotulados v2.1.
+
+Para obter mais informaÃ§Ãµes sobre como migrar da v2.1 para a v4.0, consulte o
+
+guia de migraÃ§Ã£o do Document Intelligence
+
+) chega ao fim do suporte em 30 de marÃ§o de 2029. Migre cargas de trabalho v3.0 para v4.0 antes dessa data.
+
+Para saber mais sobre cada modelo e procurar as referÃªncias de API, use os links na tabela a seguir.
+
+ExtraÃ§Ã£o e anÃ¡lise de texto, marcas de seleÃ§Ã£o, tabelas, e coordenadas de caixa delimitadora, a partir de formulÃ¡rios e documentos
+
+Ferramenta de rotulagem do Document Intelligence
+
+ContÃªiner Docker do Document Intelligence
+
+ExtraÃ§Ã£o e anÃ¡lise de dados de formulÃ¡rios e documentos especÃ­ficos a dados comerciais distintos e casos de uso
+
+Ferramenta de rotulagem da Document Intelligence
+
+Ferramenta de rotulagem de amostras
+
+ContÃªiner Docker do Document Intelligence
+
+Processamento automatizado de dados e extraÃ§Ã£o de informaÃ§Ãµes importantes de faturas de vendas
+
+Ferramenta de rotulagem do Document Intelligence
+
+ContÃªiner Docker do Document Intelligence
+
+Processamento automatizado de dados e extraÃ§Ã£o de informaÃ§Ãµes importantes de recibos de vendas.
+
+Ferramenta de rotulagem do Document Intelligence
+
+ContÃªiner Docker do Document Intelligence
+
+Modelo de documento de identidade (ID)
+
+Processamento automatizado de dados e extraÃ§Ã£o de informaÃ§Ãµes-chave de carteiras de motorista e passaportes internacionais dos EUA
+
+Ferramenta de rotulagem do Document Intelligence
+
+ContÃªiner Docker do Document Intelligence
+
+Processamento automatizado de dados e extraÃ§Ã£o de informaÃ§Ãµes importantes de cartÃµes de visita
+
+Ferramenta de rotulagem do Document Intelligence
+
+ContÃªiner Docker do Document Intelligence
+
+Privacidade e seguranÃ§a de dados
+
+Assim como acontece com todas as Ferramentas do Foundry, os desenvolvedores que usam o Document Intelligence devem estar cientes das polÃ­ticas de Microsoft nos dados do cliente. Para obter mais informaÃ§Ãµes, consulte
+
+Dados, privacidade e seguranÃ§a para o Document Intelligence
+
+Suporte e descontinuaÃ§Ã£o de versÃµes
+
+A tabela a seguir resume o suporte Ã  versÃ£o da API do Document Intelligence:
+
+Para evitar interrupÃ§Ãµes na produÃ§Ã£o, migre para v4.0 antes das datas de desativaÃ§Ã£o acima. Para obter diretrizes de migraÃ§Ã£o, consulte o
+
+guia de migraÃ§Ã£o do Document Intelligence
+
+Escolha um modelo do Document Intelligence
+
+Processe seus prÃ³prios formulÃ¡rios e documentos com o
+
+inÃ­cio rÃ¡pido do Document Intelligence
+
+e crie um aplicativo de processamento de documentos na linguagem de desenvolvimento de sua escolha.
+
+Processe seus prÃ³prios formulÃ¡rios e documentos com a
+
+ferramenta de rotulagem de exemplo do Document Intelligence
+
+inÃ­cio rÃ¡pido do Document Intelligence
+
+e crie um aplicativo de processamento de documentos na linguagem de desenvolvimento de sua escolha.
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

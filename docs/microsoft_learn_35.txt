@@ -1,0 +1,223 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que Ã© a SeguranÃ§a de ConteÃºdo de IA do Azure?
+
+A IA do Azure Content Safety Ã© um serviÃ§o de IA que detecta conteÃºdo prejudicial gerado por usuÃ¡rios e por IA em aplicativos e serviÃ§os. A SeguranÃ§a de ConteÃºdo de IA do Azure inclui APIs de texto e imagem que permitem detectar material prejudicial. O Content Safety Studio interativo permite que vocÃª visualize, explore e experimente cÃ³digos de exemplo para detectar conteÃºdo prejudicial em diferentes modalidades.
+
+Insira software de filtragem de conteÃºdo em seu aplicativo para obedecer a regulamentos ou manter o ambiente pretendido para seus usuÃ¡rios.
+
+Para usar a SeguranÃ§a de ConteÃºdo de IA do Azure, vocÃª precisa:
+
+Um recurso de SeguranÃ§a de ConteÃºdo criado em uma
+
+Esta documentaÃ§Ã£o contÃ©m os seguintes tipos de artigos:
+
+fornecem explicaÃ§Ãµes detalhadas sobre a funcionalidade e os recursos do serviÃ§o.
+
+sÃ£o instruÃ§Ãµes de introduÃ§Ã£o que orientam sobre como fazer solicitaÃ§Ãµes ao serviÃ§o.
+
+contÃªm instruÃ§Ãµes de uso do serviÃ§o de maneiras mais especÃ­ficas ou personalizadas.
+
+Recursos de moderaÃ§Ã£o de conteÃºdo
+
+A SeguranÃ§a de ConteÃºdo fornece vÃ¡rias APIs para diferentes necessidades de moderaÃ§Ã£o:
+
+SeguranÃ§a da IA ââe proteÃ§Ã£o imediata
+
+Verifica o texto em busca do risco de um ataque de entrada do usuÃ¡rio em um grande modelo de linguagem.
+
+Detecta se as respostas de texto de grandes modelos de linguagem (LLMs) sÃ£o baseadas nos materiais de origem fornecidos pelos usuÃ¡rios.
+
+Conceitos da detecÃ§Ã£o de fundamentaÃ§Ã£o
+
+DetecÃ§Ã£o de texto de material protegido
+
+Examina o texto gerado por IA em busca de conteÃºdos de texto conhecidos (por exemplo, letras de mÃºsicas, artigos, receitas, conteÃºdo Web selecionado).
+
+Conceitos de materiais protegidos
+
+Detecta quando o uso de ferramentas por agentes de IA Ã© desalinhado, nÃ£o intencional ou prematuro no contexto de uma interaÃ§Ã£o do usuÃ¡rio.
+
+Examines o texto quanto a conteÃºdo sexual, violÃªncia, Ã³dio e automutilaÃ§Ã£o com vÃ¡rios nÃ­veis de gravidade.
+
+Analisa imagens para conteÃºdo sexual, violÃªncia, Ã³dio e automutilaÃ§Ã£o com vÃ¡rios nÃ­veis de severidade.
+
+Categorias personalizadas (padrÃ£o) API (versÃ£o prÃ©via)
+
+Permite criar e treinar suas prÃ³prias categorias de conteÃºdo personalizadas e examinar o texto em busca de correspondÃªncias.
+
+Conceitos de categorias personalizadas
+
+API de categorias personalizadas (rÃ¡pida) (versÃ£o prÃ©via)
+
+Permite definir padrÃµes emergentes de conteÃºdo nocivo e verificar texto e imagens para encontrar correspondÃªncias.
+
+Conceitos de categorias personalizadas
+
+Estes sÃ£o alguns cenÃ¡rios nos quais uma equipe ou um desenvolvedor de software precisaria de um software de moderaÃ§Ã£o de conteÃºdo:
+
+SolicitaÃ§Ãµes de usuÃ¡rio enviadas para um serviÃ§o de IA generativa.
+
+ConteÃºdo produzido por modelos de IA generativa.
+
+Marketplaces online que moderam catÃ¡logos de produtos e outros tipos de conteÃºdo gerados pelo usuÃ¡rio.
+
+Empresas de jogos que moderam artefatos de jogos gerados pelo usuÃ¡rio e salas de chat.
+
+Plataformas de mensagens sociais que moderam imagens, textos e vÃ­deos adicionados pelos usuÃ¡rios.
+
+Empresas de mÃ­dia corporativa que implementam moderaÃ§Ã£o de conteÃºdo centralizada para seu conteÃºdo.
+
+Provedores de soluÃ§Ã£o de educaÃ§Ã£o K-12 filtrando conteÃºdo inadequado para alunos e educadores.
+
+VocÃª nÃ£o pode usar o SeguranÃ§a de ConteÃºdo de IA do Azure para detectar imagens ilegais de exploraÃ§Ã£o infantil.
+
+EstÃºdio de SeguranÃ§a de ConteÃºdo
+
+SeguranÃ§a de ConteÃºdo de IA do Azure Studio
+
+Ã© uma ferramenta online projetada para lidar com conteÃºdo potencialmente ofensivo, arriscado ou indesejÃ¡vel usando modelos de ML de moderaÃ§Ã£o de conteÃºdo de ponta. Ele fornece modelos e fluxos de trabalho personalizados, permitindo que os usuÃ¡rios escolham e criem seu prÃ³prio sistema de moderaÃ§Ã£o de conteÃºdo. Os usuÃ¡rios podem carregar seu prÃ³prio conteÃºdo ou experimentÃ¡-lo com o conteÃºdo de exemplo fornecido.
+
+O Content Safety Studio nÃ£o sÃ³ contÃ©m modelos de IA prontos para uso, mas tambÃ©m inclui
+
+listas de bloqueio de termos integradas da Microsoft
+
+para sinalizar palavrÃµes e se manter atualizado com novas tendÃªncias de conteÃºdo. VocÃª tambÃ©m pode carregar suas prÃ³prias listas de bloqueios para aprimorar a cobertura de conteÃºdo prejudicial especÃ­fico ao seu caso de uso.
+
+O Studio tambÃ©m permite configurar um fluxo de
+
+, no qual vocÃª pode monitorar e melhorar continuamente o desempenho de moderaÃ§Ã£o de conteÃºdo. Ele pode ajudÃ¡-lo a atender aos requisitos de conteÃºdo de todos os tipos de setores, como jogos, mÃ­dia, educaÃ§Ã£o, comÃ©rcio eletrÃ´nico e muito mais. As empresas podem conectar facilmente seus serviÃ§os ao Studio e ter seu conteÃºdo moderado em tempo real, seja gerado pelo usuÃ¡rio ou gerado por IA.
+
+Todos esses recursos sÃ£o tratados pelo Studio e seu back-end; os clientes nÃ£o precisam se preocupar com o desenvolvimento de modelos. VocÃª pode integrar seus dados para validaÃ§Ã£o rÃ¡pida e monitorar seus KPIs adequadamente, como mÃ©tricas tÃ©cnicas (latÃªncia, precisÃ£o, recall) ou mÃ©tricas de negÃ³cios (taxa de bloqueio, volume de blocos, proporÃ§Ãµes de categoria, proporÃ§Ãµes de idioma, e muito mais). Com operaÃ§Ãµes e configuraÃ§Ãµes simples, os clientes podem testar soluÃ§Ãµes diferentes rapidamente e encontrar o melhor ajuste, em vez de gastar tempo experimentando modelos personalizados ou fazendo moderaÃ§Ã£o manualmente.
+
+Experimente o EstÃºdio de SeguranÃ§a de ConteÃºdo
+
+Recursos do Content Safety Studio
+
+No Content Safety Studio, os seguintes recursos do IA do Azure Content Safety estÃ£o disponÃ­veis:
+
+: com a ferramenta de moderaÃ§Ã£o de texto, vocÃª pode executar facilmente testes no conteÃºdo de texto. Se vocÃª deseja testar uma Ãºnica frase ou um conjunto de dados inteiro, nossa ferramenta oferece uma interface amigÃ¡vel que permite avaliar os resultados do teste diretamente no portal. VocÃª pode experimentar diferentes nÃ­veis de confidencialidade para configurar seus filtros de conteÃºdo e o gerenciamento de lista de bloqueios, garantindo que seu conteÃºdo seja sempre moderado Ã s suas especificaÃ§Ãµes exatas. AlÃ©m disso, com a capacidade de exportar o cÃ³digo, vocÃª pode implementar a ferramenta diretamente em seu aplicativo, simplificando seu fluxo de trabalho e economizando tempo.
+
+: com a ferramenta de moderaÃ§Ã£o de imagem, vocÃª pode executar testes facilmente em imagens para garantir que elas atendam aos seus padrÃµes de conteÃºdo. Nossa interface amigÃ¡vel permite que vocÃª avalie os resultados do teste diretamente no portal e vocÃª pode experimentar diferentes nÃ­veis de confidencialidade para configurar seus filtros de conteÃºdo. Depois de personalizar suas configuraÃ§Ãµes, vocÃª pode exportar facilmente o cÃ³digo para implementar a ferramenta em seu aplicativo.
+
+: a poderosa pÃ¡gina de monitoramento permite que vocÃª acompanhe facilmente o uso da API de moderaÃ§Ã£o e as tendÃªncias em diferentes modalidades. Com esse recurso, vocÃª pode acessar informaÃ§Ãµes detalhadas de resposta, incluindo distribuiÃ§Ã£o de categoria e gravidade, latÃªncia, erro e detecÃ§Ã£o de lista de bloqueios. Essas informaÃ§Ãµes fornecem uma visÃ£o geral completa do desempenho de moderaÃ§Ã£o de conteÃºdo, permitindo otimizar o fluxo de trabalho e garantir que o conteÃºdo seja sempre moderado Ã s especificaÃ§Ãµes exatas. Com nossa interface amigÃ¡vel, vocÃª pode navegar rapidamente e facilmente na pÃ¡gina de monitoramento para acessar as informaÃ§Ãµes necessÃ¡rias para tomar decisÃµes informadas sobre sua estratÃ©gia de moderaÃ§Ã£o de conteÃºdo. VocÃª tem as ferramentas necessÃ¡rias para manter o desempenho de moderaÃ§Ã£o de conteÃºdo e atingir suas metas de conteÃºdo.
+
+Microsoft Entra ID ou Identidade Gerenciada
+
+Para maior seguranÃ§a, vocÃª pode usar a ID do Microsoft Entra ou a Identidade Gerenciada (MI) para gerenciar o acesso aos seus recursos.
+
+A Identidade Gerenciada Ã© habilitada automaticamente quando vocÃª cria um recurso de SeguranÃ§a de ConteÃºdo.
+
+Microsoft Entra ID Ã© suportado em cenÃ¡rios de API e SDK. Consulte a diretriz geral dos serviÃ§os de IA de AutenticaÃ§Ã£o do
+
+. VocÃª tambÃ©m pode conceder acesso a outros usuÃ¡rios em sua organizaÃ§Ã£o atribuindo a eles as funÃ§Ãµes de
+
+UsuÃ¡rios dos ServiÃ§os Cognitivos
+
+. Para saber mais sobre como conceder acesso de usuÃ¡rio aos recursos do Azure usando o portal do Azure, confira o
+
+Guia de controle de acesso baseado em funÃ§Ã£o
+
+Criptografia de dados em repouso
+
+Saiba como a SeguranÃ§a de ConteÃºdo de IA do Azure lida com a
+
+criptografia e a descriptografia de seus dados
+
+. As Chaves gerenciadas pelo cliente (CMK), tambÃ©m conhecidas como BYOK (Bring Your Own Key), oferecem maior flexibilidade para criar, desabilitar e revogar os controles de acesso, assim como fazer sua rotaÃ§Ã£o. VocÃª tambÃ©m pode auditar as chaves de criptografia usadas para proteger seus dados.
+
+O SeguranÃ§a de ConteÃºdo de IA do Azure tem uma camada de preÃ§o
+
+do Azure para obter mais informaÃ§Ãµes.
+
+Como parte do controle de versÃ£o da SeguranÃ§a de ConteÃºdo e do gerenciamento do ciclo de vida, estamos anunciando a descontinuaÃ§Ã£o de determinadas versÃµes de PrÃ©via PÃºblica e de Disponibilidade Geral (GA) das APIs dos nossos serviÃ§os. De acordo com nossa polÃ­tica de substituiÃ§Ã£o:
+
+VersÃµes Preliminares PÃºblicas
+
+: cada nova VersÃ£o Preliminar PÃºblica irÃ¡ disparar a substituiÃ§Ã£o da versÃ£o preliminar pÃºblica anterior apÃ³s um perÃ­odo de 90 dias, desde que nenhuma alteraÃ§Ã£o significativa seja introduzida.
+
+: quando uma nova versÃ£o GA Ã© lanÃ§ada, a versÃ£o GA anterior serÃ¡ descontinuada apÃ³s um perÃ­odo de 90 dias se a compatibilidade for mantida.
+
+para saber sobre prÃ³ximas substituiÃ§Ãµes.
+
+Consulte a lista a seguir para saber quais os requisitos de entrada para cada recurso.
+
+Comprimento mÃ¡ximo padrÃ£o: 10 mil caracteres (dividir textos mais longos conforme necessÃ¡rio).
+
+Tamanho mÃ¡ximo do arquivo de imagem: 4 MB
+
+DimensÃµes entre 50 x 50 e 7200 x 7.200 pixels.
+
+As imagens podem estar em formatos JPEG, PNG, GIF, BMP, TIFF ou WEBP.
+
+Analisar a API multimodal (versÃ£o prÃ©via)
+
+Tamanho mÃ¡ximo de texto padrÃ£o: 1K caracteres.
+
+Tamanho mÃ¡ximo do arquivo de imagem: 4 MB
+
+DimensÃµes entre 50 x 50 e 7200 x 7.200 pixels.
+
+As imagens podem estar em formatos JPEG, PNG, GIF, BMP, TIFF ou WEBP.
+
+Tamanho mÃ¡ximo do prompt: 10 mil caracteres.
+
+AtÃ© cinco documentos com um total de 10 mil caracteres.
+
+API de detecÃ§Ã£o de fundamentaÃ§Ã£o (versÃ£o prÃ©via)
+
+Comprimento mÃ¡ximo para fontes de fundamentaÃ§Ã£o: 55.000 caracteres (por chamada Ã  API).
+
+Tamanho mÃ¡ximo de texto e consulta: 7.500 caracteres.
+
+Comprimento mÃ­nimo da consulta: 3 palavras.
+
+APIs de detecÃ§Ã£o de material protegido
+
+Tamanho mÃ¡ximo padrÃ£o: 10K caracteres.
+
+Comprimento mÃ­nimo padrÃ£o: 110 caracteres (para verificar conclusÃµes de LLM, nÃ£o prompts de usuÃ¡rio).
+
+Categorias personalizadas (padrÃ£o) API (versÃ£o prÃ©via)
+
+Comprimento mÃ¡ximo de entrada de inferÃªncia: mil caracteres.
+
+AdesÃ£o Ã  tarefa (versÃ£o prÃ©via)
+
+Comprimento mÃ¡ximo de entrada: 100 mil caracteres.
+
+Os modelos de SeguranÃ§a de ConteÃºdo de IA do Azure para material protegido, detecÃ§Ã£o de fundamentaÃ§Ã£o e categorias personalizadas (padrÃ£o) funcionam somente em inglÃªs.
+
+Outros modelos de SeguranÃ§a de ConteÃºdo de IA do Azure foram especificamente treinados e testados nos seguintes idiomas: chinÃªs, inglÃªs, francÃªs, alemÃ£o, espanhol, italiano, japonÃªs, portuguÃªs. No entanto, esses recursos podem funcionar em muitos outros idiomas, mas a qualidade pode variar. Em todos os casos, vocÃª deve fazer seus prÃ³prios testes para garantir que ele funcione no seu aplicativo.
+
+Para obter mais informaÃ§Ãµes, consulte
+
+Para usar as APIs de SeguranÃ§a de ConteÃºdo, vocÃª deve criar seu recurso de SeguranÃ§a de ConteÃºdo de IA do Azure em uma regiÃ£o com suporte. Atualmente, os recursos de SeguranÃ§a de ConteÃºdo estÃ£o disponÃ­veis nas seguintes regiÃµes do Azure com diferentes versÃµes de API:
+
+Categoria Personalizada (padrÃ£o)
+
+Categoria Personalizada (rÃ¡pida)
+
+se sua empresa precisar que outras regiÃµes estejam disponÃ­veis.
+
+Os recursos de SeguranÃ§a de ConteÃºdo tÃªm limites de taxa de consulta em RPS (solicitaÃ§Ãµes por segundo) ou RP10S (solicitaÃ§Ãµes por 10 segundos). Consulte a tabela a seguir para obter os limites de taxa de cada recurso.
+
+detecÃ§Ã£o (prÃ©-visualizaÃ§Ã£o)
+
+Se vocÃª precisar de uma taxa mais rÃ¡pida,
+
+ou use o widget de comentÃ¡rios na parte inferior de qualquer pÃ¡gina do Microsoft Learn.
+
+Escolha seu caminho de desenvolvimento:
+
+InÃ­cio rÃ¡pido da anÃ¡lise de texto
+
+InÃ­cio rÃ¡pido da anÃ¡lise de imagem
+
+InÃ­cio rÃ¡pido do Prompt Shields
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

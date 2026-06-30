@@ -1,0 +1,899 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+Modelos do Foundry vendidos pelo Azure
+
+Os Modelos Foundry da Microsoft no catÃ¡logo de modelos se dividem em duas categorias principais, a saber,
+
+Modelos Foundry vendidos pelo Azure
+
+Modelos Foundry de parceiros e da comunidade
+
+Este artigo lista uma seleÃ§Ã£o de modelos do Foundry vendidos pela Azure, bem como suas funcionalidades,
+
+e regiÃµes de disponibilidade, excluindo modelos obsoletos e retirados. Modelos do Foundry vendidos pela Azure tambÃ©m sÃ£o chamados de
+
+Os modelos vendidos pela Azure tambÃ©m sÃ£o hospedados e operados pela Azure como parte do serviÃ§o Foundry Models. Eles incluem todos os modelos openai Azure e modelos especÃ­ficos
+
+selecionados dos principais provedores
+
+. Esses modelos sÃ£o cobrados por meio da sua assinatura do Azure, cobertos por contratos de nÃ­vel de serviÃ§o do Azure e suportados pela Microsoft. Para ver uma lista de Modelos do Foundry compatÃ­veis com o ServiÃ§o de Agente do Foundry, consulte
+
+Modelos compatÃ­veis com o ServiÃ§o de Agente
+
+, e para obter uma lista de Modelos do Foundry de parceiros, consulte
+
+Modelos do Foundry de parceiros e da comunidade
+
+Use as guias na parte superior desta pÃ¡gina para alternar entre
+
+de provedores como Cohere, DeepSeek, Meta, Mistral AI e xAI.
+
+Azure OpenAI em modelos de Microsoft Foundry
+
+Azure OpenAI Ã© alimentado por um conjunto diversificado de modelos com diferentes funcionalidades e pontos de preÃ§o. A disponibilidade do modelo varia de acordo com a regiÃ£o e a nuvem.
+
+a disponibilidade regional do Azure OpenAI em modelos do Microsoft Foundry agrupados por categoria de implantaÃ§Ã£o
+
+Disponibilidade regional dos modelos do Foundry vendidos pelo Azure
+
+disponibilidade de modelos do Azure Governamental
+
+OpenAI do Azure no Azure Governamental
+
+GPT-chat-latest (versÃ£o prÃ©via)
+
+modelos de raciocÃ­nio sem restriÃ§Ãµes de peso
+
+previsualizaÃ§Ã£o do uso do computador
+
+Um modelo experimental treinado para ser usado com a ferramenta da API de Respostas para uso em computador.
+
+com resoluÃ§Ã£o avanÃ§ada de problemas e maior foco e capacidade.
+
+GPT-4o, GPT-4o mini e GPT-4 Turbo
+
+Modelos OpenAI do Azure capazes, com versÃµes multimodais, que podem aceitar texto e imagens como dados de entrada.
+
+Um conjunto de modelos que podem converter texto em forma de vetor numÃ©rico para facilitar a similaridade de texto.
+
+Uma sÃ©rie de modelos que podem gerar imagens originais de linguagem natural.
+
+Um modelo que pode gerar cenas de vÃ­deo originais a partir de instruÃ§Ãµes de texto.
+
+Uma sÃ©rie de modelos para conversÃ£o de fala em texto, traduÃ§Ã£o e texto em fala. Modelos de Ã¡udio do GPT-4o que dÃ£o suporte a interaÃ§Ãµes conversacionais de baixa latÃªncia
+
+entrada de fala, saÃ­da de fala
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+VocÃª tambÃ©m pode ver esse modelo chamado por OpenAI como GPT-5.5 Instant ou na API OpenAI como
+
+. No Microsoft Foundry, o nome do produto para esta versÃ£o Ã©
+
+ciclo de vida de visualizaÃ§Ã£o
+
+existente e os perÃ­odos de aviso padrÃ£o. A equipe tambÃ©m estÃ¡ avaliando maneiras de simplificar como os clientes acessam modelos atualizados continuamente ao longo do tempo, mas o comportamento atual permanece inalterado Ã  medida que esse trabalho continua.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+exigirÃ£o solicitaÃ§Ãµes de cota pra que
+
+possa implantar este modelo. As assinaturas de nÃ­vel 5 e 6 tÃªm cota por padrÃ£o.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+â Processamento de texto e imagem.
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Codex CLI & extensÃ£o Codex VS Code
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Codex CLI & extensÃ£o Codex VS Code
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+NÃ£o recomendamos usar modelos de versÃ£o prÃ©via em produÃ§Ã£o. Atualizaremos todas as implantaÃ§Ãµes de modelos de versÃ£o prÃ©via para versÃµes prÃ©vias futuras ou para a versÃ£o estÃ¡vel e disponÃ­vel mais recente. Os modelos designados como prÃ©via nÃ£o seguem o padrÃ£o de ciclo de vida de modelos do Azure OpenAI.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+- Processamento de texto e imagem
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Codex CLI & extensÃ£o Codex VS Code
+
+- Processamento de texto e imagem
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Codex CLI & extensÃ£o Codex VS Code
+
+- Processamento de texto e imagem
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Codex CLI & extensÃ£o Codex VS Code
+
+NÃ£o recomendamos usar modelos de versÃ£o prÃ©via em produÃ§Ã£o. Atualizaremos todas as implantaÃ§Ãµes de modelos de versÃ£o prÃ©via para versÃµes prÃ©vias futuras ou para a versÃ£o estÃ¡vel e disponÃ­vel mais recente. Os modelos designados como prÃ©via nÃ£o seguem o padrÃ£o de ciclo de vida de modelos do Azure OpenAI.
+
+. Ao atualizar de modelos de raciocÃ­nio anteriores para o
+
+, lembre-se de que talvez seja necessÃ¡rio atualizar o seu cÃ³digo para passar explicitamente um nÃ­vel
+
+se vocÃª quiser que o raciocÃ­nio ocorra.
+
+adiciona funcionalidades internas de raciocÃ­nio. Assim como outros
+
+, ele nÃ£o dÃ¡ suporte a parÃ¢metros como
+
+(que nÃ£o Ã© um modelo de raciocÃ­nio) para
+
+, verifique se remove todos os parÃ¢metros personalizados, como
+
+do cÃ³digo, que nÃ£o sÃ£o compatÃ­veis com modelos de raciocÃ­nio.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Codex CLI & extensÃ£o Codex VS Code
+
+â Processamento de texto e imagem.
+
+apresenta um aprimoramento significativo focado na inteligÃªncia emocional e nas funcionalidades de saÃºde mental. Essa atualizaÃ§Ã£o integra conjuntos de dados especializados e estratÃ©gias de resposta refinadas para melhorar a capacidade do modelo de:
+
+Entenda e interprete o contexto emocional
+
+com mais precisÃ£o, permitindo interaÃ§Ãµes nuanÃ§adas e empÃ¡ticas.
+
+ForneÃ§a respostas responsÃ¡veis e solidÃ¡rias em conversas relacionadas
+
+Ã  saÃºde mental, garantindo sensibilidade e adesÃ£o Ã s prÃ¡ticas recomendadas.
+
+Essas melhorias visam tornar o GPT-5-chat mais consciente do contexto, centrado no homem e confiÃ¡vel em cenÃ¡rios em que o tom emocional e as consideraÃ§Ãµes de bem-estar sÃ£o crÃ­ticas.
+
+NÃ£o recomendamos usar modelos de versÃ£o prÃ©via em produÃ§Ã£o. Atualizaremos todas as implantaÃ§Ãµes de modelos de versÃ£o prÃ©via para versÃµes prÃ©vias futuras ou para a versÃ£o estÃ¡vel e disponÃ­vel mais recente. Os modelos designados como prÃ©via nÃ£o seguem o padrÃ£o de ciclo de vida de modelos do Azure OpenAI.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+- Apenas entrada/saÃ­da de texto
+
+- DisponÃ­vel para a implantaÃ§Ã£o
+
+- Apenas entrada/saÃ­da de texto
+
+Diferentemente de outros modelos Azure OpenAI
+
+az cognitiveservices account deployment create \
+
+  --name "Foundry-project-resource" \
+
+  --deployment-name "gpt-oss-120b" \
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+Dados de treinamento (atÃ© a data atual)
+
+- SaÃ­das estruturadas (conclusÃµes de chat)
+
+- 300.000 (implantaÃ§Ãµes padrÃ£o)
+
+- 128.000 (implantaÃ§Ãµes gerenciadas e em lotes provisionadas)
+
+- SaÃ­das estruturadas (conclusÃµes de chat)
+
+- 300.000 (implantaÃ§Ãµes padrÃ£o)
+
+- 128.000 (implantaÃ§Ãµes gerenciadas e em lotes provisionadas)
+
+- SaÃ­das estruturadas (conclusÃµes de chat)
+
+- 300.000 (implantaÃ§Ãµes padrÃ£o)
+
+- 128.000 (implantaÃ§Ãµes gerenciadas e em lotes provisionadas)
+
+ImplantaÃ§Ãµes gerenciadas provisionadas dos modelos da sÃ©rie GPT-4.1 oferecem suporte a comprimentos de contexto inferiores a 128.000 tokens. Uma solicitaÃ§Ã£o que excede esse limite retorna um erro HTTP 400. Para lidar com solicitaÃ§Ãµes com contexto longo em uma implantaÃ§Ã£o provisionada, habilite
+
+, que encaminha essas solicitaÃ§Ãµes para uma implantaÃ§Ã£o padrÃ£o correspondente.
+
+Um problema conhecido estÃ¡ afetando todos os modelos da sÃ©rie GPT 4.1. Grandes definiÃ§Ãµes de chamada de funÃ§Ã£o ou ferramenta que excedem 300.000 tokens resultarÃ£o em falhas, mesmo que o limite de contexto de 1 milhÃ£o de tokens dos modelos nÃ£o tenha sido atingido.
+
+Os erros podem variar com base na chamada Ã  API e nas caracterÃ­sticas de conteÃºdo subjacentes.
+
+Aqui estÃ£o as mensagens de erro para a API de ConclusÃµes de Chat:
+
+Error code: 400 - {'error': {'message': "This model's maximum context length is 300000 tokens. However, your messages resulted in 350564 tokens (100 in the messages, 350464 in the functions). Please reduce the length of the messages or functions.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+
+Error code: 400 - {'error': {'message': "Invalid 'tools[0].function.description': string too long. Expected a string with maximum length 1048576, but got a string with length 2778531 instead.", 'type': 'invalid_request_error', 'param': 'tools[0].function.description', 'code': 'string_above_max_length'}}
+
+Esta Ã© a mensagem de erro para a API de Respostas:
+
+Error code: 500 - {'error': {'message': 'The server had an error processing your request. Sorry about that! You can retry your request, or contact us through an Azure support request at: https://go.microsoft.com/fwlink/?linkid=2213926 if you keep seeing this error. (Please include the request ID d2008353-291d-428f-adc1-defb5d9fb109 in your email.)', 'type': 'server_error', 'param': None, 'code': None}}
+
+visualizaÃ§Ã£o de uso de computador
+
+Um modelo experimental treinado para ser usado com a ferramenta de uso computacional da
+
+Ele pode ser usado com bibliotecas de terceiros para permitir que o modelo controle a entrada do mouse e do teclado, enquanto recebe contexto a partir de capturas de tela do ambiente atual.
+
+NÃ£o recomendamos usar modelos de versÃ£o prÃ©via em produÃ§Ã£o. Atualizaremos todas as implantaÃ§Ãµes de modelos de versÃ£o prÃ©via para versÃµes prÃ©vias futuras ou para a versÃ£o estÃ¡vel e disponÃ­vel mais recente. Os modelos designados como prÃ©via nÃ£o seguem o padrÃ£o de ciclo de vida de modelos do Azure OpenAI.
+
+O registro Ã© necessÃ¡rio para acessar
+
+. O acesso Ã© concedido com base nos critÃ©rios de qualificaÃ§Ã£o do Microsoft. Os clientes que tÃªm acesso a outros modelos de acesso limitado ainda precisam solicitar acesso para esse modelo.
+
+Para solicitar acesso, acesse o
+
+aplicativo de modelo de acesso limitado
+
+. Quando o acesso Ã© concedido, vocÃª precisa criar uma implantaÃ§Ã£o para o modelo.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+Dados de treinamento (atÃ© a data atual)
+
+Modelo especializado para uso com a ferramenta
+
+para utilizaÃ§Ã£o em computador
+
+Os modelos de sÃ©rie o Azure OpenAI sÃ£o projetados para lidar com tarefas de raciocÃ­nio e soluÃ§Ã£o de problemas com maior foco e capacidade. Esses modelos gastam mais tempo processando e entendendo a solicitaÃ§Ã£o do usuÃ¡rio, tornando-os excepcionalmente fortes em Ã¡reas como ciÃªncia, codificaÃ§Ã£o e matemÃ¡tica, em comparaÃ§Ã£o com iteraÃ§Ãµes anteriores.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+Dados de treinamento (atÃ© a data atual)
+
+â Processamento de texto e imagem.
+
+â Processamento de texto e imagem.
+
+oferecendo habilidades de raciocÃ­nio aprimoradas
+
+â Processamento de texto e imagem.
+
+oferecendo habilidades de raciocÃ­nio aprimoradas
+
+â Processamento de texto e imagem.
+
+- FunÃ§Ãµes, ferramentas e chamada de ferramenta paralela.
+
+Habilidades de raciocÃ­nio aprimoradas
+
+â Processamento somente texto.
+
+Habilidades de raciocÃ­nio aprimoradas
+
+â Processamento de texto e imagem.
+
+Uma opÃ§Ã£o mais rÃ¡pida e econÃ´mica na sÃ©rie o1, ideal para codificar tarefas que exigem velocidade e menor consumo de recursos.
+
+â ImplantaÃ§Ã£o Global Standard disponÃ­vel por padrÃ£o.
+
+â As implantaÃ§Ãµes padrÃ£o (regionais) estÃ£o disponÃ­veis apenas para clientes selecionados que receberam acesso como parte da
+
+estÃ¡ disponÃ­vel apenas para clientes que receberam acesso como parte do acesso limitado original.
+
+estÃ¡ disponÃ­vel no momento para todos os clientes para implantaÃ§Ã£o do padrÃ£o global. Os clientes selecionados receberam acesso de implantaÃ§Ã£o padrÃ£o (regional) ao
+
+como parte da versÃ£o de acesso limitada do
+
+. No momento, o acesso a implantaÃ§Ãµes Standard (regionais)
+
+atualmente estÃ¡ disponÃ­vel apenas com o ServiÃ§o do Foundry Agent. Para saber mais, confira as
+
+diretrizes da ferramenta De Pesquisa Profunda
+
+Para saber mais sobre modelos avanÃ§ados da sÃ©rie O, consulte
+
+IntroduÃ§Ã£o aos modelos de raciocÃ­nio
+
+O GPT-4o integra texto e imagens em um Ãºnico modelo, o que permite manipular vÃ¡rios tipos de dados simultaneamente. Essa abordagem multimodal aprimora a precisÃ£o e a capacidade de resposta nas interaÃ§Ãµes entre humanos e computadores. O GPT-4o corresponde ao GPT-4 Turbo nas tarefas de codificaÃ§Ã£o e texto em inglÃªs, ao mesmo tempo em que oferece desempenho superior em tarefas em idiomas diferentes do inglÃªs e tarefas de visÃ£o computacional, definindo novos parÃ¢metros de comparaÃ§Ã£o para as capacidades de IA.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+Esses modelos sÃ³ podem ser usados com a API de ConclusÃµes de Chat.
+
+para saber como Azure OpenAI lida com atualizaÃ§Ãµes de versÃ£o do modelo. Consulte
+
+para saber como exibir e definir as configuraÃ§Ãµes de versÃ£o do modelo de suas implantaÃ§Ãµes do GPT-4.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+Dados de treinamento (atÃ© a data atual)
+
+â Processamento de texto e imagem.
+
+- Chamada de funÃ§Ã£o paralela.
+
+- PrecisÃ£o e capacidade de resposta aprimoradas.
+
+â Paridade com texto em inglÃªs e tarefas de codificaÃ§Ã£o em comparaÃ§Ã£o com GPT-4 Turbo com VisÃ£o.
+
+â Desempenho superior em idiomas nÃ£o ingleses e em tarefas de visÃ£o.
+
+- Capacidade de escrita criativa aprimorada.
+
+â Processamento de texto e imagem.
+
+- Chamada de funÃ§Ã£o paralela.
+
+- PrecisÃ£o e capacidade de resposta aprimoradas.
+
+â Paridade com texto em inglÃªs e tarefas de codificaÃ§Ã£o em comparaÃ§Ã£o com GPT-4 Turbo com VisÃ£o.
+
+â Desempenho superior em idiomas nÃ£o ingleses e em tarefas de visÃ£o.
+
+- Modelo rÃ¡pido, barato e capaz ideal para substituir modelos da sÃ©rie GPT-3.5 Turbo.
+
+â Processamento de texto e imagem.
+
+- Chamada de funÃ§Ã£o paralela.
+
+â Processamento de texto e imagem.
+
+- Chamada de funÃ§Ã£o paralela.
+
+- PrecisÃ£o e capacidade de resposta aprimoradas.
+
+â Paridade com texto em inglÃªs e tarefas de codificaÃ§Ã£o em comparaÃ§Ã£o com GPT-4 Turbo com VisÃ£o.
+
+â Desempenho superior em idiomas nÃ£o ingleses e em tarefas de visÃ£o.
+
+Novo modelo disponÃ­vel em geral.
+
+- SubstituiÃ§Ã£o de todos os modelos de versÃ£o prÃ©via do GPT-4 anteriores (
+
+Ã© atualmente diferente, dependendo do mÃ©todo de entrada e do tipo de implantaÃ§Ã£o.
+
+atualmente estÃ¡ limitada apenas ao texto. Para obter mais informaÃ§Ãµes sobre implantaÃ§Ãµes provisionadas, consulte
+
+NÃ£o recomendamos que vocÃª use modelos de versÃ£o prÃ©via em produÃ§Ã£o. Atualizaremos todas as implantaÃ§Ãµes de modelos de versÃ£o prÃ©via para versÃµes prÃ©vias futuras ou para a versÃ£o estÃ¡vel e disponÃ­vel mais recente. Os modelos designados como prÃ©via nÃ£o seguem o padrÃ£o de ciclo de vida de modelos do Azure OpenAI.
+
+Ã© o modelo de inserÃ§Ã£o mais recente e mais capaz. NÃ£o Ã© possÃ­vel atualizar entre modelos de inserÃ§Ã£o. Para passar do uso
+
+, vocÃª precisa gerar novas inserÃ§Ãµes.
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+O OpenAI informa que os testes mostram que os modelos de inserÃ§Ã£o de terceira geraÃ§Ã£o grandes e pequenos oferecem melhor desempenho mÃ©dio de recuperaÃ§Ã£o de vÃ¡rios idiomas com o
+
+parÃ¢metro de comparaÃ§Ã£o MIRACL
+
+. Eles ainda mantÃªm desempenho para tarefas em inglÃªs com o benchmark MTEB.
+
+ParÃ¢metro de comparaÃ§Ã£o de avaliaÃ§Ã£o
+
+Os modelos de incorporaÃ§Ã£o de terceira geraÃ§Ã£o dÃ£o suporte Ã  reduÃ§Ã£o do tamanho da inserÃ§Ã£o por meio de um novo
+
+parÃ¢metro. Normalmente, inserÃ§Ãµes maiores sÃ£o mais caras de uma perspectiva de computaÃ§Ã£o, memÃ³ria e armazenamento. Quando vocÃª pode ajustar o nÃºmero de dimensÃµes, obtÃ©m mais controle sobre o custo geral e o desempenho. O parÃ¢metro
+
+nÃ£o tem suporte em todas as versÃµes da biblioteca de Python OpenAI 1.x. Para aproveitar esse parÃ¢metro, recomendamos que vocÃª atualize para a versÃ£o mais recente:
+
+O teste de parÃ¢metro de comparaÃ§Ã£o MTEB da OpenAI constatou que, mesmo quando as dimensÃµes do modelo de terceira geraÃ§Ã£o sÃ£o reduzidas para menos do que as 1.536 dimensÃµes de
+
+, o desempenho permanece ligeiramente melhor.
+
+Esses modelos sÃ³ podem ser usados com solicitaÃ§Ãµes de API de InserÃ§Ã£o.
+
+Dados de treinamento (atÃ© a data atual)
+
+Quando vocÃª envia uma matriz de entradas para inserÃ§Ã£o, o nÃºmero mÃ¡ximo de itens de entrada na matriz por chamada para o ponto de extremidade de inserÃ§Ã£o Ã© 2.048.
+
+Modelos de geraÃ§Ã£o de imagem geram imagens a partir de instruÃ§Ãµes de texto fornecidas pelo usuÃ¡rio. Os modelos de geraÃ§Ã£o de imagem incluem
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+SolicitaÃ§Ã£o mÃ¡xima (caracteres)
+
+Sora Ã© um modelo de IA do OpenAI que pode criar cenas de vÃ­deo realistas e imaginativas a partir de instruÃ§Ãµes de texto. O Sora estÃ¡ em versÃ£o prÃ©via.
+
+Os modelos de geraÃ§Ã£o de vÃ­deo incluem
+
+SolicitaÃ§Ã£o MÃ¡xima (caracteres)
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+Os modelos de Ã¡udio no Azure OpenAI estÃ£o disponÃ­veis por meio das APIs
+
+Para ver a disponibilidade dos modelos em todas as regiÃµes, agrupadas por categoria de implantaÃ§Ã£o, consulte
+
+Disponibilidade regional dos Modelos do Foundry vendidos pelo Azure
+
+Os modelos de Ã¡udio do GPT 4o fazem parte da famÃ­lia de modelos GPT-4o e oferecem suporte a interaÃ§Ãµes de conversaÃ§Ã£o de baixa latÃªncia, do tipo
+
+entrada de fala, saÃ­da de fala
+
+NÃ£o recomendamos usar modelos de versÃ£o prÃ©via em produÃ§Ã£o. Atualizaremos todas as implantaÃ§Ãµes de modelos de versÃ£o prÃ©via para versÃµes prÃ©vias futuras ou para a versÃ£o estÃ¡vel e disponÃ­vel mais recente. Os modelos designados como prÃ©via nÃ£o seguem o padrÃ£o de ciclo de vida de modelos do Azure OpenAI.
+
+Os detalhes sobre o mÃ¡ximo de tokens de solicitaÃ§Ã£o e dados de treinamento estÃ£o disponÃ­veis na tabela a seguir:
+
+Dados de treinamento (atÃ© a data atual)
+
+Modelo de Ã¡udio para geraÃ§Ã£o de Ã¡udio e texto.
+
+Modelo de Ã¡udio para geraÃ§Ã£o de Ã¡udio e texto.
+
+Modelo de Ã¡udio para processamento de Ã¡udio em tempo real.
+
+Modelo de Ã¡udio para processamento de Ã¡udio em tempo real.
+
+Modelo de Ã¡udio para processamento de Ã¡udio em tempo real.
+
+Modelo de Ã¡udio para geraÃ§Ã£o de Ã¡udio e texto.
+
+Modelo de Ã¡udio para processamento de Ã¡udio em tempo real.
+
+Modelo de Ã¡udio para geraÃ§Ã£o de Ã¡udio e texto.
+
+Modelo de Ã¡udio para processamento de Ã¡udio em tempo real.
+
+Modelo de Ã¡udio para processamento de Ã¡udio em tempo real.
+
+Os modelos de Ã¡udio por meio da
+
+API podem ser usados para conversÃ£o de fala em texto, traduÃ§Ã£o e conversÃ£o de texto em fala.
+
+Modelos de conversÃ£o de fala em texto
+
+SolicitaÃ§Ã£o mÃ¡xima (tamanho do arquivo de Ã¡udio)
+
+Modelo de reconhecimento de fala de uso geral.
+
+Modelo de conversÃ£o de fala em texto alimentado por GPT-4o.
+
+Modelo de conversÃ£o de fala em texto alimentado por GPT-4o mini.
+
+Modelo de conversÃ£o de fala em texto com reconhecimento automÃ¡tico de fala.
+
+Modelo de conversÃ£o de fala em texto com reconhecimento automÃ¡tico de fala. PrecisÃ£o e robustez da transcriÃ§Ã£o aprimoradas.
+
+SolicitaÃ§Ã£o mÃ¡xima (tamanho do arquivo de Ã¡udio)
+
+Modelo de reconhecimento de fala de uso geral.
+
+Modelos de conversÃ£o de texto em fala (versÃ£o prÃ©via)
+
+Modelo de conversÃ£o de texto em fala otimizado para velocidade.
+
+Modelo de conversÃ£o de texto em fala otimizado para qualidade.
+
+Modelo de conversÃ£o de texto em fala alimentado pelo GPT-4o mini.
+
+VocÃª pode orientar a voz a falar em um estilo ou tom especÃ­fico.
+
+Modelo de conversÃ£o de texto em fala alimentado pelo GPT-4o mini.
+
+VocÃª pode orientar a voz a falar em um estilo ou tom especÃ­fico.
+
+Os seguintes modelos tÃªm suporte para ajuste fino:
+
+O suporte gpt-5 para ajuste de reforÃ§o estÃ¡ geralmente disponÃ­vel, mas o acesso Ã© fechado e disponÃ­vel apenas por convite. Entre em contato com sua equipe de conta Microsoft se vocÃª estiver interessado no registro.
+
+Ou vocÃª pode ajustar um modelo ajustado anteriormente, formatado como
+
+Modelos de cÃ³digo aberto (Ministral-3B, Qwen-32B, Llama-3.3-70B-Instruct, gpt-oss-20b) sÃ³ tÃªm suporte em recursos da Foundry e na nova interface do usuÃ¡rio da Foundry.
+
+O treinamento global fornece treinamento
+
+. No momento, ele estÃ¡ disponÃ­vel para recursos do Foundry nas seguintes regiÃµes:
+
+Para assistentes, vocÃª precisa de uma combinaÃ§Ã£o de um modelo com suporte e uma regiÃ£o com suporte. Determinadas ferramentas e funcionalidades exigem os modelos mais recentes. Os modelos a seguir estÃ£o disponÃ­veis na API, no SDK e no Foundry dos Assistentes. A tabela a seguir Ã© para implantaÃ§Ã£o padrÃ£o. Para obter informaÃ§Ãµes sobre a disponibilidade de unidades de produtividade provisionadas, consulte
+
+Modelos de produtividade provisionada
+
+. Os modelos e regiÃµes listados podem ser usados com os Assistentes v1 e v2. VocÃª poderÃ¡ usar
+
+se eles tiverem suporte nas regiÃµes a seguir.
+
+Para obter as informaÃ§Ãµes mais recentes sobre aposentadorias de modelo, consulte o
+
+cronograma de aposentadoria do modelo
+
+Modelos do Foundry de parceiros e da comunidade
+
+Aposentadoria e obsolescÃªncia do modelo
+
+Learn mais sobre como trabalhar com modelos Azure OpenAI
+
+Saiba mais sobre o ajuste fino de modelos OpenAI do Azure
+
+Modelos do Black Forest Labs vendidos por Azure
+
+Os modelos FLUX da Black Forest Labs (BFL) trazem geraÃ§Ã£o de imagens avanÃ§ada para o Microsoft Foundry, permitindo que vocÃª gere e edite imagens de alta qualidade a partir de prompts de texto e imagens de referÃªncia. Os modelos FLUX dÃ£o suporte a uma variedade de recursos, incluindo geraÃ§Ã£o de texto para imagem, ediÃ§Ã£o de imagem de vÃ¡rias referÃªncias e geraÃ§Ã£o e ediÃ§Ã£o no contexto.
+
+VocÃª pode executar esses modelos por meio da API do provedor de serviÃ§os BFL e tambÃ©m por meio dos
+
+pontos de extremidade images/generations e images/edits
+
+Para trabalhar com modelos FLUX na Foundry, consulte
+
+Implantar e usar modelos FLUX no Microsoft Foundry
+
+Tipo e Ponto de Extremidade de API
+
+Tipo de implantaÃ§Ã£o (disponibilidade da regiÃ£o)
+
+API do provedor de serviÃ§os BFL
+
+<resource-name>/providers/blackforestlabs/v1/flux-2-flex
+
+texto e imagem (32.000 tokens e atÃ© 10 imagens
+
+Controle refinado; suporte de vÃ¡rias referÃªncias para atÃ© 10 imagens
+
+: controla a proximidade com que a saÃ­da segue o prompt. MÃ­nimo: 1,5, mÃ¡ximo: 10, padrÃ£o: 4,5. Maior = aderÃªncia de prompt mais prÃ³xima.
+
+: nÃºmero de etapas de inferÃªncia. MÃ¡ximo: 50, padrÃ£o: 50.  Mais alto = mais detalhes, mais lento.
+
+- PadrÃ£o global (todas as regiÃµes)
+
+API do provedor de serviÃ§os BFL
+
+<resource-name>/providers/blackforestlabs/v1/flux-2-pro
+
+texto e imagem (32.000 tokens e atÃ© 8 imagens
+
+Suporte a vÃ¡rias referÃªncias para atÃ© 8 imagens; mais fundamentado no conhecimento do mundo real; maior flexibilidade de saÃ­da; desempenho aprimorado
+
+(Somente na API especÃ­fica do provedor)
+
+dÃ¡ suporte a todos os parÃ¢metros.
+
+- PadrÃ£o global (todas as regiÃµes)
+
+https://<resource-name>/openai/deployments/{deployment-id}/images/generations
+
+https://<resource-name>/openai/deployments/{deployment-id}/images/edits
+
+API do provedor de serviÃ§os BFL
+
+<resource-name>/providers/blackforestlabs/v1/flux-kontext-pro?api-version=preview
+
+texto e imagem (5.000 tokens e 1 imagem)
+
+ConsistÃªncia de caracteres, ediÃ§Ã£o avanÃ§ada
+
+(Somente na API especÃ­fica do provedor)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+https://<resource-name>/openai/deployments/{deployment-id}/images/generations
+
+API do provedor de serviÃ§os BFL
+
+<resource-name>/providers/blackforestlabs/v1/flux-pro-1.1?api-version=preview
+
+texto (5.000 tokens e 1 imagem)
+
+Velocidade de inferÃªncia rÃ¡pida, forte adesÃ£o de prompt, preÃ§os competitivos, geraÃ§Ã£o escalonÃ¡vel
+
+(Somente na API especÃ­fica do provedor)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+que estÃ¡ disponÃ­vel para o FLUX.2 [pro] (VersÃ£o prÃ©via) e o FLUX.2 [flex] (VersÃ£o prÃ©via) usando-se a API, mas
+
+Modelos da Cohere vendidos pelo Azure
+
+A famÃ­lia de modelos Cohere inclui diversos modelos otimizados para diferentes casos de uso, incluindo autocompletar em chats, reclassificaÃ§Ã£o/classificaÃ§Ã£o de texto e incorporaÃ§Ã£o de informaÃ§Ãµes. Os modelos Cohere sÃ£o otimizados para vÃ¡rios casos de uso que incluem raciocÃ­nio, resumo e resposta a perguntas.
+
+Tipo de implantaÃ§Ã£o (disponibilidade da regiÃ£o)
+
+classificaÃ§Ã£o textual (reordenaÃ§Ã£o)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+classificaÃ§Ã£o textual (reordenaÃ§Ã£o)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+texto (512 tokens) e imagens (2 milhÃµes de pixels)
+
+Vetor (256, 512, 1024, 1536 dim.)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+Modelos deepSeek vendidos por Azure
+
+A famÃ­lia de modelos DeepSeek inclui vÃ¡rios modelos de raciocÃ­nio, que se destacam em tarefas de raciocÃ­nio usando um processo de treinamento passo a passo, como linguagem, raciocÃ­nio cientÃ­fico e tarefas de codificaÃ§Ã£o.
+
+Tipo de implantaÃ§Ã£o (disponibilidade da regiÃ£o)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- Provisionado globalmente (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- Provisionado globalmente (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- Provisionado globalmente (todas as regiÃµes)
+
+Meta modelos vendidos por Azure
+
+Os modelos e ferramentas do Meta Llama sÃ£o uma coleÃ§Ã£o de modelos de raciocÃ­nio de texto e imagem de IA generativa, prÃ©-treinados e afinados. Os meta modelos variam em escala para incluir:
+
+SLM (pequenos modelos de linguagem) como modelos base 1B e 3B e instruÃ§Ã£o para inferÃªncia no dispositivo e borda
+
+LLM (grandes modelos de linguagem) de tamanho mÃ©dio, como modelos de base e instruÃ§Ã£o de 7B, 8B e 70B
+
+Modelos de alto desempenho, como o Meta Llama 3.1-405B Instruct, para casos de uso de geraÃ§Ã£o e destilaÃ§Ã£o de dados sintÃ©ticos.
+
+Tipo de implantaÃ§Ã£o (disponibilidade da regiÃ£o)
+
+Llama-4-Maverick-17B-128E-Instruct-FP8
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- Provisionado globalmente (todas as regiÃµes)
+
+VÃ¡rios modelos meta tambÃ©m estÃ£o disponÃ­veis
+
+modelos Microsoft vendidos por Azure
+
+Microsoft modelos incluem vÃ¡rios grupos de modelos, como Model Router, modelos MAI, modelos Phi, modelos de IA de serviÃ§os de saÃºde e muito mais. VÃ¡rios modelos de Microsoft tambÃ©m estÃ£o disponÃ­veis
+
+Para trabalhar com modelos de imagem MAI na Foundry, consulte
+
+Deploy e use modelos de imagem MAI no Microsoft Foundry
+
+Tipo de implantaÃ§Ã£o (disponibilidade da regiÃ£o)
+
+Imagem para imagem e texto para imagem. Consulte
+
+os pontos de extremidade da API
+
+texto, imagem (formato JPEG ou PNG para fluxos de trabalho de ediÃ§Ã£o de imagem)
+
+GeraÃ§Ã£o de texto para imagem de alta qualidade; EdiÃ§Ã£o de imagem que dÃ¡ suporte a ediÃ§Ãµes precisas e cirÃºrgicas sem interromper o restante da imagem; Capacidade de gerar imagens realistas com estrutura visual consistente. Adequado para tarefas como visualizaÃ§Ã£o de conceito, geraÃ§Ã£o de conteÃºdo criativo, fluxos de trabalho de ediÃ§Ã£o de imagem e design de produÃ§Ã£o.
+
+MÃ­nimo de 768Ã768 pixels; contagem total mÃ¡xima de pixels 1.048.576 (equivalente a 1024Ã1024). Qualquer dimensÃ£o pode exceder 1024, desde que a contagem total de pixels permaneÃ§a dentro do limite (por exemplo, 768Ã1365 Ã© um tamanho vÃ¡lido).
+
+- PadrÃ£o global (Centro-Oeste dos EUA, Leste dos EUA, Oeste dos EUA, Oeste da Europa, SuÃ©cia Central, Sul da Ãndia, Norte dos Emirados Ãrabes Unidos)
+
+Imagem para imagem e texto para imagem. Consulte
+
+os pontos de extremidade da API
+
+texto, imagem (formato JPEG ou PNG para fluxos de trabalho de ediÃ§Ã£o de imagem)
+
+GeraÃ§Ã£o de texto para imagem de alta qualidade; EdiÃ§Ã£o de imagem que dÃ¡ suporte a ediÃ§Ãµes precisas e cirÃºrgicas sem interromper o restante da imagem; Capacidade de gerar imagens realistas com estrutura visual consistente. Adequado para tarefas como visualizaÃ§Ã£o de conceito, geraÃ§Ã£o de conteÃºdo criativo, fluxos de trabalho de ediÃ§Ã£o de imagem e design de produÃ§Ã£o.
+
+MÃ­nimo de 768Ã768 pixels; contagem total mÃ¡xima de pixels 1.048.576 (equivalente a 1024Ã1024). Qualquer dimensÃ£o pode exceder 1024, desde que a contagem total de pixels permaneÃ§a dentro do limite (por exemplo, 768Ã1365 Ã© um tamanho vÃ¡lido).
+
+- PadrÃ£o global (Centro-Oeste dos EUA, Leste dos EUA, Oeste dos EUA, Oeste da Europa, SuÃ©cia Central, Sul da Ãndia, Norte dos Emirados Ãrabes Unidos)
+
+GeraÃ§Ã£o de texto para imagem de alta qualidade; sÃ­ntese de imagem fotorealista com estrutura visual consistente; adequado para imagens de produto, visuais de marketing, ativos de marca e fluxos de trabalho criativos comerciais.
+
+MÃ­nimo de 768Ã768 pixels; contagem total mÃ¡xima de pixels 1.048.576 (equivalente a 1024Ã1024). Qualquer dimensÃ£o pode exceder 1024, desde que a contagem total de pixels permaneÃ§a dentro do limite (por exemplo, 768Ã1365 Ã© um tamanho vÃ¡lido).
+
+- PadrÃ£o global (Centro-Oeste dos EUA, Leste dos EUA, Oeste dos EUA, Oeste da Europa, SuÃ©cia Central, Sul da Ãndia, Norte dos Emirados Ãrabes Unidos)
+
+GeraÃ§Ã£o de texto para imagem de alta qualidade; sÃ­ntese de imagem fotorealista com estrutura visual consistente; adequado para imagens de produto, visuais de marketing, ativos de marca e fluxos de trabalho criativos comerciais.
+
+MÃ­nimo de 768Ã768 pixels; contagem total mÃ¡xima de pixels 1.048.576 (equivalente a 1024Ã1024). Qualquer dimensÃ£o pode exceder 1024, desde que a contagem total de pixels permaneÃ§a dentro do limite (por exemplo, 768Ã1365 Ã© um tamanho vÃ¡lido).
+
+- PadrÃ£o global (Centro-Oeste dos EUA, Leste dos EUA, Oeste dos EUA, Oeste da Europa, SuÃ©cia Central, Sul da Ãndia, Norte dos Emirados Ãrabes Unidos)
+
+visÃ£o geral do modelo de roteador
+
+texto (o mÃ¡ximo de tokens de saÃ­da varia
+
+- PadrÃ£o global (Leste dos EUA 2, SuÃ©cia Central)
+
+(Leste dos EUA 2, SuÃ©cia Central)
+
+variam nos modelos subjacentes no roteador de modelos. Por exemplo, 32.768 (
+
+dos modelos subjacentes do Roteador de Modelo. Isso significa que uma chamada Ã  API com um contexto maior sÃ³ terÃ¡ Ãªxito se o prompt for roteado para um desses modelos. Caso contrÃ¡rio, a chamada falharÃ¡.
+
+A cobranÃ§a para as implantaÃ§Ãµes de roteadores do modelo
+
+comeÃ§a nÃ£o antes de 1Âº de novembro de 2025.
+
+Modelos mistral vendidos por Azure
+
+Tipo de implantaÃ§Ã£o (disponibilidade da regiÃ£o)
+
+pÃ¡ginas de imagem ou PDF (30 pÃ¡ginas, no mÃ¡ximo 30 MB de arquivo PDF)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o de zona de dados (EUA e UE)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o de zona de dados (EUA e UE)
+
+pÃ¡ginas de imagem ou PDF (30 pÃ¡ginas, no mÃ¡ximo 30 MB de arquivo PDF)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o de zona de dados (EUA e UE)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o de zona de dados (EUA e UE)
+
+VÃ¡rios modelos Mistral tambÃ©m estÃ£o disponÃ­veis
+
+Modelos de IA do Moonshot vendidos por Azure
+
+Os modelos de IA do Moonshot incluem Kimi K2.6 (versÃ£o prÃ©via) e Kimi K2.5 (versÃ£o prÃ©via), modelos de raciocÃ­nio multimodal que aceitam entrada de texto e imagem.
+
+Tipo de implantaÃ§Ã£o (disponibilidade da regiÃ£o)
+
+texto e imagem (262.144 tokens)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+texto e imagem (262.144 tokens)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+esta coleÃ§Ã£o de modelos no portal do Foundry
+
+Os modelos Grok da xAI em Modelos do Foundry incluem um conjunto diversificado de modelos com e sem capacidade de raciocÃ­nio projetados para casos de uso corporativo, como extraÃ§Ã£o de dados, codificaÃ§Ã£o, resumo de texto e aplicativos de agente.
+
+O registro Ã© necessÃ¡rio para acesso a
+
+Tipo de implantaÃ§Ã£o (disponibilidade da regiÃ£o)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+- PadrÃ£o global (todas as regiÃµes)
+
+Disponibilidade da regiÃ£o do modelo por tipo de implantaÃ§Ã£o
+
+Microsoft Foundry fornece aos clientes opÃ§Ãµes sobre a estrutura de hospedagem que se ajusta aos seus padrÃµes de negÃ³cios e de uso. O serviÃ§o oferece duas categorias de implantaÃ§Ã£o principais:
+
+: tem uma opÃ§Ã£o de implantaÃ§Ã£o global, roteando o trÃ¡fego globalmente para fornecer uma taxa de transferÃªncia mais alta.
+
+: tambÃ©m tem uma opÃ§Ã£o de implantaÃ§Ã£o global, permitindo que os clientes comprem e implantem unidades de produtividade provisionadas na infraestrutura global do Azure.
+
+Outras categorias de implantaÃ§Ã£o, como
+
+, tambÃ©m estÃ£o disponÃ­veis. Para saber mais sobre todos os tipos de implantaÃ§Ã£o de modelo disponÃ­veis, consulte
+
+Tipos de implantaÃ§Ã£o para Modelos da Microsoft Foundry
+
+Gerenciamento de recursos provisionados globalmente
+
+Disponibilidade do modelo PadrÃ£o Global
+
+Llama-4-Maverick-17B-128E-Instruct-FP8
+
+Disponibilidade global do modelo gerenciado provisionado
+
+Disponibilidade do modelo PadrÃ£o da Zona de Dados
+
+Modelos do Foundry de parceiros e da comunidade
+
+ObsolescÃªncia e desativaÃ§Ã£o de modelos para Modelos do Foundry
+
+VisÃ£o geral da implantaÃ§Ã£o para modelos Foundry
+
+Adicionar e configurar modelos no Foundry Models
+
+Tipos de implantaÃ§Ã£o em Modelos de Fundimento
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

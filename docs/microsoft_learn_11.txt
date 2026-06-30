@@ -1,0 +1,945 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+OpenAI do Azure nos Seus Dados (clÃ¡ssico)
+
+Este artigo nÃ£o estÃ¡ disponÃ­vel para o novo portal do Foundry.
+
+Links neste artigo podem abrir conteÃºdo na nova documentaÃ§Ã£o do Microsoft Foundry em vez da documentaÃ§Ã£o da Foundry (clÃ¡ssica) que vocÃª estÃ¡ exibindo agora.
+
+O Azure OpenAI On Your Data estÃ¡ obsoleto e se aproximando da aposentadoria. O serviÃ§o serÃ¡ desativado em 14 de outubro de 2026
+
+A Microsoft parou de integrar novos modelos no Azure OpenAI On Your Data. Esse recurso suporta apenas os seguintes modelos:
+
+GPT-4o (versÃµes 2024-05-13, 2024-08-06 e 20-11-2024)
+
+GPT-4o-mini (versÃ£o 2024-07-18)
+
+Recomendamos que vocÃª migre as cargas de trabalho do Azure OpenAI On Your Data para o
+
+para recuperar conteÃºdo e gerar respostas fundamentadas baseadas nos seus dados. Para comeÃ§ar, veja como
+
+conectar a uma base de conhecimento Foundry IQ
+
+Use este artigo para saber mais sobre o Azure OpenAI On Your Data, que facilita para os desenvolvedores se conectarem, ingerirem e fundamentarem seus dados corporativos para criar copilotos personalizados rapidamente (versÃ£o prÃ©via). Ele aprimora a compreensÃ£o do usuÃ¡rio, agiliza a conclusÃ£o da tarefa, melhora a eficiÃªncia operacional e ajuda na tomada de decisÃµes.
+
+O que Ã© o OpenAI do Azure nos Seus Dados
+
+Azure OpenAI On Your Data permite que vocÃª execute modelos avanÃ§ados de IA, como GPT-35-Turbo e GPT-4 em seus prÃ³prios dados corporativos sem a necessidade de treinar ou ajustar modelos. VocÃª pode conversar e analisar seus dados com maior precisÃ£o. VocÃª pode especificar fontes para dar suporte Ã s respostas com base nas informaÃ§Ãµes mais recentes disponÃ­veis em suas fontes de dados designadas. VocÃª pode acessar Azure OpenAI em seus dados usando uma API REST, por meio do SDK ou da interface baseada na Web no portal
+
+. VocÃª tambÃ©m pode criar um aplicativo Web que se conecta aos seus dados para habilitar uma soluÃ§Ã£o de chat aprimorada ou implantÃ¡-la diretamente como um copilot no Copilot Studio (versÃ£o prÃ©via).
+
+Desenvolvimento com o OpenAI do Azure nos Seus Dados
+
+Normalmente, o processo de desenvolvimento que vocÃª usaria com Azure OpenAI em seus dados Ã©:
+
+ou a API de ingestÃ£o. Isso permite que seus dados sejam fragmentados, divididos em partes e inseridos em uma instÃ¢ncia do Pesquisa de IA do Azure  que pode ser usada por modelos Azure OpenAI. Se vocÃª tiver uma
+
+existente, tambÃ©m poderÃ¡ conectÃ¡-la diretamente.
+
+: depois de tentar Azure OpenAI Em Seus Dados, comece a desenvolver seu aplicativo usando a API REST e os SDKs disponÃ­veis, que estÃ£o disponÃ­veis em vÃ¡rios idiomas. Isso criarÃ¡ solicitaÃ§Ãµes e intenÃ§Ãµes de pesquisa para enviar ao serviÃ§o OpenAI do Azure.
+
+: depois que seu aplicativo for implantado em seu ambiente preferencial, ele enviarÃ¡ prompts para Azure OpenAI, que executarÃ¡ vÃ¡rias etapas antes de retornar uma resposta:
+
+: o serviÃ§o determinarÃ¡ a intenÃ§Ã£o do prompt do usuÃ¡rio para determinar uma resposta adequada.
+
+: o serviÃ§o recupera partes relevantes dos dados disponÃ­veis da fonte de dados conectada consultando-a. Por exemplo, usando uma pesquisa semÃ¢ntica ou de vetor.
+
+como rigidez e nÃºmero de documentos a serem recuperados sÃ£o usados para influenciar o processo de recuperaÃ§Ã£o.
+
+: os resultados da pesquisa da etapa de recuperaÃ§Ã£o sÃ£o aprimorados ao classificar e filtrar dados para refinar a relevÃ¢ncia.
+
+: os dados resultantes sÃ£o enviados juntamente com outras informaÃ§Ãµes, como a mensagem do sistema para o LLM (Modelo de Linguagem Grande) e a resposta Ã© enviada de volta para o aplicativo.
+
+e comece a fazer perguntas e conversar sobre seus dados.
+
+Controles de acesso baseado em funÃ§Ã£o do Azure (RBAC do Azure) para adicionar fontes de dados
+
+Para usar integralmente o Azure OpenAI em seus dados, vocÃª precisa definir uma ou mais funÃ§Ãµes do Azure RBAC. Consulte
+
+Azure OpenAI on Your Data configuration
+
+Formatos de dados e tipos de arquivo
+
+Azure OpenAI em Seus Dados dÃ¡ suporte aos seguintes tipos de arquivo:
+
+e hÃ¡ algumas ressalvas sobre a estrutura do documento e como isso pode afetar a qualidade das respostas do modelo:
+
+Se vocÃª estiver convertendo dados de um formato sem suporte em um formato com suporte, otimize a qualidade da resposta do modelo garantindo a conversÃ£o:
+
+NÃ£o leva a uma perda significativa de dados.
+
+NÃ£o adiciona ruÃ­do inesperado aos seus dados.
+
+Se seus arquivos tiverem formataÃ§Ã£o especial, como tabelas e colunas ou pontos de marcador, prepare seus dados com o script de preparaÃ§Ã£o de dados disponÃ­vel em
+
+Para documentos e conjuntos de dados com texto longo, vocÃª deve usar o script de
+
+disponÃ­vel. O script agrupa dados para que as respostas do modelo sejam mais precisas. Esse script tambÃ©m dÃ¡ suporte a arquivos PDF e imagens digitalizados.
+
+VocÃª precisa se conectar a uma fonte de dados para carregar seus dados. Quando vocÃª deseja usar seus dados para conversar com um modelo Azure OpenAI, seus dados sÃ£o agrupados em um Ã­ndice de pesquisa para que os dados relevantes possam ser encontrados com base em consultas de usuÃ¡rio.
+
+Seus dados devem ser texto nÃ£o estruturado para obter melhores resultados. Se vocÃª tiver dados semiestruturados ou estruturados nÃ£o textuais, considere convertÃª-los em texto. Se seus arquivos tiverem formataÃ§Ã£o especial, como tabelas e colunas ou pontos de marcador, prepare seus dados com o script de preparaÃ§Ã£o de dados disponÃ­vel em
+
+O Banco de Dados Vetorial Integrado
+
+no Azure Cosmos DB para MongoDB baseado em vCore
+
+oferece suporte nativo Ã  integraÃ§Ã£o com o Azure OpenAI Nos Seus Dados.
+
+Para algumas fontes de dados, como carregar arquivos do computador local (versÃ£o prÃ©via) ou dados contidos em uma conta de armazenamento de blobs (versÃ£o prÃ©via), Pesquisa de IA do Azure  Ã© usado. Quando vocÃª escolhe as fontes de dados a seguir, seus dados sÃ£o ingeridos em um Ã­ndice Pesquisa de IA do Azure .
+
+Dados ingeridos por meio de Pesquisa de IA do Azure
+
+Use um Ã­ndice existente da Pesquisa de IA do Azure com o OpenAI do Azure nos Seus Dados.
+
+Carregar arquivos (versÃ£o prÃ©via)
+
+Carregue arquivos do computador local para serem armazenados em um banco de dados Armazenamento de Blobs do Azure e ingeridos em Pesquisa de IA do Azure .
+
+URL/EndereÃ§o Web (versÃ£o prÃ©via)
+
+O conteÃºdo da Web das URLs Ã© armazenado no Armazenamento de Blobs do Azure.
+
+Armazenamento de Blobs do Azure (versÃ£o prÃ©via)
+
+Carregue arquivos do Armazenamento de Blobs do Azure para serem ingeridos em um Ã­ndice do Pesquisa de IA do Azure .
+
+Banco de Dados Vetorial no Azure Cosmos DB para MongoDB
+
+Armazenamento de Blobs do Azure (versÃ£o prÃ©via)
+
+Carregar arquivos (versÃ£o prÃ©via)
+
+URL/EndereÃ§o Web (versÃ£o prÃ©via)
+
+Elasticsearch (versÃ£o prÃ©via)
+
+Atlas do MongoDB (versÃ£o prÃ©via)
+
+Talvez vocÃª queira considerar o uso de um Ã­ndice Pesquisa de IA do Azure  quando quiser:
+
+Personalize o processo de criaÃ§Ã£o do Ã­ndice.
+
+Reutilize um Ã­ndice criado antes ingerindo dados de outras fontes de dados.
+
+Para usar um Ã­ndice existente, ele deve ter pelo menos um campo pesquisÃ¡vel.
+
+Tipo de Origem Permitida do CORS
+
+NÃ£o Ã© possÃ­vel ter campos complexos no Ã­ndice de pesquisa.
+
+Azure OpenAI Em Seus Dados fornece os seguintes tipos de pesquisa que vocÃª pode usar ao adicionar sua fonte de dados.
+
+Para habilitar a pesquisa de vetor, vocÃª precisa de um modelo de inserÃ§Ã£o existente implantado em seu recurso Azure OpenAI. Selecione sua implantaÃ§Ã£o de embedding ao conectar seus dados e, em seguida, escolha um dos tipos de pesquisa vetorial em
+
+. Se vocÃª estiver usando Pesquisa de IA do Azure  como fonte de dados, verifique se vocÃª tem uma coluna de vetor no Ã­ndice.
+
+Se vocÃª estiver usando seu prÃ³prio Ã­ndice, poderÃ¡ personalizar o mapeamento de
+
+ao adicionar sua fonte de dados para definir os campos que serÃ£o mapeados ao responder perguntas. Para personalizar o mapeamento de campo, selecione
+
+Usar mapeamento de campo personalizado
+
+ao adicionar sua fonte de dados.
+
+estÃ¡ sujeita a preÃ§os adicionais. VocÃª precisa escolher o
+
+para habilitar a pesquisa semÃ¢ntica ou a pesquisa de vetor. Confira a
+
+Para ajudar a melhorar a qualidade da recuperaÃ§Ã£o de informaÃ§Ãµes e da resposta do modelo, recomendamos habilitar a
+
+para os seguintes idiomas de fonte de dados: inglÃªs, francÃªs, espanhol, portuguÃªs, italiano, alemÃ£o, chinÃªs(Zh), japonÃªs, coreano, russo e Ã¡rabe.
+
+Executa anÃ¡lise e correspondÃªncia de consultas de forma rÃ¡pida e flexÃ­vel em campos pesquisÃ¡veis, utilizando termos ou frases em qualquer idioma suportado, com ou sem operadores.
+
+Melhora a precisÃ£o e a relevÃ¢ncia dos resultados da pesquisa usando um reclassificador (com modelos de IA) para entender o significado semÃ¢ntico de termos e documentos de consulta retornados pelo classificador de pesquisa inicial
+
+na sua conta OpenAI do Azure ao chamar o modelo de incorporaÃ§Ã£o.
+
+Permite que vocÃª encontre documentos semelhantes a uma determinada entrada de consulta com base nas inserÃ§Ãµes de vetor do conteÃºdo.
+
+hÃ­brido (vetor + palavra-chave)
+
+Um hÃ­brido de pesquisa de vetor e pesquisa de palavra-chave
+
+na sua conta OpenAI do Azure ao chamar o modelo de incorporaÃ§Ã£o.
+
+Executa a pesquisa de similaridade em campos de vetor usando incorporaÃ§Ãµes de vetores, ao mesmo tempo em que oferece suporte Ã  anÃ¡lise flexÃ­vel de consultas e Ã  pesquisa de texto completo em campos alfanumÃ©ricos usando consultas por termos.
+
+hÃ­brido (vetor + palavra-chave) + semÃ¢ntica
+
+Um hÃ­brido de pesquisa de vetor, pesquisa semÃ¢ntica e pesquisa de palavra-chave.
+
+impedir que sua conta do OpenAI do Azure acesse o modelo de incorporaÃ§Ã£o, alÃ©m de custos adicionais para uso de
+
+Usa inserÃ§Ãµes de vetor, reconhecimento vocal e anÃ¡lise de consulta flexÃ­vel para criar experiÃªncias de pesquisa avanÃ§adas e aplicativos de IA geradores que podem lidar com cenÃ¡rios complexos e diversos de recuperaÃ§Ã£o de informaÃ§Ãµes.
+
+O OpenAI do Azure On Your Data tem uma pesquisa inteligente habilitada para seus dados. A pesquisa semÃ¢ntica serÃ¡ habilitada por padrÃ£o se vocÃª tiver pesquisa semÃ¢ntica e pesquisa de palavra-chave. Se vocÃª tiver modelos de inserÃ§Ã£o, a pesquisa inteligente usarÃ¡ como padrÃ£o a pesquisa hÃ­brida + semÃ¢ntica.
+
+Controle de acesso no nÃ­vel do documento
+
+HÃ¡ suporte para o controle de acesso no nÃ­vel do documento quando vocÃª seleciona Pesquisa de IA do Azure  como sua fonte de dados.
+
+Azure OpenAI On Your Data permite restringir os documentos que podem ser usados em respostas destinadas a diferentes usuÃ¡rios com filtros de seguranÃ§a do Pesquisa de IA do Azure
+
+. Quando vocÃª ativa o acesso no nÃ­vel do documento, os resultados da pesquisa retornados da Pesquisa de IA do Azure e usados para gerar uma resposta sÃ£o cortados com base na associaÃ§Ã£o do usuÃ¡rio ao grupo do Microsoft Entra. VocÃª sÃ³ pode habilitar o acesso no nÃ­vel do documento em Ã­ndices de Pesquisa de IA do Azure  existentes. Consulte
+
+Azure OpenAI em sua rede de dados e configuraÃ§Ã£o de acesso
+
+Se vocÃª estiver usando seu prÃ³prio Ã­ndice, serÃ¡ solicitado no
+
+a definir quais campos vocÃª deseja mapear para responder perguntas ao adicionar sua fonte de dados. VocÃª pode fornecer vÃ¡rios campos para
+
+e deve incluir todos os campos que tÃªm texto pertencente ao seu caso de uso.
+
+Neste exemplo, os campos mapeados para
+
+fornecem informaÃ§Ãµes ao modelo para responder a perguntas.
+
+tambÃ©m Ã© usado para o texto de citaÃ§Ã£o de tÃ­tulo. O campo mapeado para o
+
+gera os nomes de citaÃ§Ã£o na resposta.
+
+Mapear esses campos corretamente ajuda a garantir que o modelo tenha melhor qualidade de resposta e citaÃ§Ã£o. AlÃ©m disso, vocÃª pode configurÃ¡-lo
+
+Se vocÃª quiser implementar critÃ©rios adicionais baseados em valor para execuÃ§Ã£o de consulta, poderÃ¡ configurar um
+
+Como os dados sÃ£o ingeridos na pesquisa de IA do Azure
+
+A partir de setembro de 2024, as APIs de ingestÃ£o mudaram para
+
+altera os contratos de API existentes. A vetorizaÃ§Ã£o integrada, uma nova oferta de Pesquisa de IA do Azure , utiliza habilidades predefinidas para agrupar e inserir os dados de entrada. O serviÃ§o de ingestÃ£o do OpenAI do Azure nos Seus Dados nÃ£o emprega mais habilidades personalizadas. ApÃ³s a migraÃ§Ã£o para a vetorizaÃ§Ã£o integrada, o processo de ingestÃ£o passou por algumas modificaÃ§Ãµes e, como resultado, apenas os seguintes ativos sÃ£o criados:
+
+, se um agendamento por hora ou por dia for especificado, caso contrÃ¡rio, o indexador Ã© limpo no final do processo de ingestÃ£o.
+
+O contÃªiner de partes nÃ£o estÃ¡ mais disponÃ­vel, pois essa funcionalidade agora Ã© inerentemente gerenciada por Pesquisa de IA do Azure .
+
+VocÃª precisa selecionar como deseja autenticar a conexÃ£o do Azure OpenAI, Pesquisa de IA do Azure  e Azure Blob Storage. VocÃª pode escolher uma
+
+identidade gerenciada atribuÃ­da pelo sistema
+
+como o tipo de autenticaÃ§Ã£o, o sistema preencherÃ¡ automaticamente a chave de API para que vocÃª se conecte aos recursos Pesquisa de IA do Azure , Azure OpenAI e Armazenamento de Blobs do Azure. Ao selecionar a
+
+identidade gerenciada atribuÃ­da pelo sistema
+
+, a autenticaÃ§Ã£o serÃ¡ baseada na
+
+A identidade gerenciada atribuÃ­da pelo sistema
+
+Ã© selecionada por padrÃ£o para seguranÃ§a.
+
+botÃ£o, ele validarÃ¡ automaticamente sua configuraÃ§Ã£o para usar o mÃ©todo de autenticaÃ§Ã£o selecionado. Se vocÃª encontrar um erro, consulte o
+
+artigo de atribuiÃ§Ãµes de funÃ§Ã£o
+
+para atualizar sua configuraÃ§Ã£o.
+
+Depois de corrigir a configuraÃ§Ã£o, selecione
+
+novamente para validar e continuar. Os usuÃ¡rios de API tambÃ©m podem
+
+com identidade gerenciada atribuÃ­da e chaves de API.
+
+Conta do Azure Cosmos DB para MongoDB baseado em vCore
+
+Apenas o Azure Cosmos DB baseado em vCore para MongoDB Ã© suportado.
+
+O tipo de pesquisa Ã© limitado ao
+
+Banco de dados vetorial integrado ao Azure Cosmos DB for MongoDB
+
+com um modelo de inserÃ§Ã£o do OpenAI do Azure.
+
+Essa implementaÃ§Ã£o funciona melhor em dados nÃ£o estruturados e espaciais.
+
+Ao adicionar seu Azure Cosmos DB baseado em vCore para a fonte de dados do MongoDB, vocÃª pode especificar campos de dados para mapear corretamente seus dados para recuperaÃ§Ã£o.
+
+Dados de conteÃºdo (obrigatÃ³rios): um ou mais campos fornecidos para basear o modelo em seus dados. Para vÃ¡rios campos, separe os valores com vÃ­rgulas, sem espaÃ§os.
+
+Nome do arquivo/tÃ­tulo/URL: usado para exibir mais informaÃ§Ãµes quando um documento Ã© referenciado no chat.
+
+Campos de vetor (obrigatÃ³rio): selecione o campo no banco de dados que contÃ©m os vetores.
+
+Talvez vocÃª queira usar Armazenamento de Blobs do Azure como fonte de dados se quiser se conectar a Armazenamento de Blobs do Azure existentes e usar arquivos armazenados em seus contÃªineres.
+
+Agendar atualizaÃ§Ãµes automÃ¡ticas de Ã­ndice
+
+A atualizaÃ§Ã£o automÃ¡tica de Ã­ndice tem suporte apenas para Armazenamento de Blobs do Azure.
+
+Para manter seu Ã­ndice Pesquisa de IA do Azure  up-to-date com seus dados mais recentes, vocÃª pode agendar uma atualizaÃ§Ã£o automÃ¡tica de Ã­ndice em vez de atualizÃ¡-la manualmente sempre que seus dados forem atualizados. A atualizaÃ§Ã£o automÃ¡tica de Ã­ndice sÃ³ estarÃ¡ disponÃ­vel quando vocÃª escolher
+
+Armazenamento de Blobs do Azure
+
+como a fonte de dados. Para habilitar uma atualizaÃ§Ã£o automÃ¡tica de Ã­ndice:
+
+Selecionar ou adicionar fonte de dados
+
+e escolha a cadÃªncia de atualizaÃ§Ã£o que vocÃª deseja aplicar.
+
+Depois que a ingestÃ£o de dados for definida para uma frequÃªncia diferente de uma vez, os indexadores da Pesquisa de IA do Azure serÃ£o criados com um agendamento equivalente a
+
+. Isso significa que, na cadÃªncia especificada, os indexadores efetuarÃ£o pull, reprocessarÃ£o e indexarÃ£o os documentos que foram adicionados ou modificados do contÃªiner de armazenamento. Esse processo garante que os dados atualizados sejam prÃ©-processados e indexados no Ã­ndice final na cadÃªncia desejada automaticamente. Para atualizar seus dados, vocÃª sÃ³ precisa carregar os documentos adicionais do portal Azure. No portal, selecione
+
+. Selecione o nome do contÃªiner original e, em seguida,
+
+. O Ã­ndice pegarÃ¡ os arquivos automaticamente apÃ³s o perÃ­odo de atualizaÃ§Ã£o agendado. Os ativos intermediÃ¡rios criados no recurso Pesquisa de IA do Azure  nÃ£o serÃ£o limpos apÃ³s a ingestÃ£o para permitir execuÃ§Ãµes futuras. Esses ativos sÃ£o:
+
+Para modificar o agendamento, vocÃª pode usar o
+
+Abra a pÃ¡gina de recursos de pesquisa no portal do Azure
+
+Uma captura de tela da guia Indexadores no portal do Azure.
+
+Execute as etapas a seguir nos dois indexadores que tÃªm o nome do Ã­ndice como prefixo.
+
+Selecione o indexador para abri-lo. Em seguida, selecione a guia
+
+Atualize o agendamento para a cadÃªncia desejada de "Agendar" ou especifique uma cadÃªncia personalizada de "Intervalo (minutos)"
+
+Como os dados sÃ£o ingeridos na pesquisa de IA do Azure
+
+A partir de setembro de 2024, as APIs de ingestÃ£o mudaram para
+
+altera os contratos de API existentes. A vetorizaÃ§Ã£o integrada, uma nova oferta de Pesquisa de IA do Azure , utiliza habilidades predefinidas para agrupar e inserir os dados de entrada. O serviÃ§o de ingestÃ£o do OpenAI do Azure nos Seus Dados nÃ£o emprega mais habilidades personalizadas. ApÃ³s a migraÃ§Ã£o para a vetorizaÃ§Ã£o integrada, o processo de ingestÃ£o passou por algumas modificaÃ§Ãµes e, como resultado, apenas os seguintes ativos sÃ£o criados:
+
+, se um agendamento por hora ou por dia for especificado, caso contrÃ¡rio, o indexador Ã© limpo no final do processo de ingestÃ£o.
+
+O contÃªiner de partes nÃ£o estÃ¡ mais disponÃ­vel, pois essa funcionalidade agora Ã© inerentemente gerenciada por Pesquisa de IA do Azure .
+
+VocÃª precisa selecionar como deseja autenticar a conexÃ£o do Azure OpenAI, Pesquisa de IA do Azure  e Azure Blob Storage. VocÃª pode escolher uma
+
+identidade gerenciada atribuÃ­da pelo sistema
+
+como o tipo de autenticaÃ§Ã£o, o sistema preencherÃ¡ automaticamente a chave de API para que vocÃª se conecte aos recursos Pesquisa de IA do Azure , Azure OpenAI e Armazenamento de Blobs do Azure. Ao selecionar a
+
+identidade gerenciada atribuÃ­da pelo sistema
+
+, a autenticaÃ§Ã£o serÃ¡ baseada na
+
+A identidade gerenciada atribuÃ­da pelo sistema
+
+Ã© selecionada por padrÃ£o para seguranÃ§a.
+
+botÃ£o, ele validarÃ¡ automaticamente sua configuraÃ§Ã£o para usar o mÃ©todo de autenticaÃ§Ã£o selecionado. Se vocÃª encontrar um erro, consulte o
+
+artigo de atribuiÃ§Ãµes de funÃ§Ã£o
+
+para atualizar sua configuraÃ§Ã£o.
+
+Depois de corrigir a configuraÃ§Ã£o, selecione
+
+novamente para validar e continuar. Os usuÃ¡rios de API tambÃ©m podem
+
+com identidade gerenciada atribuÃ­da e chaves de API.
+
+, vocÃª pode enviar arquivos da sua mÃ¡quina para testar o Azure OpenAI nos seus dados. VocÃª tambÃ©m tem a opÃ§Ã£o de criar uma nova conta Armazenamento de Blobs do Azure e Pesquisa de IA do Azure  recurso. Em seguida, o serviÃ§o armazena os arquivos em um contÃªiner de armazenamento Azure e executa a ingestÃ£o do contÃªiner. VocÃª pode usar o artigo de
+
+para saber como usar essa opÃ§Ã£o de fonte de dados.
+
+Como os dados sÃ£o ingeridos na pesquisa de IA do Azure
+
+A partir de setembro de 2024, as APIs de ingestÃ£o mudaram para
+
+altera os contratos de API existentes. A vetorizaÃ§Ã£o integrada, uma nova oferta de Pesquisa de IA do Azure , utiliza habilidades predefinidas para agrupar e inserir os dados de entrada. O serviÃ§o de ingestÃ£o do OpenAI do Azure nos Seus Dados nÃ£o emprega mais habilidades personalizadas. ApÃ³s a migraÃ§Ã£o para a vetorizaÃ§Ã£o integrada, o processo de ingestÃ£o passou por algumas modificaÃ§Ãµes e, como resultado, apenas os seguintes ativos sÃ£o criados:
+
+, se um agendamento por hora ou por dia for especificado, caso contrÃ¡rio, o indexador Ã© limpo no final do processo de ingestÃ£o.
+
+O contÃªiner de partes nÃ£o estÃ¡ mais disponÃ­vel, pois essa funcionalidade agora Ã© inerentemente gerenciada por Pesquisa de IA do Azure .
+
+VocÃª precisa selecionar como deseja autenticar a conexÃ£o do Azure OpenAI, Pesquisa de IA do Azure  e Azure Blob Storage. VocÃª pode escolher uma
+
+identidade gerenciada atribuÃ­da pelo sistema
+
+como o tipo de autenticaÃ§Ã£o, o sistema preencherÃ¡ automaticamente a chave de API para que vocÃª se conecte aos recursos Pesquisa de IA do Azure , Azure OpenAI e Armazenamento de Blobs do Azure. Ao selecionar a
+
+identidade gerenciada atribuÃ­da pelo sistema
+
+, a autenticaÃ§Ã£o serÃ¡ baseada na
+
+A identidade gerenciada atribuÃ­da pelo sistema
+
+Ã© selecionada por padrÃ£o para seguranÃ§a.
+
+botÃ£o, ele validarÃ¡ automaticamente sua configuraÃ§Ã£o para usar o mÃ©todo de autenticaÃ§Ã£o selecionado. Se vocÃª encontrar um erro, consulte o
+
+artigo de atribuiÃ§Ãµes de funÃ§Ã£o
+
+para atualizar sua configuraÃ§Ã£o.
+
+Depois de corrigir a configuraÃ§Ã£o, selecione
+
+novamente para validar e continuar. Os usuÃ¡rios de API tambÃ©m podem
+
+com identidade gerenciada atribuÃ­da e chaves de API.
+
+VocÃª pode colar URLs e o serviÃ§o armazenarÃ¡ o conteÃºdo da pÃ¡gina da Web, usando-o ao gerar respostas do modelo. O conteÃºdo em URLs/endereÃ§os Web que vocÃª usa precisa ter as seguintes caracterÃ­sticas a serem ingeridas corretamente:
+
+Como usar seus dados com o OpenAI do Azure em modelos do Foundry â OpenAI do Azure | Microsoft Learn
+
+. NÃ£o Ã© possÃ­vel adicionar um endereÃ§o URL/Web com controle de acesso, como os que tÃªm uma senha.
+
+O tamanho do conteÃºdo em cada URL Ã© menor que 5 MB.
+
+O site pode ser baixado como um dos
+
+HÃ¡ suporte para apenas uma camada de links aninhados. SerÃ£o carregados no mÃ¡ximo 20 links da pÃ¡gina da Web.
+
+Depois de adicionar o URL/endereÃ§o da Web para ingestÃ£o de dados, as pÃ¡ginas da Web do seu URL sÃ£o buscadas e salvas no Armazenamento de Blobs do Azure com um nome de contÃªiner:
+
+. Cada URL serÃ¡ salva em um contÃªiner diferente dentro da conta. Em seguida, os arquivos sÃ£o indexados em um Ã­ndice Pesquisa de IA do Azure , que Ã© usado para recuperaÃ§Ã£o quando vocÃª estÃ¡ conversando com o modelo.
+
+Como os dados sÃ£o ingeridos na pesquisa de IA do Azure
+
+A partir de setembro de 2024, as APIs de ingestÃ£o mudaram para
+
+altera os contratos de API existentes. A vetorizaÃ§Ã£o integrada, uma nova oferta de Pesquisa de IA do Azure , utiliza habilidades predefinidas para agrupar e inserir os dados de entrada. O serviÃ§o de ingestÃ£o do OpenAI do Azure nos Seus Dados nÃ£o emprega mais habilidades personalizadas. ApÃ³s a migraÃ§Ã£o para a vetorizaÃ§Ã£o integrada, o processo de ingestÃ£o passou por algumas modificaÃ§Ãµes e, como resultado, apenas os seguintes ativos sÃ£o criados:
+
+, se um agendamento por hora ou por dia for especificado, caso contrÃ¡rio, o indexador Ã© limpo no final do processo de ingestÃ£o.
+
+O contÃªiner de partes nÃ£o estÃ¡ mais disponÃ­vel, pois essa funcionalidade agora Ã© inerentemente gerenciada por Pesquisa de IA do Azure .
+
+VocÃª precisa selecionar como deseja autenticar a conexÃ£o do Azure OpenAI, Pesquisa de IA do Azure  e Azure Blob Storage. VocÃª pode escolher uma
+
+identidade gerenciada atribuÃ­da pelo sistema
+
+como o tipo de autenticaÃ§Ã£o, o sistema preencherÃ¡ automaticamente a chave de API para que vocÃª se conecte aos recursos Pesquisa de IA do Azure , Azure OpenAI e Armazenamento de Blobs do Azure. Ao selecionar a
+
+identidade gerenciada atribuÃ­da pelo sistema
+
+, a autenticaÃ§Ã£o serÃ¡ baseada na
+
+A identidade gerenciada atribuÃ­da pelo sistema
+
+Ã© selecionada por padrÃ£o para seguranÃ§a.
+
+botÃ£o, ele validarÃ¡ automaticamente sua configuraÃ§Ã£o para usar o mÃ©todo de autenticaÃ§Ã£o selecionado. Se vocÃª encontrar um erro, consulte o
+
+artigo de atribuiÃ§Ãµes de funÃ§Ã£o
+
+para atualizar sua configuraÃ§Ã£o.
+
+Depois de corrigir a configuraÃ§Ã£o, selecione
+
+novamente para validar e continuar. Os usuÃ¡rios de API tambÃ©m podem
+
+com identidade gerenciada atribuÃ­da e chaves de API.
+
+banco de dados de vetor do Elasticsearch
+
+Um banco de dados Elasticsearch
+
+Um modelo de inserÃ§Ã£o. Ã possÃ­vel:
+
+Usar um modelo de inserÃ§Ã£o Azure OpenAI
+
+Traga seu prÃ³prio modelo de inserÃ§Ã£o hospedado no Elasticsearch.
+
+Prepare seus dados usando o notebook python disponÃ­vel em
+
+Usar a fonte de dados do Elasticsearch Ã© um recurso de visualizaÃ§Ã£o que estÃ¡ sujeito aos termos do ServiÃ§o de Acesso Limitado nos
+
+termos especÃ­ficos do serviÃ§o
+
+. VocÃª deve preencher e enviar um
+
+para solicitar acesso Ã  fonte de dados do Elasticsearch. O formulÃ¡rio solicita informaÃ§Ãµes sobre sua empresa e o cenÃ¡rio para o qual vocÃª planeja usar a fonte de dados do Elasticsearch. Depois de enviar o formulÃ¡rio, a equipe do Azure OpenAI irÃ¡ revisÃ¡-lo e enviar uma decisÃ£o por email dentro de 10 dias Ãºteis.
+
+Conectar o Elasticsearch ao Azure OpenAI em seus dados
+
+e obtenha suas informaÃ§Ãµes de conexÃ£o.
+
+e a chave de API codificada para se conectar ao banco de dados Elasticsearch. Em seguida, clique
+
+Selecione o Ã­ndice com o qual vocÃª deseja se conectar.
+
+(opcional) use um mapeamento de campo personalizado.
+
+personalizar o mapeamento de campo
+
+ao adicionar sua fonte de dados para definir os campos que serÃ£o mapeados ao responder perguntas ou usar os valores padrÃ£o.
+
+. Azure OpenAI Em Seus Dados fornece os seguintes tipos de pesquisa que vocÃª pode usar ao adicionar sua fonte de dados.
+
+Continue pelas telas que aparecem e selecione
+
+Azure OpenAI Em Seus Dados fornece os seguintes tipos de pesquisa que vocÃª pode usar ao adicionar sua fonte de dados.
+
+Para habilitar a pesquisa de vetor, vocÃª precisa de um modelo de inserÃ§Ã£o existente implantado no Azure recurso OpenAI ou hospedado no Elasticsearch. Selecione sua implantaÃ§Ã£o de embedding ao conectar seus dados e, em seguida, escolha um dos tipos de pesquisa vetorial em
+
+Executa anÃ¡lise e correspondÃªncia de consultas de forma rÃ¡pida e flexÃ­vel em campos pesquisÃ¡veis, utilizando termos ou frases em qualquer idioma suportado, com ou sem operadores.
+
+na sua conta OpenAI do Azure ao chamar o modelo de incorporaÃ§Ã£o.
+
+Permite que vocÃª encontre documentos semelhantes a uma determinada entrada de consulta com base nas inserÃ§Ãµes de vetor do conteÃºdo.
+
+ao adicionar sua fonte de dados para definir os campos que serÃ£o mapeados ao responder perguntas. Para personalizar o mapeamento de campo, selecione
+
+Usar mapeamento de campo personalizado
+
+ao adicionar sua fonte de dados. VocÃª pode fornecer vÃ¡rios campos para
+
+e deve incluir todos os campos que tÃªm texto pertencente ao seu caso de uso.
+
+Mapear esses campos corretamente ajuda a garantir que o modelo tenha melhor qualidade de resposta e citaÃ§Ã£o. AlÃ©m disso, vocÃª pode configurar isso
+
+Usar o Elasticsearch como uma fonte de dados por meio da API
+
+AlÃ©m de usar bancos de dados Elasticsearch no
+
+, vocÃª tambÃ©m pode usar seu banco de dados Elasticsearch usando a
+
+VocÃª pode conectar seu Ã­ndice de vetor do MongoDB Atlas com Azure OpenAI Em Seus Dados para inferÃªncia. VocÃª pode usÃ¡-lo por meio do
+
+modelo de incorporaÃ§Ã£o ada002 do OpenAI do Azure
+
+Para obter uma boa qualidade de recuperaÃ§Ã£o, verifique se o Ã­ndice de vetor foi criado com o modelo de incorporaÃ§Ã£o ada002 do OpenAI do Azure.
+
+Ã recomendÃ¡vel usar um dos seguintes modelos para o MongoDB Atlas
+
+HÃ¡ suporte apenas para o acesso Ã  rede pÃºblica. Verifique se o banco de dados permite acesso pÃºblico
+
+Se vocÃª quiser criar um novo Ã­ndice de pesquisa de vetor com seus documentos, poderÃ¡ usar o script
+
+para preparar seus dados para uso com Azure OpenAI Em Seus Dados.
+
+ConexÃ£o com a conta do MongoDB
+
+Para adicionar sua fonte de dados, primeiro vocÃª precisa criar uma conexÃ£o com o MongoDB Atlas. Essa conexÃ£o inclui informaÃ§Ãµes como autenticaÃ§Ã£o (nome de usuÃ¡rio e senha). Insira o ponto de extremidade da cadeia de conexÃ£o do Atlas do MongoDB usando o seguinte formato:
+
+mongodb+srv://{user_name}:{password}@{endpoint}/?appName={application_name}
+
+para obter mais informaÃ§Ãµes sobre mÃ©todos cadeia de conexÃ£o.
+
+Depois de criar uma conexÃ£o ou escolher uma conexÃ£o existente, vocÃª poderÃ¡ inserir as informaÃ§Ãµes para se conectar a um Ã­ndice de vetor especÃ­fico dentro dessa conta conectada. VocÃª precisa inserir o nome do banco de dados, da coleÃ§Ã£o e do Ã­ndice de vetor. Verifique se vocÃª inseriu as informaÃ§Ãµes corretamente para criar a conexÃ£o com Ãªxito.
+
+Para usar o MongoDB Atlas, vocÃª precisarÃ¡ de um modelo de inserÃ§Ã£o Azure OpenAI ada002. Esse modelo serÃ¡ criado para vocÃª se vocÃª ainda nÃ£o tiver um, o que resultarÃ¡ em uso na sua conta.
+
+Ao adicionar a fonte de dados do Atlas do MongoDB, vocÃª pode especificar campos de dados para mapear corretamente seus dados para recuperaÃ§Ã£o.
+
+Dados de conteÃºdo (obrigatÃ³rios): esse Ã© o conteÃºdo de texto principal de cada documento. Para vÃ¡rios campos, separe os valores com vÃ­rgulas, sem espaÃ§os.
+
+Campo de vetor (obrigatÃ³rio): o nome do campo no Ã­ndice de pesquisa do Atlas do MongoDB que contÃ©m os vetores.
+
+Nome do arquivo/tÃ­tulo/URL: usado para exibir mais informaÃ§Ãµes quando um documento Ã© referenciado no chat.
+
+Implantar em um Copilot (versÃ£o prÃ©via), Aplicativo Teams (versÃ£o prÃ©via) ou Aplicativo Web
+
+Depois de conectar Azure OpenAI aos seus dados, vocÃª pode implantÃ¡-lo usando o botÃ£o
+
+Isso oferece vÃ¡rias opÃ§Ãµes para implantar sua soluÃ§Ã£o.
+
+Aplicativo Teams (versÃ£o prÃ©via)
+
+VocÃª pode implantar em um copiloto no
+
+(versÃ£o prÃ©via) diretamente do
+
+, o que lhe permite levar experiÃªncias de conversaÃ§Ã£o aos diversos canais, como, por exemplo: Microsoft Teams, sites, Dynamics 365 e outros
+
+canais do ServiÃ§o de Bot do Azure
+
+. O tenant usado no Azure OpenAI e Copilot Studio (versÃ£o prÃ©via) deve ser o mesmo. Para obter mais informaÃ§Ãµes, consulte
+
+Utilize uma conexÃ£o com o Azure OpenAI nos seus dados
+
+A implantaÃ§Ã£o em um copiloto no Copilot Studio (versÃ£o prÃ©via) estÃ¡ disponÃ­vel apenas nas regiÃµes dos EUA.
+
+Um aplicativo do Teams permite que vocÃª traga experiÃªncia de conversa para seus usuÃ¡rios no Teams para melhorar a eficiÃªncia operacional e democratizar o acesso de informaÃ§Ãµes. Esse aplicativo do Teams Ã© configurado para usuÃ¡rios nos cenÃ¡rios de locatÃ¡rio da conta do Azure e de chat pessoal (chat nÃ£o em grupo).
+
+instalada. Essa Ã© uma extensÃ£o do VS Code que cria um scaffolding de projeto para seu aplicativo.
+
+(versÃ£o 16 ou 18) instalada. Para obter mais informaÃ§Ãµes, consulte
+
+Node.js tabela de compatibilidade de versÃ£o para o tipo de projeto
+
+Entre em sua conta de desenvolvedor
+
+(usando este link para obter uma conta de teste:
+
+aplicativos personalizados do Teams
+
+o upload de aplicativo personalizado
+
+Azure CLI (interface de linha de comando)
+
+instalada. Essa Ã© uma ferramenta de linha de comando multiplataforma para se conectar a Azure e executar comandos administrativos em Azure recursos. Para obter mais informaÃ§Ãµes sobre como configurar variÃ¡veis de ambiente, consulte a documentaÃ§Ã£o
+
+Sua conta Azure foi atribuÃ­da Ã  funÃ§Ã£o de
+
+Cognitive Services OpenAI Contributor
+
+do recurso Azure OpenAI que vocÃª estÃ¡ usando, permitindo que sua conta faÃ§a chamadas Ã  API do Azure OpenAI. Para obter mais informaÃ§Ãµes, confira
+
+ConfiguraÃ§Ã£o do OpenAI do Azure nos Seus Dados
+
+Adicionar atribuiÃ§Ã£o de funÃ§Ã£o a um recurso do OpenAI do Azure
+
+para obter instruÃ§Ãµes sobre como configurar essa funÃ§Ã£o no portal do Azure.
+
+VocÃª pode fazer a implantaÃ§Ã£o diretamente no aplicativo autÃ´nomo do Teams a partir do
+
+Depois de adicionar seus dados ao modelo de chat, selecione
+
+um novo aplicativo do Teams (versÃ£o prÃ©via)
+
+Insira o nome do aplicativo Teams e baixe o arquivo de .zip resultante.
+
+Extraia o arquivo .zip e abra a pasta em Visual Studio Code.
+
+na etapa de conexÃ£o de dados, copie e cole manualmente sua chave Pesquisa de IA do Azure  no arquivo
+
+. Sua chave de Pesquisa de IA do Azure  pode ser encontrada no
+
+Playground selecionando o botÃ£o
+
+com a chave localizada sob "Chave de Recurso do Azure Search." Se vocÃª escolheu
+
+a identidade gerenciada atribuÃ­da pelo sistema
+
+, ignore esta etapa. Saiba mais sobre diferentes opÃ§Ãµes de conexÃ£o de dados na seÃ§Ã£o
+
+Abra o terminal Visual Studio Code e faÃ§a logon no CLI do Azure, selecionando a conta Ã  qual vocÃª atribuiu a funÃ§Ã£o
+
+comando no terminal para fazer logon.
+
+Para depurar seu aplicativo, pressione a tecla
+
+no painel esquerdo. Em seguida, selecione o ambiente de depuraÃ§Ã£o na lista suspensa. Uma pÃ¡gina da Web Ã© aberta onde vocÃª pode conversar com seu copilot personalizado.
+
+A funÃ§Ã£o de citaÃ§Ã£o estÃ¡ disponÃ­vel somente em
+
+Depois de testar o copilot, vocÃª pode provisionar, implantar e publicar seu aplicativo do Teams selecionando a extensÃ£o do kit de ferramentas
+
+no painel esquerdo no Visual Studio Code. Execute os estÃ¡gios de provisionamento, implantaÃ§Ã£o e publicaÃ§Ã£o separados na seÃ§Ã£o
+
+. VocÃª pode ser solicitado a entrar em sua conta de Microsoft 365 em que vocÃª tem permissÃµes para carregar aplicativos personalizados e sua conta do Azure.
+
+Provisionar seu aplicativo: (instruÃ§Ãµes detalhadas em
+
+UsuÃ¡rio do OpenAI do ServiÃ§o Cognitivo
+
+Identidade Gerenciada AtribuÃ­da pelo UsuÃ¡rio
+
+VÃ¡ para o portal Azure e selecione o recurso
+
+recÃ©m-criado para seu copilot personalizado.
+
+Azure AtribuiÃ§Ãµes de FunÃ§Ã£o
+
+adicionar atribuiÃ§Ã£o de funÃ§Ã£o
+
+. Especifique os seguintes parÃ¢metros:
+
+Assinatura: a assinatura do seu recurso Azure OpenAI
+
+Grupo de recursos do recurso Azure OpenAI
+
+UsuÃ¡rio do ServiÃ§o Cognitivo OpenAI
+
+Implante seu aplicativo para Azure seguindo as instruÃ§Ãµes em
+
+Publique seu aplicativo no Teams seguindo as instruÃ§Ãµes no
+
+Seu aplicativo Teams destina-se a ser usado no mesmo inquilino da sua conta do Azure utilizada durante a configuraÃ§Ã£o, pois ele Ã© configurado com seguranÃ§a como padrÃ£o para uso de inquilino Ãºnico. Usar esse aplicativo com uma conta do Teams nÃ£o associada ao locatÃ¡rio Azure usado durante a instalaÃ§Ã£o resultarÃ¡ em um erro.
+
+O arquivo README em seu aplicativo teams tem detalhes e dicas adicionais. AlÃ©m disso, consulte
+
+Tutorial â Criar Copilot Personalizado usando o Teams
+
+A implantaÃ§Ã£o em um aplicativo Web autÃ´nomo permite que vocÃª e seus usuÃ¡rios interajam com modelos de chat por meio de uma interface grÃ¡fica do usuÃ¡rio. Consulte
+
+Use o Azure aplicativo Web OpenAI
+
+Configurar o acesso e a rede para o OpenAI do Azure nos Seus Dados
+
+VocÃª pode usar o OpenAI do Azure nos Seus Dados e proteger dados e recursos com redes virtuais, pontos de extremidade privados e o controle de acesso baseado em funÃ§Ã£o do Microsoft Entra ID. VocÃª tambÃ©m pode restringir os documentos que podem ser usados em respostas para diferentes usuÃ¡rios com filtros de seguranÃ§a Pesquisa de IA do Azure . Confira
+
+ConfiguraÃ§Ã£o do acesso e da rede do OpenAI do Azure nos Seus Dados
+
+Use as seÃ§Ãµes a seguir para saber como melhorar a qualidade das respostas fornecidas pelo modelo.
+
+Quando os dados sÃ£o ingeridos no Pesquisa de IA do Azure , vocÃª pode modificar as seguintes configuraÃ§Ãµes adicionais no estÃºdio ou na
+
+Tamanho da parte (versÃ£o prÃ©via)
+
+Azure OpenAI Em Seus Dados processa seus documentos dividindo-os em partes antes de ingeri-los. O tamanho da parte Ã© o tamanho mÃ¡ximo em termos do nÃºmero de tokens de qualquer parte no Ã­ndice de pesquisa. O tamanho do bloco e o nÃºmero de documentos recuperados juntos controlam a quantidade de informaÃ§Ãµes (tokens) incluÃ­das no prompt enviado ao modelo. Em geral, o tamanho da parte multiplicado pelo nÃºmero de documentos recuperados Ã© o nÃºmero total de tokens enviados para o modelo.
+
+Definir o tamanho da parte para o seu caso de uso
+
+O tamanho do bloco padrÃ£o Ã© de 1.024 tokens. No entanto, dada a exclusividade de seus dados, vocÃª pode encontrar um tamanho de bloco diferente (como 256, 512 ou 1.536 tokens) mais eficaz.
+
+Ajustar o tamanho do chunk pode melhorar o desempenho do chatbot. Embora encontrar o tamanho ideal da parte exija alguma tentativa e erro, comece considerando a natureza do conjunto de dados. Um tamanho de parte menor geralmente Ã© melhor para conjuntos de dados com fatos diretos e menos contexto, enquanto um tamanho de parte maior pode ser benÃ©fico para informaÃ§Ãµes mais contextuais, embora isso possa afetar o desempenho de recuperaÃ§Ã£o.
+
+Um tamanho de bloco pequeno como 256 produz blocos mais granulares. Esse tamanho tambÃ©m significa que o modelo utilizarÃ¡ menos tokens para gerar sua saÃ­da (a menos que o nÃºmero de documentos recuperados seja muito alto), potencialmente custando menos. Partes menores tambÃ©m significam que o modelo nÃ£o precisa processar e interpretar seÃ§Ãµes longas de texto, reduzindo o ruÃ­do e a distraÃ§Ã£o. No entanto, essa granularidade e foco representam um problema em potencial. InformaÃ§Ãµes importantes podem nÃ£o estar entre os fragmentos mais relevantes recuperados, especialmente se o nÃºmero de documentos recuperados estiver configurado com um valor baixo, como 3.
+
+Tenha em mente que alterar o tamanho do bloco requer que seus documentos sejam reprocessados, portanto, Ã© Ãºtil primeiro ajustar os parÃ¢metros de tempo de execuÃ§Ã£o, como a rigorosidade e o nÃºmero de documentos recuperados. Considere alterar o tamanho da parte se vocÃª ainda nÃ£o estiver obtendo os resultados desejados:
+
+Se vocÃª estiver encontrando um alto nÃºmero de respostas, como "NÃ£o sei" para perguntas com respostas que devem estar em seus documentos, considere reduzir o tamanho da parte para 256 ou 512 para melhorar a granularidade.
+
+Se o chatbot estiver fornecendo alguns detalhes corretos, mas faltando outros, o que se tornarÃ¡ evidente nas citaÃ§Ãµes, aumentar o tamanho da parte para 1.536 pode ajudar a capturar mais informaÃ§Ãµes contextuais.
+
+VocÃª pode modificar as seguintes configuraÃ§Ãµes adicionais na seÃ§Ã£o
+
+. VocÃª nÃ£o precisa reingestar seus dados ao atualizar esses parÃ¢metros.
+
+Restrinja respostas aos seus dados
+
+Esse sinalizador configura a abordagem do chatbot para lidar com consultas nÃ£o relacionadas Ã  fonte de dados ou quando documentos de pesquisa sÃ£o insuficientes para uma resposta completa. Quando essa configuraÃ§Ã£o Ã© desabilitada, o modelo complementa suas respostas com seu prÃ³prio conhecimento, alÃ©m de seus documentos. Quando essa configuraÃ§Ã£o estÃ¡ habilitada, o modelo tenta contar apenas com seus documentos para respostas. Esse Ã© o
+
+parÃ¢metro na API e definido como true por padrÃ£o.
+
+Esse parÃ¢metro Ã© um inteiro que pode ser definido como 3, 5, 10 ou 20 e controla o nÃºmero de partes de documento fornecidas para o modelo de linguagem grande para formular a resposta final. Por padrÃ£o, isso Ã© definido como 5. O processo de pesquisa pode ser barulhento e, Ã s vezes, devido ao agrupamento, informaÃ§Ãµes relevantes podem ser distribuÃ­das entre vÃ¡rias partes no Ã­ndice de pesquisa. Selecionar um nÃºmero top-K, como 5, garante que o modelo possa extrair informaÃ§Ãµes relevantes, apesar das limitaÃ§Ãµes inerentes de pesquisa e agrupamento. No entanto, aumentar para um nÃºmero muito alto pode potencialmente distrair o modelo. AlÃ©m disso, o nÃºmero mÃ¡ximo de documentos que podem ser usados efetivamente depende da versÃ£o do modelo, pois cada um tem um tamanho de contexto e capacidade diferentes para lidar com documentos. Se vocÃª descobrir que as respostas estÃ£o faltando contexto importante, tente aumentar esse parÃ¢metro. Esse Ã© o
+
+parÃ¢metro na API e Ã© 5 por padrÃ£o.
+
+Determina a agressividade do sistema na filtragem de documentos de pesquisa com base em suas pontuaÃ§Ãµes de similaridade. O sistema consulta o Azure Search ou outros repositÃ³rios de documentos e, em seguida, decide quais documentos fornecer para modelos de linguagem de grande porte, como o ChatGPT. Filtrar documentos irrelevantes pode melhorar significativamente o desempenho do chatbot de ponta a ponta. Alguns documentos serÃ£o excluÃ­dos dos resultados de K superior se tiverem pontuaÃ§Ãµes de similaridade baixas antes de encaminhÃ¡-los para o modelo. Isso Ã© controlado por um valor inteiro que varia de 1 a 5. Definir esse valor como 1 significa que o sistema filtrarÃ¡ minimamente documentos com base na similaridade de pesquisa com a consulta do usuÃ¡rio. Por outro lado, uma configuraÃ§Ã£o de 5 indica que o sistema filtrarÃ¡ agressivamente documentos, aplicando um limite de similaridade muito alto. Se vocÃª descobrir que o chatbot omite informaÃ§Ãµes relevantes, reduza a rigidez do filtro (defina o valor mais prÃ³ximo de 1) para incluir mais documentos. Por outro lado, se documentos irrelevantes distrairem as respostas, aumente o limite (defina o valor mais prÃ³ximo de 5). Esse Ã© o
+
+parÃ¢metro na API e definido como 3 por padrÃ£o.
+
+Ã possÃ­vel que o modelo retorne
+
+na API para documentos recuperados da fonte de dados, mas nÃ£o incluÃ­dos na citaÃ§Ã£o. Isso poderÃ¡ ser Ãºtil para depuraÃ§Ã£o e vocÃª poderÃ¡ controlar esse comportamento modificando a
+
+e os parÃ¢metros de runtime dos
+
+VocÃª pode definir uma mensagem do sistema para orientar a resposta do modelo ao usar Azure OpenAI em seus dados. Essa mensagem permite personalizar suas respostas com base no padrÃ£o de geraÃ§Ã£o aumentada por recuperaÃ§Ã£o (RAG) usado pelo Azure OpenAI Em Seus Dados. A mensagem do sistema Ã© usada alÃ©m de um prompt de base interno para fornecer a experiÃªncia. Para dar suporte a isso, truncamos a mensagem do sistema apÃ³s um
+
+para garantir que o modelo possa responder perguntas usando seus dados. Se vocÃª estiver definindo um comportamento extra sobre a experiÃªncia padrÃ£o, verifique se o prompt do sistema Ã© detalhado e explique a personalizaÃ§Ã£o exata esperada.
+
+Depois de selecionar adicionar seu conjunto de dados, vocÃª poderÃ¡ usar a seÃ§Ã£o
+
+VocÃª pode definir uma funÃ§Ã£o para seu assistente que vocÃª deseja. Por exemplo, se vocÃª estiver criando um bot de suporte, poderÃ¡ adicionar
+
+"VocÃª Ã© um assistente de suporte a incidentes especializado que ajuda os usuÃ¡rios a resolver novos problemas".
+
+Definir o tipo de dados que estÃ£o sendo recuperados
+
+VocÃª tambÃ©m pode adicionar a natureza dos dados que estÃ¡ fornecendo ao assistente.
+
+Defina o tÃ³pico ou o escopo do seu conjunto de dados, como "relatÃ³rio financeiro", "documento acadÃªmico" ou "relatÃ³rio de incidentes". Por exemplo, para obter suporte tÃ©cnico, vocÃª pode adicionar
+
+"VocÃª responde a consultas usando informaÃ§Ãµes de incidentes semelhantes nos documentos recuperados".
+
+Se seus dados tiverem determinadas caracterÃ­sticas, vocÃª poderÃ¡ adicionar esses detalhes Ã  mensagem do sistema. Por exemplo, se seus documentos estiverem em japonÃªs, vocÃª poderÃ¡ adicionar
+
+"VocÃª recupera documentos japoneses e deve lÃª-los cuidadosamente em japonÃªs e responder em japonÃªs".
+
+Se seus documentos incluirem dados estruturados, como tabelas de um relatÃ³rio financeiro, vocÃª tambÃ©m poderÃ¡ adicionar esse fato ao prompt do sistema. Por exemplo, se seus dados tiverem tabelas, vocÃª poderÃ¡ adicionar
+
+"VocÃª recebe dados em forma de tabelas relativas a resultados financeiros e deve ler a tabela linha por linha para executar cÃ¡lculos para responder Ã s perguntas do usuÃ¡rio".
+
+VocÃª tambÃ©m pode alterar a saÃ­da do modelo definindo uma mensagem do sistema. Por exemplo, se vocÃª quiser garantir que as respostas do assistente estejam em francÃªs, poderÃ¡ adicionar um prompt como
+
+"VocÃª Ã© um assistente de IA que ajuda os usuÃ¡rios que entendem o francÃªs a encontrar informaÃ§Ãµes. As perguntas do usuÃ¡rio podem ser em inglÃªs ou francÃªs. Leia os documentos recuperados com cuidado e responda em francÃªs. Traduza o conhecimento de documentos para francÃªs para garantir que todas as respostas estejam em francÃªs."
+
+Reafirmar o comportamento crÃ­tico
+
+O OpenAI do Azure nos Seus Dados funciona enviando instruÃ§Ãµes para um modelo de linguagem grande na forma de solicitaÃ§Ãµes para responder Ã s consultas do usuÃ¡rio usando seus dados. Se houver um determinado comportamento crÃ­tico para o aplicativo, vocÃª poderÃ¡ repetir o comportamento na mensagem do sistema para aumentar sua precisÃ£o. Por exemplo, para orientar o modelo a responder somente de documentos, vocÃª pode adicionar "
+
+Responda usando apenas documentos recuperados e sem usar seu conhecimento. Gere citaÃ§Ãµes para recuperar documentos para cada declaraÃ§Ã£o em sua resposta. Se a pergunta do usuÃ¡rio nÃ£o puder ser respondida usando documentos recuperados, explique o raciocÃ­nio por trÃ¡s do motivo pelo qual os documentos sÃ£o relevantes para consultas de usuÃ¡rio. Em qualquer caso, nÃ£o responda usando seu prÃ³prio conhecimento."
+
+A mensagem do sistema Ã© usada para modificar como o assistente gpt responde a uma pergunta do usuÃ¡rio com base na documentaÃ§Ã£o recuperada. Isso nÃ£o afeta o processo de recuperaÃ§Ã£o. Se vocÃª quiser fornecer instruÃ§Ãµes para o processo de recuperaÃ§Ã£o, Ã© melhor incluÃ­-las nas perguntas.
+
+A mensagem do sistema Ã© apenas uma orientaÃ§Ã£o. O modelo pode nÃ£o seguir todas as instruÃ§Ãµes especificadas porque foi preparado com determinados comportamentos, como a objetividade, e evitando declaraÃ§Ãµes controversas. Comportamento inesperado pode ocorrer se a mensagem do sistema contradiz esses comportamentos.
+
+Limite as respostas aos seus dados
+
+Essa opÃ§Ã£o incentiva o modelo a responder apenas usando seus dados e Ã© selecionada por padrÃ£o. Se vocÃª desmarcar essa opÃ§Ã£o, o modelo poderÃ¡ aplicar mais facilmente seu conhecimento interno para responder. Determine a seleÃ§Ã£o correta com base em seu caso de uso e cenÃ¡rio.
+
+Use as prÃ¡ticas a seguir para obter melhores resultados ao conversar com o modelo.
+
+Antes de iniciar uma nova conversa (ou fazer uma pergunta que nÃ£o esteja relacionada Ã s anteriores), desmarque o histÃ³rico do chat.
+
+Obter respostas diferentes para a mesma pergunta entre o primeiro turno de conversaÃ§Ã£o e as prÃ³ximas voltas pode ser esperado porque o histÃ³rico da conversa altera o estado atual do modelo. Se vocÃª receber respostas incorretas, relate-a como um bug de qualidade.
+
+Se vocÃª nÃ£o estiver satisfeito com a resposta do modelo para uma pergunta especÃ­fica, tente tornar a pergunta mais especÃ­fica ou mais genÃ©rica para ver como o modelo responde e reenquadrar sua pergunta adequadamente.
+
+A solicitaÃ§Ã£o de cadeia de pensamento
+
+tem se mostrado eficaz para fazer com que o modelo produza saÃ­das desejadas para perguntas/tarefas complexas.
+
+Evite fazer perguntas longas e divida-as em vÃ¡rias perguntas, se possÃ­vel. Os modelos gpt tÃªm limites no nÃºmero de tokens que podem aceitar. Os limites de token sÃ£o contados para: a pergunta do usuÃ¡rio, a mensagem do sistema, os documentos de pesquisa recuperados (partes), prompts internos, o histÃ³rico da conversa (se houver) e a resposta. Se a pergunta exceder o limite do token, ela serÃ¡ truncada.
+
+Atualmente, a pesquisa de palavra-chave e a pesquisa semÃ¢ntica no Azure OpenAI On Your Data oferecem suporte a consultas no mesmo idioma dos dados no Ã­ndice. Por exemplo, se os dados estiverem em japonÃªs, as consultas de entrada tambÃ©m precisarÃ£o estar em japonÃªs. Para recuperaÃ§Ã£o de documento entre linguagens, recomendamos a criaÃ§Ã£o do Ã­ndice com a
+
+Para ajudar a melhorar a qualidade da recuperaÃ§Ã£o de informaÃ§Ãµes e da resposta do modelo, recomendamos habilitar a
+
+para os seguintes idiomas: inglÃªs, francÃªs, espanhol, portuguÃªs, italiano, alemÃ£o, chinÃªs(Zh), japonÃªs, coreano, russo, Ã¡rabe
+
+Ã recomendÃ¡vel usar uma mensagem do sistema para informar ao modelo que seus dados estÃ£o em outro idioma. Por exemplo:
+
+VocÃª Ã© um assistente de IA projetado para ajudar os usuÃ¡rios a extrair informaÃ§Ãµes de documentos japoneses recuperados. Examine cuidadosamente os documentos japoneses antes de formular uma resposta. A consulta do usuÃ¡rio estarÃ¡ em japonÃªs e vocÃª tambÃ©m deverÃ¡ atender em japonÃªs."
+
+Se vocÃª tiver documentos em vÃ¡rios idiomas, recomendamos criar um novo Ã­ndice para cada idioma e conectÃ¡-los separadamente a Azure OpenAI.
+
+VocÃª pode enviar uma solicitaÃ§Ã£o de streaming usando o
+
+parÃ¢metro, permitindo que os dados sejam enviados e recebidos incrementalmente, sem aguardar toda a resposta da API. Isso pode melhorar o desempenho e a experiÃªncia do usuÃ¡rio, especialmente para dados grandes ou dinÃ¢micos.
+
+            "type": "AzureCognitiveSearch",
+
+                "endpoint": "'$AZURE_AI_SEARCH_ENDPOINT'",
+
+                "key": "'$AZURE_AI_SEARCH_API_KEY'",
+
+                "indexName": "'$AZURE_AI_SEARCH_INDEX'"
+
+            "content": "What are the differences between Azure Machine Learning and Foundry Tools?"
+
+HistÃ³rico de conversas para obter melhores resultados
+
+Quando vocÃª conversa com um modelo, fornecer um histÃ³rico do chat ajudarÃ¡ o modelo a retornar resultados de maior qualidade. VocÃª nÃ£o precisa incluir a
+
+propriedade das mensagens do assistente em suas solicitaÃ§Ãµes de API para obter melhor qualidade de resposta. Consulte
+
+a documentaÃ§Ã£o de referÃªncia da API
+
+Alguns modelos Azure OpenAI permitem que vocÃª defina parÃ¢metros
+
+para habilitar a chamada de funÃ§Ã£o. VocÃª pode configurar a chamada de funÃ§Ã£o por meio
+
+estiverem na solicitaÃ§Ã£o, a polÃ­tica a seguir serÃ¡ aplicada.
+
+, as ferramentas serÃ£o ignoradas e somente as fontes de dados serÃ£o utilizadas para gerar a resposta.
+
+nÃ£o for especificado ou especificado como
+
+ou um objeto, as fontes de dados serÃ£o ignoradas e a resposta conterÃ¡ o nome das funÃ§Ãµes selecionadas e os argumentos, se houver. Mesmo que o modelo decida que nenhuma funÃ§Ã£o estÃ¡ selecionada, as fontes de dados ainda serÃ£o ignoradas.
+
+Se a polÃ­tica acima nÃ£o atender Ã  sua necessidade considere outras opÃ§Ãµes, por exemplo:
+
+Estimativa de uso de token para Azure OpenAI com seus dados
+
+Azure OpenAI On Your Data Retrieval Augmented Generation (RAG) Ã© um serviÃ§o que tira proveito de um serviÃ§o de pesquisa (como o Pesquisa de IA do Azure ) e da geraÃ§Ã£o (modelos Azure OpenAI) para permitir que os usuÃ¡rios obtenham respostas para suas perguntas com base nos dados fornecidos.
+
+Como parte desse pipeline de RAG, existem trÃªs etapas em um alto nÃ­vel:
+
+Reformular a consulta do usuÃ¡rio em uma lista de intenÃ§Ãµes de pesquisa. Isso Ã© feito fazendo uma chamada para o modelo com um prompt que inclui instruÃ§Ãµes, a pergunta do usuÃ¡rio e o histÃ³rico de conversas. Vamos chamar isso de uma
+
+Para cada intenÃ§Ã£o, mÃºltiplos fragmentos de documento sÃ£o recuperados do serviÃ§o de pesquisa. Depois de filtrar partes irrelevantes com base no limite de rigidez especificado pelo usuÃ¡rio e reclassificar/agregar as partes com base na lÃ³gica interna, o nÃºmero de blocos do documento especificado pelo usuÃ¡rio Ã© escolhido.
+
+Essas partes de documento, juntamente com a pergunta do usuÃ¡rio, o histÃ³rico de conversas, as informaÃ§Ãµes de funÃ§Ã£o e as instruÃ§Ãµes sÃ£o enviadas ao modelo para gerar a resposta do modelo final. Vamos chamar isso de
+
+No total, hÃ¡ duas chamadas feitas para o modelo:
+
+Para processar a intenÃ§Ã£o: a estimativa de token para a
+
+inclui aquelas para a pergunta do usuÃ¡rio, histÃ³rico de conversa e as instruÃ§Ãµes enviadas ao modelo para geraÃ§Ã£o de intenÃ§Ã£o.
+
+Para gerar a resposta: a estimativa de token para a
+
+inclui aquelas para a pergunta do usuÃ¡rio, histÃ³rico de conversaÃ§Ã£o, a lista recuperada de partes do documento, informaÃ§Ãµes de funÃ§Ã£o e as instruÃ§Ãµes enviadas a ele para geraÃ§Ã£o.
+
+Os tokens de saÃ­da gerados pelo modelo (intenÃ§Ã£o e resposta) precisam ser levados em conta para a estimativa total do token. Resumir todas as quatro colunas abaixo fornece o total mÃ©dio de tokens usados para gerar uma resposta.
+
+Contagem de tokens de solicitaÃ§Ã£o de geraÃ§Ã£o
+
+Contagem de tokens de prompt de intenÃ§Ã£o
+
+Contagem de tokens de intenÃ§Ã£o
+
+Os nÃºmeros acima sÃ£o baseados em testes em um conjunto de dados com:
+
+MÃ©dia de 10 tokens por pergunta
+
+4 turnos de diÃ¡logo por conversa em mÃ©dia
+
+NÃºmero de documentos recuperados
+
+Limitar respostas a dados ingeridos?
+
+Essas estimativas variarÃ£o de acordo com os valores definidos para os parÃ¢metros acima. Por exemplo, se o nÃºmero de documentos recuperados for definido como 10 e a restriÃ§Ã£o for definida como 1, a contagem de tokens aumentarÃ¡. Se as respostas retornadas nÃ£o estiverem limitadas aos dados ingeridos, haverÃ¡ menos instruÃ§Ãµes fornecidas ao modelo e o nÃºmero de tokens diminuirÃ¡.
+
+As estimativas tambÃ©m dependem da natureza dos documentos e das perguntas que estÃ£o sendo feitas. Por exemplo, se as perguntas forem abertas, as respostas provavelmente serÃ£o mais longas. Da mesma forma, uma mensagem de sistema mais longa contribuiria para um prompt mais longo que consome mais tokens e, se o histÃ³rico da conversa for longo, o prompt serÃ¡ mais longo.
+
+Tokens mÃ¡ximos para mensagem do sistema
+
+A tabela acima mostra o nÃºmero mÃ¡ximo de tokens que podem ser usados para a
+
+. Para ver os tokens mÃ¡ximos para a resposta do modelo, consulte o
+
+. AlÃ©m disso, o seguinte tambÃ©m consome tokens:
+
+A meta solicitaÃ§Ã£o: se vocÃª limitar as respostas do modelo ao conteÃºdo de dados de base (
+
+na API), o nÃºmero mÃ¡ximo de tokens serÃ¡ superior. Caso contrÃ¡rio (por exemplo, se
+
+) o mÃ¡ximo serÃ¡ menor. Esse nÃºmero Ã© variÃ¡vel dependendo do tamanho do token do histÃ³rico de perguntas e conversas do usuÃ¡rio. Essa estimativa inclui a solicitaÃ§Ã£o bÃ¡sica e as solicitaÃ§Ãµes de reescrita de consulta para recuperaÃ§Ã£o.
+
+Pergunta e histÃ³rico do usuÃ¡rio: variÃ¡vel, mas limitada a 2.000 tokens.
+
+Documentos recuperados (partes): o nÃºmero de tokens usados pelas partes de documento recuperadas depende de vÃ¡rios fatores. O limite superior para isso Ã© o nÃºmero de partes de documento recuperadas multiplicadas pelo tamanho da parte. No entanto, serÃ¡ truncado com base nos tokens disponÃ­veis para o modelo especÃ­fico que estÃ¡ sendo usado apÃ³s a contagem dos demais campos.
+
+20% dos tokens disponÃ­veis sÃ£o reservados para a resposta do modelo. Os 80% restantes de tokens disponÃ­veis incluem o meta prompt, o histÃ³rico de perguntas e conversas do usuÃ¡rio e a mensagem do sistema. O orÃ§amento restante de tokens Ã© usado pelas partes de documento recuperados.
+
+Para calcular o nÃºmero de tokens consumidos pela sua entrada (como sua pergunta, as informaÃ§Ãµes de mensagem/funÃ§Ã£o do sistema), use o exemplo de cÃ³digo a seguir.
+
+    GPT2_TOKENIZER = tiktoken.get_encoding("gpt2")
+
+    def estimate_tokens(self, text: str) -> int:
+
+        return len(self.GPT2_TOKENIZER.encode(text))
+
+token_output = TokenEstimator.estimate_tokens(input_text)
+
+Para solucionar problemas de operaÃ§Ãµes com falha, sempre procure por erros ou avisos especificados na resposta da API ou no
+
+. Aqui estÃ£o alguns dos erros e avisos comuns:
+
+Trabalhos de ingestÃ£o com falha
+
+Problemas de limitaÃ§Ãµes de cota
+
+NÃ£o foi possÃ­vel criar um Ã­ndice com o nome X no serviÃ§o Y. A cota de Ã­ndice foi excedida para esse serviÃ§o. Primeiro, vocÃª deve excluir Ã­ndices nÃ£o utilizados, adicionar um atraso entre solicitaÃ§Ãµes de criaÃ§Ã£o de Ã­ndice ou atualizar o serviÃ§o para limites mais altos.
+
+A cota de indexador padrÃ£o de X foi excedida para esse serviÃ§o. Atualmente, vocÃª tem X indexadores padrÃ£o. VocÃª deve excluir indexadores nÃ£o utilizados primeiro, alterar o indexador 'executionMode' ou atualizar o serviÃ§o para limites mais altos.
+
+Atualize para um tipo de preÃ§o mais alto ou exclua ativos nÃ£o utilizados.
+
+Problemas de tempo limite de prÃ©-processamento
+
+NÃ£o foi possÃ­vel executar a habilidade porque a solicitaÃ§Ã£o da API Web falhou
+
+NÃ£o foi possÃ­vel executar a habilidade porque a resposta de habilidade da API Web Ã© invÃ¡lida
+
+Divida os documentos de entrada em documentos menores e tente novamente.
+
+Essa solicitaÃ§Ã£o nÃ£o estÃ¡ autorizada a executar esta operaÃ§Ã£o
+
+Isso significa que a conta de armazenamento nÃ£o estÃ¡ acessÃ­vel com as credenciais fornecidas. Nesse caso, examine as credenciais da conta de armazenamento passadas para a API e verifique se a conta de armazenamento nÃ£o estÃ¡ oculta atrÃ¡s de um ponto de extremidade privado (se um ponto de extremidade privado nÃ£o estiver configurado para esse recurso).
+
+503 erros ao enviar consultas com Pesquisa de IA do Azure
+
+Cada mensagem de usuÃ¡rio pode se traduzir em vÃ¡rias consultas de pesquisa, todas enviadas para o recurso de pesquisa em paralelo. Isso pode produzir um comportamento de limitaÃ§Ã£o quando o nÃºmero de rÃ©plicas e partiÃ§Ãµes de procura for baixo. O nÃºmero mÃ¡ximo de consultas por segundo que uma Ãºnica partiÃ§Ã£o e uma Ãºnica rÃ©plica podem dar suporte pode nÃ£o ser suficiente. Nesse caso, considere aumentar suas rÃ©plicas e partiÃ§Ãµes ou adicionar lÃ³gica de suspensÃ£o/repetiÃ§Ã£o em seu aplicativo. Consulte a documentaÃ§Ã£o
+
+Disponibilidade regional e suporte a modelos
+
+O Azure OpenAI On Your Data estÃ¡ obsoleto e se aproximando da aposentadoria. O serviÃ§o serÃ¡ desativado em 14 de outubro de 2026
+
+A Microsoft parou de integrar novos modelos no Azure OpenAI On Your Data. Esse recurso suporta apenas os seguintes modelos:
+
+GPT-4o (versÃµes 2024-05-13, 2024-08-06 e 20-11-2024)
+
+GPT-4o-mini (versÃ£o 2024-07-18)
+
+Recomendamos que vocÃª migre as cargas de trabalho do Azure OpenAI On Your Data para o
+
+para recuperar conteÃºdo e gerar respostas fundamentadas baseadas nos seus dados. Para comeÃ§ar, veja como
+
+conectar a uma base de conhecimento Foundry IQ
+
+Para saber a disponibilidade regional, consulte
+
+Disponibilidade regional dos Modelos do Foundry comercializados pelo Azure
+
+Comece a utilizar seus dados com Azure OpenAI
+
+Azure OpenAI em sua rede de dados e configuraÃ§Ã£o de acesso
+
+IntroduÃ§Ã£o Ã  engenharia de prompt
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

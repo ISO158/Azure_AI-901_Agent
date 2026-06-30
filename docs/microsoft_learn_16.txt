@@ -1,0 +1,29 @@
+Get started with AI applications and agents on Azure
+
+Learn how to get started with AI workloads and solutions in Microsoft Foundry. Start with a basic introduction and then dive into common AI workloads like:
+
+Before starting this learning path, you should already have a basic understanding of computing concepts and Python.
+
+Would you like to request an achievement code?
+
+Learn how Microsoft enables you to build AI with the latest technology, securely, and at scale.
+
+Get started with generative AI and agents in Azure
+
+Learn how to use generative AI models and agents with Microsoft Foundry.
+
+Get started with text analysis in Azure
+
+Learn how to use both general-purpose AI models and Azure Language in Foundry Tools, then build a lightweight Python client application that analyzes text.
+
+Get started with speech in Azure
+
+Learn how to recognize and synthesize speech using Azure Speech in Foundry Tools.
+
+Get started with computer vision in Azure
+
+This module introduces computer vision capabilities in Foundry, focusing on how developers can analyze images and generate visual content using multimodal, imageâgeneration, and videoâgeneration models.
+
+Get started with AI-powered information extraction in Azure
+
+AI gives you the power to unlock insights from your data. Learn how to use Azure Content Understanding in Foundry Tools to extract information from content.

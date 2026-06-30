@@ -1,0 +1,77 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que Ã© o reconhecimento de entidades nomeadas (NER) na Linguagem do Azure?
+
+O NER (reconhecimento de entidade nomeada) Ã© uma
+
+do Azure Language. O recurso NER pode identificar e categorizar entidades em texto nÃ£o estruturado, como pessoas, locais, organizaÃ§Ãµes e quantidades. O recurso NER predefinido tem uma lista predefinida de
+
+. O recurso NER personalizado permite que vocÃª treine o modelo para reconhecer entidades especializadas especÃ­ficas ao seu caso de uso.
+
+sÃ£o instruÃ§Ãµes de introduÃ§Ã£o para orientar vocÃª a fazer solicitaÃ§Ãµes para o serviÃ§o.
+
+contÃªm instruÃ§Ãµes para usar o serviÃ§o de maneiras mais especÃ­ficas ou personalizadas.
+
+explicaÃ§Ãµes detalhadas sobre a funcionalidade e os recursos do serviÃ§o.
+
+Para usar esse recurso, vocÃª envia dados para anÃ¡lise e manipula a saÃ­da da API em seu aplicativo. A anÃ¡lise Ã© realizada no estado em que se encontra, sem nenhuma personalizaÃ§Ã£o adicionada ao modelo usado nos seus dados.
+
+Crie um recurso de Azure Language no Foundry Tools, que concede acesso aos recursos oferecidos pelo Language. Gera uma senha (chamada "chave") e uma URL de ponto de extremidade que vocÃª usa para autenticar solicitaÃ§Ãµes de API.
+
+Crie uma solicitaÃ§Ã£o usando a API REST ou a biblioteca de cliente para C#, Java, JavaScript e Python. VocÃª tambÃ©m pode enviar chamadas assÃ­ncronas com uma solicitaÃ§Ã£o em lote para combinar solicitaÃ§Ãµes de API para vÃ¡rios recursos em uma sÃ³ chamada.
+
+Envie a solicitaÃ§Ã£o que contÃ©m seus dados de texto. A chave e o ponto de extremidade sÃ£o usados para autenticaÃ§Ã£o.
+
+Transmita por streaming ou armazene a resposta localmente.
+
+IntroduÃ§Ã£o ao reconhecimento de entidade nomeada
+
+Para usar o reconhecimento de entidade nomeada, vocÃª envia um texto nÃ£o estruturado para anÃ¡lise e processa a saÃ­da da API no aplicativo. A anÃ¡lise Ã© realizada no estado em que se encontra, sem nenhuma personalizaÃ§Ã£o adicional para o modelo usado em seus dados. HÃ¡ duas maneiras de usar o reconhecimento de entidade nomeada:
+
+A Foundry Ã© uma plataforma baseada na Web que permite que vocÃª use o reconhecimento de entidade nomeada com exemplos de texto com seus prÃ³prios dados ao se inscrever. Para obter mais informaÃ§Ãµes, consulte o
+
+API REST ou biblioteca de clientes (SDK do Azure)
+
+Integre o reconhecimento de entidade nomeada aos aplicativos usando a API REST ou a biblioteca de clientes disponÃ­vel em uma variedade de idiomas. Para saber mais, confira o
+
+inÃ­cio rÃ¡pido do reconhecimento de entidade nomeada
+
+DocumentaÃ§Ã£o de referÃªncia e exemplos de cÃ³digo
+
+Ao usar esse recurso em seus aplicativos, consulte a seguinte documentaÃ§Ã£o de referÃªncia e exemplos para o Azure Language in Foundry Tools:
+
+OpÃ§Ã£o/idioma de desenvolvimento
+
+Um sistema de IA consiste em mais do que apenas sua tecnologia principal. Ele tambÃ©m inclui as pessoas que o operam, as pessoas que seu uso afeta e o contexto de implantaÃ§Ã£o mais amplo.
+
+Todos esses elementos interconectados moldam a eficÃ¡cia e os resultados da IA. Leia o
+
+para saber mais sobre o uso e a implantaÃ§Ã£o responsÃ¡veis de IA em seus sistemas. Para obter mais informaÃ§Ãµes,
+
+Nota de transparÃªncia para o Azure Language no Foundry Tools
+
+IntegraÃ§Ã£o e uso responsÃ¡vel
+
+Dados, privacidade e seguranÃ§a
+
+Aprimore os recursos de pesquisa e a indexaÃ§Ã£o de pesquisa
+
+. Os clientes podem criar grafos de conhecimento com base em entidades detectadas em documentos para aprimorar a pesquisa de documentos utilizando etiquetas.
+
+Automatizar processos empresariais
+
+â DeclaraÃ§Ãµes de seguro, entidades reconhecidas como nome e localizaÃ§Ã£o podem ser realÃ§adas para facilitar a revisÃ£o. Os tÃ­quetes de suporte podem ser gerados automaticamente com o nome do cliente e o nome da empresa a partir de um email.
+
+. Determine as informaÃ§Ãµes mais populares transmitidas pelos clientes em revisÃµes, emails e chamadas para determinar tÃ³picos e tendÃªncias relevantes ao longo do tempo.
+
+HÃ¡ duas maneiras de comeÃ§ar a usar o recurso de NER (Reconhecimento de Entidade Nomeada):
+
+Ã© uma plataforma baseada na Web que permite que vocÃª use vÃ¡rios recursos de linguagem sem a necessidade de escrever cÃ³digo.
+
+para obter instruÃ§Ãµes de como fazer solicitaÃ§Ãµes para o serviÃ§o usando a API REST e o SDK da biblioteca de clientes.
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

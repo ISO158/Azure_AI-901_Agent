@@ -1,0 +1,235 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que Ã© Azure Language nas Ferramentas Foundry?
+
+O Azure Language Ã© um serviÃ§o baseado em nuvem que fornece recursos de NLP (Processamento de Linguagem Natural) para entender e analisar texto. Use esse serviÃ§o para ajudar a criar aplicativos inteligentes usando o Microsoft Foundry baseado na Web, APIs REST e bibliotecas de clientes. Para o desenvolvimento do agente de IA, os recursos de serviÃ§o tambÃ©m estÃ£o disponÃ­veis como ferramentas no
+
+de Linguagem do Azure, que estÃ¡ disponÃ­vel como um servidor remoto no
+
+CatÃ¡logo de Ferramentas do Microsoft Foundry
+
+e como um servidor local para ambientes auto-hospedados.
+
+Recomendado para novos desenvolvimentos
+
+As capacidades centrais sÃ£o os recursos primÃ¡rios e em evoluÃ§Ã£o do Azure Language. Esses recursos recebem investimento contÃ­nuo e atualizaÃ§Ãµes de recursos e sÃ£o recomendados para novos desenvolvimentos e planejamento de longo prazo. Se vocÃª estiver iniciando um novo projeto ou projetando uma arquitetura futura, use recursos principais como base para seus fluxos de trabalho de processamento de linguagem natural.
+
+NER (Reconhecimento de entidade nomeada)
+
+AnÃ¡lise de texto para integridade
+
+NÃ£o tem certeza de qual recurso usar? Veja
+
+qual recurso do Azure Language Core devo usar
+
+permite que vocÃª use a maioria dos recursos de serviÃ§o a seguir sem a necessidade de escrever cÃ³digo.
+
+DetecÃ§Ã£o de PIIs (informaÃ§Ãµes de identificaÃ§Ã£o pessoal)
+
+O recurso de anonimato de detecÃ§Ã£o de informaÃ§Ãµes de identificaÃ§Ã£o pessoal (PII) de texto da Linguagem do Azure nas Ferramentas do Foundry (substituiÃ§Ã£o sintÃ©tica) estÃ¡ atualmente disponÃ­vel em
+
+e licenciado para vocÃª como parte de sua assinatura do Azure. Seu uso desse recurso estÃ¡ sujeito aos termos aplicÃ¡veis Ã s
+
+Termos de Uso Complementares para As VisualizaÃ§Ãµes do Microsoft Azure
+
+Adendo de ProteÃ§Ã£o de Dados (DPA) de Produtos e ServiÃ§os da Microsoft
+
+A detecÃ§Ã£o de PII (informaÃ§Ãµes de identificaÃ§Ã£o pessoal)
+
+identifica entidades em conversas e textos (chat ou transcriÃ§Ãµes) associadas a indivÃ­duos.
+
+avalia o texto e detecta uma ampla gama de idiomas e dialetos variantes.
+
+CNER (reconhecimento personalizado de entidade nomeada)
+
+permite criar modelos de IA personalizados para extrair categorias de entidade personalizadas (rÃ³tulos para palavras ou frases), usando texto nÃ£o estruturado que vocÃª fornece.
+
+O NER (reconhecimento de entidade nomeada) predefinido
+
+identifica entradas diferentes no texto e as categoriza em tipos predefinidos.
+
+AnÃ¡lise de Texto para integridade
+
+AnÃ¡lise de texto para a saÃºde
+
+extrai e rotula informaÃ§Ãµes de saÃºde relevantes de texto nÃ£o estruturado.
+
+Com suporte para implementaÃ§Ãµes existentes
+
+Os recursos herdados sÃ£o recursos estabelecidos que fornecem uma base estÃ¡vel e com suporte para cargas de trabalho e cenÃ¡rios existentes. Esses recursos tÃªm suporte para implementaÃ§Ãµes existentes e casos de uso estabelecidos.
+
+CompreensÃ£o da linguagem coloquial
+
+ClassificaÃ§Ã£o personalizada de textos
+
+Fluxo de Trabalho de OrquestraÃ§Ã£o
+
+AnÃ¡lise de Sentimento e a mineraÃ§Ã£o de opiniÃµes
+
+CompreensÃ£o do idioma da conversa
+
+CLU (compreensÃ£o da linguagem coloquial)
+
+permite que os usuÃ¡rios compilem modelos de compreensÃ£o de linguagem natural personalizados para prever a intenÃ§Ã£o geral de um enunciado de entrada e extrair informaÃ§Ãµes importantes.
+
+ClassificaÃ§Ã£o personalizada de textos
+
+classificaÃ§Ã£o de textos personalizada
+
+permite criar modelos de IA personalizados para classificar documentos de textos nÃ£o estruturados em classes personalizadas definidas por vocÃª. A criaÃ§Ã£o de um projeto de classificaÃ§Ã£o de texto personalizado normalmente envolve vÃ¡rias etapas diferentes:
+
+Ã© um recurso prÃ©-configurado que remove a ambiguidade da identidade das entidades encontradas (palavras ou frases) em textos nÃ£o estruturados e retorna links para a WikipÃ©dia.
+
+Ã© um recurso prÃ©-configurado que avalia e retorna os principais conceitos em texto nÃ£o estruturado como uma lista.
+
+Fluxo de Trabalho de OrquestraÃ§Ã£o
+
+O fluxo de trabalho de orquestraÃ§Ã£o
+
+Ã© um recurso personalizado que permite conectar aplicativos de
+
+compreensÃ£o de linguagem conversacional (CLU)
+
+respostas a perguntas personalizadas (CQA)
+
+Ã© um recurso personalizado que identifica a resposta mais adequada para as entradas dos usuÃ¡rios. Esse recurso normalmente Ã© utilizado para desenvolver aplicativos cliente de conversaÃ§Ã£o, incluindo plataformas de mÃ­dia social, chat bots e aplicativos de Ã¡rea de trabalho habilitados para fala.
+
+AnÃ¡lise de sentimento e mineraÃ§Ã£o de opiniÃµes
+
+anÃ¡lise de sentimento e mineraÃ§Ã£o de opiniÃ£o
+
+que ajudam vocÃª a entender a percepÃ§Ã£o pÃºblica de sua marca ou tÃ³pico. Esses recursos analisam o texto para identificar sentimentos positivos ou negativos e podem vinculÃ¡-los a elementos especÃ­ficos dentro do texto.
+
+condensa informaÃ§Ãµes de texto e conversas (chat e transcriÃ§Ãµes).
+
+A sumarizaÃ§Ã£o de conversas recapitula e segmenta reuniÃµes longas em capÃ­tulos com carimbo de data/hora.
+
+A sumarizaÃ§Ã£o de call center resume os problemas do cliente e a resoluÃ§Ã£o.
+
+A sumarizaÃ§Ã£o de texto gera um resumo, suportando duas abordagens:
+
+cria um resumo selecionando frases-chave do documento e preservando suas posiÃ§Ãµes originais.
+
+gera um resumo produzindo frases ou frases novas, concisas e coerentes que nÃ£o sÃ£o diretamente copiadas do documento original.
+
+O Azure Language fornece ferramentas especializadas que permitem a integraÃ§Ã£o perfeita entre agentes de IA e serviÃ§os de processamento de idioma por meio de protocolos padronizados.
+
+Servidor de Linguagem MCP do Azure
+
+O servidor MCP (Model Context Protocol) cria uma ponte padronizada que conecta agentes de IA diretamente aos serviÃ§os de Linguagem do Azure por meio de protocolos padrÃ£o do setor. Essa integraÃ§Ã£o permite que os desenvolvedores criem aplicativos de conversa sofisticados com recursos de processamento de linguagem natural confiÃ¡veis, garantindo a conformidade de nÃ­vel empresarial, a proteÃ§Ã£o de dados e a precisÃ£o do processamento em todos os fluxos de trabalho de IA.
+
+O Idioma do Azure fornece opÃ§Ãµes de servidor MCP local e remoto:
+
+: disponÃ­vel por meio do CatÃ¡logo de Ferramentas do Foundry para implantaÃ§Ãµes hospedadas na nuvem.
+
+: disponÃ­vel para desenvolvedores que preferem hospedar o servidor em seu prÃ³prio ambiente.
+
+servidor MCP de Linguagem do Azure
+
+O Azure Language oferece agentes predefinidos que lidam com cenÃ¡rios especÃ­ficos de IA de conversa com governanÃ§a interna, lÃ³gica de roteamento e mecanismos de controle de qualidade.
+
+Agente de Roteamento de IntenÃ§Ãµes de Linguagem do Azure
+
+O agente de Roteamento de IntenÃ§Ãµes gerencia de forma inteligente os fluxos de conversa compreendendo as intenÃ§Ãµes do usuÃ¡rio e fornecendo respostas precisas em aplicativos de IA de conversaÃ§Ã£o. Esse agente usa processos previsÃ­veis de tomada de decisÃ£o combinados com a geraÃ§Ã£o de resposta controlada para garantir interaÃ§Ãµes consistentes e confiÃ¡veis que as organizaÃ§Ãµes possam confiar e monitorar.
+
+agente de Roteamento de IntenÃ§Ã£o de Idioma do Azure
+
+Agente de Resposta a Perguntas Exatas do Azure Language
+
+O agente de resposta a perguntas exatas fornece respostas confiÃ¡veis e de palavra por palavra para suas perguntas comerciais mais importantes. Esse agente automatiza as perguntas frequentes, mantendo a supervisÃ£o humana e o controle de qualidade para garantir a precisÃ£o e a conformidade.
+
+o agente de resposta a perguntas exatas do Azure Language
+
+Qual recurso de linguagem principal devo usar?
+
+Esta seÃ§Ã£o ajuda vocÃª a decidir qual recurso de linguagem principal vocÃª deve usar para seu aplicativo:
+
+Essa soluÃ§Ã£o Ã© personalizÃ¡vel?*
+
+Detectar e/ou redigir informaÃ§Ãµes confidenciais, como
+
+Extraia categorias de informaÃ§Ãµes sem criar um modelo personalizado.
+
+Extraia categorias de informaÃ§Ãµes usando um modelo especÃ­fico para seus dados.
+
+Extraia informaÃ§Ãµes mÃ©dicas de documentos clÃ­nicos ou mÃ©dicos, sem criar um modelo.
+
+AnÃ¡lise de texto para integridade
+
+* Se um recurso for personalizÃ¡vel, vocÃª poderÃ¡ treinar um modelo de IA usando nossas ferramentas para ajustar seus dados de maneira especÃ­fica. Caso contrÃ¡rio, um recurso Ã© prÃ©-configurado, o que significa que os modelos de IA usados nÃ£o podem ser alterados. Basta enviar seus dados e usar a saÃ­da do recurso em seus aplicativos.
+
+Qual recurso de linguagem herdada devo usar?
+
+Esta seÃ§Ã£o ajuda vocÃª a decidir qual recurso de idioma herdado vocÃª deve usar para seu aplicativo:
+
+Essa soluÃ§Ã£o Ã© personalizÃ¡vel?*
+
+Extraia tÃ³picos principais e frases importantes.
+
+Determine o sentimento e as opiniÃµes expressos no texto.
+
+AnÃ¡lise de Sentimento e a mineraÃ§Ã£o de opiniÃµes
+
+Resumir partes longas de texto ou conversas.
+
+Desambiguar entidades e obter links para a WikipÃ©dia.
+
+Classifique documentos em uma ou mais categorias.
+
+ClassificaÃ§Ã£o personalizada de textos
+
+Detecte o idioma em que um texto foi escrito.
+
+Preveja a intenÃ§Ã£o de entradas do usuÃ¡rio e extraia informaÃ§Ãµes deles.
+
+Entradas de usuÃ¡rio nÃ£o estruturadas
+
+CompreensÃ£o da linguagem coloquial
+
+Conecte aplicativos a partir da compreensÃ£o da linguagem de conversa e respostas de perguntas personalizadas.
+
+Entradas de usuÃ¡rio nÃ£o estruturadas
+
+Fluxo de Trabalho de OrquestraÃ§Ã£o
+
+Crie um aplicativo de conversa que responda Ã s entradas do usuÃ¡rio.
+
+Entradas de usuÃ¡rio nÃ£o estruturadas
+
+* Se um recurso for personalizÃ¡vel, vocÃª poderÃ¡ treinar um modelo de IA usando nossas ferramentas para ajustar seus dados de maneira especÃ­fica. Caso contrÃ¡rio, um recurso Ã© prÃ©-configurado, o que significa que os modelos de IA usados nÃ£o podem ser alterados. Basta enviar seus dados e usar a saÃ­da do recurso em seus aplicativos.
+
+Depois de comeÃ§ar a usar os guias de inÃ­cio rÃ¡pido da Linguagem do Azure, experimente nossos tutoriais que mostram como resolver vÃ¡rios cenÃ¡rios.
+
+Extrair frases-chave do texto armazenado no Power BI
+
+Use o Power Automate para classificar informaÃ§Ãµes em Microsoft Excel
+
+Usar o Flask para traduzir texto, analisar o sentimento e sintetizar fala
+
+Usar Foundry Tools em aplicativos de tela
+
+Criar um bot de perguntas frequentes
+
+VocÃª pode encontrar mais exemplos de cÃ³digo em GitHub para as seguintes linguagens de programaÃ§Ã£o:
+
+ImplantaÃ§Ã£o local usando contÃªineres do Docker
+
+Use contÃªineres de idioma para implantar recursos de API localmente. Esses contÃªineres do Docker permitem que vocÃª aproxime o serviÃ§o dos seus dados para fins de conformidade, seguranÃ§a ou outras razÃµes operacionais. O Idioma oferece os seguintes contÃªineres:
+
+Reconhecimento personalizado de entidades nomeadas
+
+AnÃ¡lise de texto para integridade
+
+Um sistema de IA inclui nÃ£o apenas a tecnologia, mas tambÃ©m as pessoas que a utilizam, as pessoas afetadas por ela e o ambiente de implantaÃ§Ã£o. Leia os seguintes artigos para saber mais sobre a implantaÃ§Ã£o e o uso responsÃ¡vel da IA em seus sistemas:
+
+Nota de transparÃªncia para a Linguagem do Azure
+
+IntegraÃ§Ã£o e uso responsÃ¡vel
+
+Dados, privacidade e seguranÃ§a
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

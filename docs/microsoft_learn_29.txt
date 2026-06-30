@@ -1,0 +1,179 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que Ã© o Entendimento de ConteÃºdo do Azure nas Ferramentas Foundry?
+
+Azure Content Understanding in Foundry Tools Ã© um
+
+no portal Azure. Ele usa IA generativa para processar e ingerir muitos tipos de conteÃºdo, incluindo documentos, imagens, vÃ­deos e Ã¡udio, em um formato de saÃ­da definido pelo usuÃ¡rio. O Content Understanding oferece um processo simplificado para raciocinar grandes quantidades de dados nÃ£o estruturados, acelerando o tempo para o valor gerando uma saÃ­da que vocÃª pode integrar em fluxos de trabalho analÃ­ticos e de automaÃ§Ã£o.
+
+Por que usar o Content Understanding?
+
+O Content Understanding acelera o tempo para gerar valor, permitindo o processamento direto de dados nÃ£o estruturados utilizando pontuaÃ§Ãµes de confianÃ§a, minimizando a revisÃ£o manual e a reduÃ§Ã£o de custos operacionais. Os principais benefÃ­cios incluem:
+
+Simplifique e simplifique os fluxos de trabalho
+
+. O Content Understanding padroniza a extraÃ§Ã£o e a classificaÃ§Ã£o de conteÃºdo, estrutura e insights de vÃ¡rios tipos de conteÃºdo em um processo unificado.
+
+Simplifique a extraÃ§Ã£o de campo
+
+. A extraÃ§Ã£o de campo do Content Understanding facilita a geraÃ§Ã£o de saÃ­da estruturada de conteÃºdo nÃ£o estruturado. Defina um esquema para extrair, classificar ou gerar valores de campo sem engenharia de prompt complexa.
+
+. O Content Understanding emprega vÃ¡rios modelos de IA para analisar e validar informaÃ§Ãµes simultaneamente, resultando em resultados mais precisos e confiÃ¡veis.
+
+PontuaÃ§Ãµes de confianÃ§a e fundamentaÃ§Ã£o
+
+. O Content Understanding garante a precisÃ£o dos valores extraÃ­dos, minimizando o custo da revisÃ£o humana.
+
+. O Content Understanding permite que vocÃª classifique os tipos de documento para simplificar sua capacidade de processar conteÃºdo. Esse recurso agora estÃ¡ disponÃ­vel em uma abordagem unificada na API analyze.
+
+Analisadores preconstruÃ­dos especÃ­ficos do setor
+
+. A CompreensÃ£o de ConteÃºdo inclui analisadores predefinidos projetados para cenÃ¡rios especÃ­ficos do setor, incluindo preparaÃ§Ã£o de impostos, processamento de documentos de compras, anÃ¡lise de contratos, anÃ¡lise de central de atendimento, anÃ¡lise de mÃ­dia e muito mais.
+
+Casos de uso do Content Understanding
+
+IDP (processamento inteligente de documentos)
+
+. O Reconhecimento de ConteÃºdo permite o processamento inteligente de documentos convertendo documentos nÃ£o estruturados em dados estruturados com alta precisÃ£o. As pontuaÃ§Ãµes de confianÃ§a e as capacidades de fundamentaÃ§Ã£o garantem a qualidade dos dados, minimizando a revisÃ£o manual e reduzindo os custos operacionais. Por exemplo, automatize o processamento de faturas, a anÃ¡lise do contrato e o gerenciamento de declaraÃ§Ãµes extraindo e validando campos de documentos complexos.
+
+. O Entendimento de ConteÃºdo transforma entradas de arquivo multimodal e confusas em entradas previsÃ­veis e padronizadas. Ele fornece representaÃ§Ãµes de markdown claras para fluxos de trabalho de raciocÃ­nio e conhecimento, garantindo clareza e contexto para as tarefas subsequentes. Quando os dados estruturados sÃ£o necessÃ¡rios, o sistema fornece campos chave-valor alinhados a esquema com pontuaÃ§Ãµes de confianÃ§a e contextualizaÃ§Ã£o, permitindo que os agentes automatizem decisÃµes de maneira precisa e auditÃ¡vel.
+
+RAG (geraÃ§Ã£o aumentada de pesquisa e recuperaÃ§Ã£o)
+
+. O Content Understanding permite a ingestÃ£o de conteÃºdo de qualquer modalidade em um Ã­ndice de pesquisa, oferecendo amplo suporte para a descriÃ§Ã£o e anÃ¡lise de figuras, tornando seus dados mais acessÃ­veis. O serviÃ§o de Reconhecimento de ConteÃºdo oferece vÃ¡rios analisadores predefinidos que sÃ£o ajustados para fornecer as melhores saÃ­das para seus cenÃ¡rios de pesquisa de RAG.
+
+RPA (automaÃ§Ã£o de processos robÃ³ticos).
+
+O Content Understanding integra-se perfeitamente aos fluxos de trabalho RPA fornecendo dados estruturados extraÃ­dos de vÃ¡rios tipos de conteÃºdo. Essa funcionalidade permite a automaÃ§Ã£o de ponta a ponta de processos de negÃ³cios que exigem compreensÃ£o de conteÃºdo, como processamento de pedidos, integraÃ§Ã£o de clientes e fluxos de trabalho de conformidade regulatÃ³ria.
+
+: as saÃ­das de campo extraÃ­das do Content Understanding aprimoram a anÃ¡lise e os relatÃ³rios, permitindo que as empresas obtenham insights valiosos, realizem anÃ¡lises mais profundas e tome decisÃµes informadas com base em relatÃ³rios precisos.
+
+Otimizar o fluxo de trabalho por meio da classificaÃ§Ã£o
+
+: o recurso de classificaÃ§Ã£o do Content Understanding permite categorizar os documentos primeiro, antes de roteÃ¡-los para o analisador associado para extraÃ§Ã£o.
+
+Aplicativos especÃ­ficos do setor
+
+Alguns aplicativos comuns especÃ­ficos do setor para o Reconhecimento de ConteÃºdo incluem:
+
+As empresas de preparaÃ§Ã£o de impostos podem usar o Content Understanding para gerar uma exibiÃ§Ã£o unificada de informaÃ§Ãµes de vÃ¡rios documentos e criar declaraÃ§Ãµes fiscais abrangentes.
+
+Processamento de pedidos de hipoteca
+
+Analise a documentaÃ§Ã£o de suporte suplementar e os pedidos de hipoteca para determinar se um potencial comprador de imÃ³veis forneceu toda a documentaÃ§Ã£o necessÃ¡ria para garantir uma hipoteca.
+
+VerificaÃ§Ã£o do contrato de fatura
+
+Examine as faturas e os contratos contratuais com os clientes com cuidado. Aplique um processo de raciocÃ­nio de vÃ¡rias etapas para analisar os dados. Verifique se as conclusÃµes, como validar a consistÃªncia entre a fatura e o contrato, sÃ£o precisas e completas.
+
+IngestÃ£o de RAG (geraÃ§Ã£o aumentada de recuperaÃ§Ã£o)
+
+As organizaÃ§Ãµes podem aprimorar seus fluxos de trabalho RAG extraindo informaÃ§Ãµes abrangentes de documentos que de outra forma seriam perdidos. DescriÃ§Ãµes de figura capturam informaÃ§Ãµes de grÃ¡ficos, diagramas e visualizaÃ§Ãµes, tornando-as pesquisÃ¡veis. A anÃ¡lise de layout preserva a estrutura do documento, incluindo tabelas, seÃ§Ãµes e hierarquias. A detecÃ§Ã£o de anotaÃ§Ã£o captura anotaÃ§Ãµes manuscritas, sublinhados e riscados.
+
+Empresas e call centers podem gerar insights de gravaÃ§Ãµes de chamadas para acompanhar KPIs (indicadores-chave de desempenho), melhorar a experiÃªncia do produto, gerar insights de negÃ³cios, criar experiÃªncias diferenciadas do cliente e responder consultas com mais rapidez e precisÃ£o.
+
+Gerenciamento de ativos de mÃ­dia
+
+Os fornecedores de software e mÃ­dia podem usar o Content Understanding para extrair informaÃ§Ãµes mais avanÃ§adas e direcionadas de vÃ­deos para soluÃ§Ãµes de gerenciamento de ativos de mÃ­dia.
+
+Empresas com canais de suporte podem usar a CompreensÃ£o de ConteÃºdo para pesquisa RAG a fim de melhorar a qualidade das respostas com base em dados de problemas e feedback de clientes anteriores.
+
+Principais componentes do Content Understanding
+
+A estrutura de CompreensÃ£o de ConteÃºdo processa conteÃºdo nÃ£o estruturado por meio de vÃ¡rios estÃ¡gios, transformando entradas em saÃ­das estruturadas e acionÃ¡veis. A tabela a seguir descreve cada componente da esquerda para a direita, conforme mostrado no diagrama:
+
+O conteÃºdo de origem que o Content Understanding processa. DÃ¡ suporte a vÃ¡rias modalidades, incluindo Documentos, Imagens, VÃ­deo e Ãudio. Saiba mais sobre
+
+O componente principal que define como o conteÃºdo Ã© processado. Ele define as configuraÃ§Ãµes de extraÃ§Ã£o de conteÃºdo, o esquema de extraÃ§Ã£o de campo e as implantaÃ§Ãµes de modelo. Depois de configurado, o analisador aplica essas configuraÃ§Ãµes consistentemente a todos os dados de entrada. O Content Understanding oferece analisadores predefinidos para cenÃ¡rios comuns e dÃ¡ suporte a analisadores personalizados adaptados Ã s suas necessidades. Saiba mais sobre
+
+Transforma a entrada nÃ£o estruturada em texto e metadados normalizados e estruturados. Extrai texto usando o OCR (reconhecimento Ã³ptico de caracteres), identifica marcas de seleÃ§Ã£o e cÃ³digos de barras, detecta fÃ³rmulas e reconhece elementos de layout como parÃ¡grafos, seÃ§Ãµes e tabelas. Para Ã¡udio e vÃ­deo, transcreve a fala e identifica os principais elementos visuais. Saiba mais sobre
+
+Divide documentos ou vÃ­deos em seÃ§Ãµes lÃ³gicas para processamento direcionado. Configurado usando a
+
+propriedade no esquema do analisador. Permite dividir o conteÃºdo em partes significativas, como dividir um documento por tipo de documento ou dividir um vÃ­deo em cenas. Saiba mais sobre
+
+segmentaÃ§Ã£o e classificaÃ§Ã£o
+
+Gera pares chave-valor estruturados com base no esquema definido. Consulte
+
+para tipos de campo com suporte. Os campos podem ser gerados por meio de trÃªs mÃ©todos:
+
+: extraia diretamente os valores conforme eles aparecem no conteÃºdo de entrada (com suporte apenas para documentos), como datas de recibos ou detalhes do item de faturas.
+
+: classificar o conteÃºdo de um conjunto predefinido de categorias, como sentimento de chamada ou tipo de grÃ¡fico, e roteÃ¡-lo para o analisador correto para anÃ¡lise.
+
+valores livremente de dados de entrada, como resumir uma conversa de Ã¡udio ou criar descriÃ§Ãµes de cena de vÃ­deos.
+
+Fornece estimativas de confiabilidade de 0 a 1 para cada valor de campo extraÃ­do. As pontuaÃ§Ãµes altas indicam a extraÃ§Ã£o precisa de dados, permitindo o processamento direto em fluxos de trabalho de automaÃ§Ã£o. Habilitado por meio da configuraÃ§Ã£o
+
+estimateFieldSourceAndConfidence
+
+em analisadores de documentos. Saiba mais sobre
+
+Identifica as regiÃµes especÃ­ficas no conteÃºdo em que cada valor foi extraÃ­do ou gerado. A referÃªncia de origem permite que os usuÃ¡rios em cenÃ¡rios de automaÃ§Ã£o verifiquem rapidamente a correÃ§Ã£o dos valores de campo, rastreando-os de volta ao conteÃºdo original. Habilitado por meio da configuraÃ§Ã£o
+
+estimateFieldSourceAndConfidence
+
+em analisadores de documentos. Saiba mais sobre
+
+A camada de contextualizaÃ§Ã£o prepara o contexto para modelos generativos e processa posteriormente sua saÃ­da. Ele inclui normalizaÃ§Ã£o e formataÃ§Ã£o de saÃ­da, cÃ¡lculo de fundamentaÃ§Ã£o de origem, computaÃ§Ã£o da pontuaÃ§Ã£o de confianÃ§a e engenharia de contexto para otimizar o uso do modelo. Saiba mais sobre
+
+Os LLMs (grandes modelos de linguagem) do Foundry e os modelos de incorporaÃ§Ãµes que alimentam as capacidades gerativas. VocÃª traz suas prÃ³prias implantaÃ§Ãµes de modelos generativos com suporte e os modelos de inserÃ§Ã£o de texto para exemplos de treinamento. O Content Understanding usa esses modelos para extraÃ§Ã£o de campos, anÃ¡lise de figuras e outros recursos baseados em IA. Saiba mais sobre
+
+O resultado final Ã© fornecido no formato escolhido. O conteÃºdo pode ser gerado como Markdown para cenÃ¡rios de pesquisa e recuperaÃ§Ã£o ou como JSON estruturado que corresponde ao esquema definido para fluxos de trabalho de automaÃ§Ã£o e anÃ¡lise.
+
+ExperiÃªncias de compreensÃ£o de conteÃºdo
+
+O serviÃ§o Content Understanding Ã© uma oferta da Foundry. Para usar o Content Understanding, vocÃª deve criar um recurso Azure Foundry. O Content Understanding Studio complementa a experiÃªncia do Foundry se vocÃª precisar de recursos avanÃ§ados. Para obter uma anÃ¡lise mais detalhada de cada serviÃ§o, consulte
+
+ComparaÃ§Ã£o de Recursos: CompreensÃ£o de ConteÃºdo no Foundry vs Content Understanding Studio
+
+Portal de CompreensÃ£o de ConteÃºdo no Foundry (novo) (em breve)
+
+: O Portal NextGen da Foundry permite criar fluxos de trabalho agenciais avanÃ§ados e abrangentes com a Ferramenta de CompreensÃ£o de ConteÃºdo.
+
+: uma experiÃªncia complementar de UX, o Content Understanding Studio habilita uma transiÃ§Ã£o suave se vocÃª estiver migrando do Document Intelligence. Ele oferece uma experiÃªncia otimizada para melhoria de desempenho do analisador, incluindo a melhoria de analisadores personalizados usando tÃ©cnicas de rotulagem de dados. Ele tambÃ©m dÃ¡ suporte Ã  criaÃ§Ã£o de analisadores personalizados baseados em classificaÃ§Ã£o.
+
+A CompreensÃ£o de ConteÃºdo foi projetada para se proteger contra o processamento de conteÃºdo nocivo, como violÃªncia grÃ¡fica e gore, fala odiosa e bullying, exploraÃ§Ã£o, abuso e muito mais. O serviÃ§o usa a infraestrutura padrÃ£o Foundry, incluindo o SeguranÃ§a de ConteÃºdo de IA do Azure, integrando os resultados de seguranÃ§a de conteÃºdo aos resultados do AI Content Understanding. Para obter mais informaÃ§Ãµes e uma lista completa de conteÃºdo proibido, consulte a
+
+Filtragem de conteÃºdo e Guardrails
+
+A CompreensÃ£o de ConteÃºdo exibe os resultados do filtro de conteÃºdo diretamente da implantaÃ§Ã£o do modelo do Foundry que utiliza. Cada implantaÃ§Ã£o de modelo do Foundry tem uma instÃ¢ncia
+
+associada que avalia tanto os prompts enviados ao modelo quanto as conclusÃµes retornadas. Quando a instÃ¢ncia do Guardrails sinaliza o conteÃºdo, o resultado Ã© incluÃ­do na resposta de anÃ¡lise do Content Understanding como uma matriz
+
+Para alterar o comportamento de filtragem de conteÃºdo para seus analisadores, atualize a instÃ¢ncia do Guardrails associada Ã  implantaÃ§Ã£o do modelo em seu projeto FÃ¡brica de IA do Azure. VocÃª pode ajustar os limites de cada categoria ou mudar do bloqueio para o modo de anotaÃ§Ã£o. Para obter detalhes, consulte
+
+VocÃª pode modificar filtros de conteÃºdo para ajustar a severidade bloqueada ou anotar em vez de bloquear o conteÃºdo, oferecendo a capacidade de lidar com conteÃºdo potencialmente prejudicial em seu prÃ³prio fluxo de trabalho.
+
+Para obter mais informaÃ§Ãµes sobre tipos de filtro de conteÃºdo, consulte
+
+Aplique filtros de conteÃºdo modificados usando este formulÃ¡rio:
+
+Azure RevisÃ£o de Acesso Limitado do OpenAI: Filtros de ConteÃºdo Modificados
+
+Para obter mais informaÃ§Ãµes, consulte
+
+O Reconhecimento de ConteÃºdo fornece recursos de descriÃ§Ã£o facial que podem gerar descriÃ§Ãµes detalhadas de rostos no conteÃºdo de vÃ­deo e imagem. Quando habilitado, o modelo generativo descreve atributos faciais, como pelos faciais e expressÃ£o facial, e pode identificar pessoas ou celebridades proeminentes. Saiba mais sobre a
+
+descriÃ§Ã£o do rosto no processamento de vÃ­deo
+
+Privacidade e seguranÃ§a de dados
+
+Examine as polÃ­ticas do Microsoft sobre os dados do cliente ao usar o serviÃ§o de CompreensÃ£o de ConteÃºdo. Para obter mais informaÃ§Ãµes, visite a pÃ¡gina
+
+Dados, proteÃ§Ã£o e privacidade
+
+Se vocÃª estiver usando Microsoft produtos ou serviÃ§os para processar dados biomÃ©tricos, serÃ¡ responsÃ¡vel por: (i) fornecer aviso aos titulares dos dados, inclusive em relaÃ§Ã£o aos perÃ­odos de retenÃ§Ã£o e Ã  destruiÃ§Ã£o; (ii) obtendo consentimento de titulares de dados; e (iii) excluindo os Dados BiomÃ©tricos, tudo conforme apropriado e exigido nos Requisitos de ProteÃ§Ã£o de Dados aplicÃ¡veis. Para obter informaÃ§Ãµes relacionadas, consulte
+
+Use estes guias de inÃ­cio rÃ¡pido para comeÃ§ar:
+
+InÃ­cio RÃ¡pido do Content Understanding Studio
+
+InÃ­cio RÃ¡pido da API REST e SDKs
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

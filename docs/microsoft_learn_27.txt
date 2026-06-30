@@ -1,0 +1,147 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que sÃ£o os ServiÃ§os de Fala do Azure?
+
+O Azure Speech in Foundry Tools
+
+fornece conversÃ£o de fala em texto, conversÃ£o de texto em fala e outros recursos por meio de um
+
+. VocÃª pode transcrever fala em texto com alta precisÃ£o, produzir vozes de conversÃ£o de texto em fala natural, traduzir Ã¡udio falado e conduzir conversas de voz de IA ao vivo.
+
+VocÃª pode criar vozes personalizadas, adicionar palavras especÃ­ficas ao vocabulÃ¡rio base ou criar seus prÃ³prios modelos. Execute o Azure Speech em qualquer lugar, na nuvem ou na borda em contÃªineres. Habilite seus aplicativos, ferramentas e dispositivos para fala usando a
+
+Azure Speech estÃ¡ disponÃ­vel para muitos
+
+CenÃ¡rios comuns para utilizar a Fala incluem os seguintes:
+
+: aprenda a sincronizar legendas com seu Ã¡udio de entrada, aplicar filtros de palavrÃµes, obter resultados parciais, aplicar personalizaÃ§Ãµes e identificar idiomas falados para cenÃ¡rios multilÃ­ngues.
+
+CriaÃ§Ã£o de conteÃºdo de Ã¡udio
+
+: use vozes neurais para tornar as interaÃ§Ãµes com chatbots e agentes de voz mais naturais e envolventes, converta textos digitais como livros eletrÃ´nicos em audiolivros e aprimore os sistemas de navegaÃ§Ã£o no carro.
+
+: transcreva chamadas em tempo real ou processe um lote de chamadas, remova informaÃ§Ãµes pessoais e extraia insights como anÃ¡lise de sentimento para ajudar com o seu caso de uso do call center.
+
+: forneÃ§a comentÃ¡rios de avaliaÃ§Ã£o de pronÃºncia para alunos de idiomas, dÃª suporte Ã  transcriÃ§Ã£o em tempo real para conversas de aprendizado remoto e leia em voz alta materiais de ensino com vozes neurais.
+
+: criar interfaces de conversa naturais e humanas para aplicativos e experiÃªncias. O recurso Voice Live fornece interaÃ§Ã£o rÃ¡pida e confiÃ¡vel entre um humano e uma implementaÃ§Ã£o de agente.
+
+: gere traduÃ§Ã£o de fala em fala de alta qualidade em tempo real ou gere automaticamente vÃ­deos traduzidos em uma ampla variedade de idiomas.
+
+: crie vÃ­deos de avatares sintÃ©ticos falantes realistas e de alta qualidade para diversas aplicaÃ§Ãµes em tempo real e em lote, respeitando as prÃ¡ticas responsÃ¡veis ââde IA.
+
+A Microsoft usa o Azure Speech para muitos cenÃ¡rios, como legendas no Microsoft Teams, ditado no Microsoft Office 365 e leitura em voz alta no navegador Microsoft Edge.
+
+As seÃ§Ãµes a seguir resumem os recursos de Fala do Azure e fornecem links para obter mais informaÃ§Ãµes.
+
+para converter Ã¡udio em texto. Escolha uma destas opÃ§Ãµes:
+
+para arquivos de Ã¡udio prÃ©-gravados.
+
+para processar grandes volumes de Ã¡udio de forma assÃ­ncrona.
+
+O modelo base poderÃ¡ nÃ£o ser suficiente se o Ã¡udio contiver ruÃ­do ambiente ou incluir jargÃ£o especÃ­fico do setor e do domÃ­nio. Nesses cenÃ¡rios, crie e treine
+
+com dados acÃºsticos, de linguagem e de pronÃºncia. Os modelos de fala personalizados sÃ£o privados e podem oferecer uma vantagem competitiva.
+
+, vocÃª pode converter texto de entrada em fala sintetizada semelhante Ã  humana. Use vozes neurais, que sÃ£o vozes humanas alimentadas por redes neurais profundas. Use o
+
+SSML (Speech Synthesis Markup Language)
+
+para ajustar o tom, a pronÃºncia, a taxa de fala, o volume e muito mais.
+
+: vocÃª pode escolher entre vozes altamente naturais e prontas para usar. Verifique os exemplos de voz padrÃ£o na
+
+e determine a voz certa para suas necessidades comerciais.
+
+que seja reconhecÃ­vel e exclusiva para sua marca ou produto. As vozes personalizadas sÃ£o privadas e podem oferecer uma vantagem competitiva. Verifique os
+
+Avatar de conversÃ£o de texto em fala
+
+converte texto em um vÃ­deo digital de uma pessoa fotorrealista falando com uma voz de som natural. O vÃ­deo pode ser sintetizado de forma assÃ­ncrona ou em tempo real. VocÃª pode criar aplicativos integrados ao avatar de texto em fala por meio de uma API ou usar o avatar de conversÃ£o de texto em fala no Foundry para criar conteÃºdo de vÃ­deo sem codificaÃ§Ã£o. Essa funcionalidade permite que vocÃª forneÃ§a vÃ­deos de avatares falantes sintÃ©ticos realistas e de alta qualidade para diversas aplicaÃ§Ãµes, ao mesmo tempo que respeita as prÃ¡ticas responsÃ¡veis ââde IA.
+
+VocÃª pode escolher entre uma variedade de vozes padrÃ£o para o avatar. O suporte a idiomas para avatares com conversÃ£o de texto em fala Ã© o mesmo que o suporte a idiomas para conversÃ£o de texto em fala.
+
+possibilita a traduÃ§Ã£o de fala em tempo real e em vÃ¡rios idiomas para seus aplicativos, ferramentas e dispositivos. Use esse recurso para traduÃ§Ã£o de fala para fala e traduÃ§Ã£o de fala para texto.
+
+Aproveite as vantagens de um modelo de fala aprimorado por um modelo de linguagem amplo (LLM) em
+
+. Atualmente, esse recurso dÃ¡ suporte Ã s seguintes tarefas:
+
+: converta o Ã¡udio prÃ©-gravado em texto.
+
+: converta Ã¡udio prÃ©-gravado em texto em um idioma de destino especificado.
+
+O modelo de fala aprimorado por LLM oferece qualidade superior, compreensÃ£o contextual profunda, suporte multilÃ­ngue e recursos de ajuste de comandos. A tecnologia LLM Speech apresenta o mesmo desempenho de inferÃªncia ultrarrÃ¡pida que a transcriÃ§Ã£o rÃ¡pida. Os casos de uso incluem a geraÃ§Ã£o de legendas e subtÃ­tulos a partir de arquivos de Ã¡udio, resumo de anotaÃ§Ãµes de reuniÃ£o, assistÃªncia a agentes de atendimento, a transcriÃ§Ã£o de mensagens de voz e muito mais.
+
+ajuda vocÃª a identificar idiomas falados em Ã¡udio comparando-os com uma lista de
+
+. Use a identificaÃ§Ã£o de idioma por si sÃ³, com reconhecimento de fala para texto ou com traduÃ§Ã£o de fala.
+
+avalia a pronÃºncia da fala e fornece comentÃ¡rios aos locutores sobre a precisÃ£o e a fluÃªncia do Ã¡udio falado. Usando a avaliaÃ§Ã£o de pronÃºncia, os aprendizes de idioma podem praticar, obter comentÃ¡rios instantÃ¢neos e melhorar a pronÃºncia para que possam falar e apresentar confianÃ§a.
+
+VocÃª pode implantar recursos de Fala do Azure na nuvem ou no local.
+
+, vocÃª pode aproximar o serviÃ§o de seus dados por questÃµes de conformidade, seguranÃ§a ou outros motivos operacionais.
+
+A implantaÃ§Ã£o do Azure Speech em nuvens soberanas estÃ¡ disponÃ­vel para algumas entidades governamentais e seus parceiros. Por exemplo, a nuvem Azure Governamental estÃ¡ disponÃ­vel para clientes do governo dos EUA e seus parceiros. O Azure operado pela nuvem 21Vianet estÃ¡ disponÃ­vel para organizaÃ§Ãµes que tÃªm uma presenÃ§a comercial na China. Para obter mais informaÃ§Ãµes, consulte
+
+o serviÃ§o de reconhecimento de fala em nuvens governamentais
+
+IntegraÃ§Ã£o do Azure Speech em seu aplicativo
+
+Ã© um conjunto de ferramentas baseadas em interface do usuÃ¡rio para criar e integrar recursos do Azure Speech em seus aplicativos. VocÃª cria projetos no Speech Studio usando uma abordagem sem cÃ³digo. Em seguida, vocÃª pode referenciar esses ativos em seus aplicativos usando:
+
+. Esse SDK expÃµe muitos dos recursos de Fala do Azure que vocÃª pode usar para desenvolver aplicativos habilitados para fala. O SDK de Fala estÃ¡ disponÃ­vel em muitas linguagens de programaÃ§Ã£o e em todas as plataformas.
+
+. Com essa ferramenta de linha de comando, vocÃª pode usar a Fala do Azure sem precisar escrever nenhum cÃ³digo. A maioria dos recursos do SDK de Fala estÃ£o disponÃ­veis na CLI de Fala, e alguns recursos e personalizaÃ§Ãµes avanÃ§ados estÃ£o simplificados na CLI de Fala.
+
+. Em alguns casos, vocÃª nÃ£o pode ou nÃ£o deve usar o SDK de Fala. Nesses casos, vocÃª pode usar APIs REST para acessar a Fala do Azure. Por exemplo, use APIs REST para
+
+O cÃ³digo de exemplo para Fala do Azure estÃ¡ disponÃ­vel no GitHub. Esses exemplos abordam cenÃ¡rios comuns, como ler Ã¡udio de um arquivo ou fluxo, reconhecimento contÃ­nuo e Ãºnico e trabalho com modelos personalizados. Use estes links para exibir exemplos de SDK e REST:
+
+Exemplos de conversÃ£o de fala em texto, conversÃ£o de texto em fala e traduÃ§Ã£o de fala (SDK)
+
+Exemplos de transcriÃ§Ã£o em lote (REST)
+
+Exemplos de conversÃ£o de texto em fala (REST)
+
+Um sistema de IA inclui nÃ£o apenas a tecnologia, mas tambÃ©m as pessoas que a usam, as pessoas afetadas por ela e o ambiente onde ela Ã© implantada. Use os recursos a seguir para saber mais sobre o uso responsÃ¡vel de IA e a implantaÃ§Ã£o em seus sistemas.
+
+Nota de transparÃªncia e casos de uso
+
+CaracterÃ­sticas e limitaÃ§Ãµes
+
+IntegraÃ§Ã£o e uso responsÃ¡vel
+
+Dados, privacidade e seguranÃ§a
+
+Nota de transparÃªncia e casos de uso
+
+CaracterÃ­sticas e limitaÃ§Ãµes
+
+Nota de transparÃªncia e casos de uso
+
+CaracterÃ­sticas e limitaÃ§Ãµes
+
+ImplantaÃ§Ã£o responsÃ¡vel de fala sintÃ©tica
+
+DivulgaÃ§Ã£o de diretrizes de design
+
+DivulgaÃ§Ã£o de padrÃ£o de design
+
+Dados, privacidade e seguranÃ§a
+
+Os guias de inÃ­cio rÃ¡pido a seguir estÃ£o disponÃ­veis para recursos de Fala do Azure. Cada inÃ­cio rÃ¡pido ensina padrÃµes de design bÃ¡sicos em muitas linguagens de programaÃ§Ã£o populares e faz com que vocÃª execute o cÃ³digo em menos de 10 minutos.
+
+InÃ­cio rÃ¡pido de conversÃ£o de fala em texto
+
+InÃ­cio rÃ¡pido de conversÃ£o de texto em fala
+
+InÃ­cio rÃ¡pido da traduÃ§Ã£o de fala
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador {{ exame|upper }} · DeepSeek</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+  :root{
+    --bg: #0f1220;
+    --bg2: #151a2e;
+    --card: #1b2138;
+    --card-2: #20284a;
+    --text: #e8ecf8;
+    --muted: #9aa3c2;
+    --brand: #6c8cff;
+    --brand-2: #8a6cff;
+    --ok: #2ecc8f;
+    --ok-bg: rgba(46,204,143,.14);
+    --err: #ff5c7a;
+    --err-bg: rgba(255,92,122,.14);
+    --border: #2a3358;
+    --shadow: 0 12px 40px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family: -apple-system, "Segoe UI", Roboto, Inter, system-ui, sans-serif;
+    background: radial-gradient(1200px 600px at 80% -10%, #243056 0%, transparent 60%),
+                radial-gradient(900px 500px at 0% 0%, #2a1f4d 0%, transparent 55%),
+                var(--bg);
+    color: var(--text);
+    min-height:100vh;
+    line-height:1.55;
+  }
+  .wrap{max-width: 880px; margin: 0 auto; padding: 32px 20px 80px;}
+  header{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:8px;}
+  .title{display:flex; flex-direction:column; gap:4px;}
+  .title h1{font-size:1.6rem; margin:0; letter-spacing:.2px;}
+  .title h1 .grad{
+    background:linear-gradient(90deg,var(--brand),var(--brand-2));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .subtitle{color:var(--muted); font-size:.92rem;}
+  .badge{
+    font-size:.72rem; padding:4px 10px; border-radius:999px;
+    border:1px solid var(--border); color:var(--muted); background:var(--card);
+    white-space:nowrap;
+  }
+  .badge.on{color:var(--ok); border-color:rgba(46,204,143,.4); background:var(--ok-bg);}
+
+  .stats{display:flex; gap:10px; flex-wrap:wrap; margin:18px 0 6px;}
+  .pill{
+    background:var(--card); border:1px solid var(--border); border-radius:14px;
+    padding:10px 14px; min-width:96px; box-shadow:var(--shadow);
+  }
+  .pill .n{font-size:1.3rem; font-weight:700;}
+  .pill .l{font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.6px;}
+  .pill.ok .n{color:var(--ok)}
+  .pill.err .n{color:var(--err)}
+
+  .progress{height:8px; background:var(--card); border-radius:999px; overflow:hidden; border:1px solid var(--border); margin:16px 0 24px;}
+  .progress > div{height:100%; width:0%; background:linear-gradient(90deg,var(--brand),var(--brand-2)); transition:width .4s ease;}
+
+  .card{
+    background:linear-gradient(180deg,var(--card),var(--bg2));
+    border:1px solid var(--border); border-radius:20px;
+    padding:24px; margin:18px 0; box-shadow:var(--shadow);
+    animation: rise .4s ease;
+  }
+  @keyframes rise{from{opacity:0; transform:translateY(12px)} to{opacity:1; transform:none}}
+  .q-top{display:flex; justify-content:space-between; gap:12px; align-items:center; margin-bottom:14px;}
+  .q-topic{font-size:.72rem; color:var(--brand); background:rgba(108,140,255,.12);
+    border:1px solid rgba(108,140,255,.3); padding:4px 10px; border-radius:999px;}
+  .q-num{font-size:.8rem; color:var(--muted);}
+  .q-text{font-size:1.12rem; font-weight:600; margin:0 0 18px;}
+
+  .opt{
+    display:flex; align-items:flex-start; gap:12px; width:100%;
+    text-align:left; cursor:pointer; padding:14px 16px; margin:10px 0;
+    background:var(--card-2); border:1.5px solid var(--border); border-radius:14px;
+    color:var(--text); font-size:1rem; transition:all .18s ease;
+  }
+  .opt:hover:not(.locked){border-color:var(--brand); transform:translateY(-1px);}
+  .opt .key{
+    flex:0 0 28px; height:28px; border-radius:8px; display:grid; place-items:center;
+    background:var(--bg); border:1px solid var(--border); font-weight:700; font-size:.85rem; color:var(--muted);
+  }
+  .opt.locked{cursor:default}
+  .opt.correct{border-color:var(--ok); background:var(--ok-bg);}
+  .opt.correct .key{background:var(--ok); color:#06281c; border-color:var(--ok);}
+  .opt.wrong{border-color:var(--err); background:var(--err-bg);}
+  .opt.wrong .key{background:var(--err); color:#3a0512; border-color:var(--err);}
+  .opt .mark{margin-left:auto; font-weight:700;}
+  .opt.correct .mark{color:var(--ok)}
+  .opt.wrong .mark{color:var(--err)}
+
+  .feedback{margin-top:14px; padding:14px 16px; border-radius:14px; border:1px solid var(--border); display:none;}
+  .feedback.show{display:block; animation:rise .3s ease;}
+  .feedback.ok{background:var(--ok-bg); border-color:rgba(46,204,143,.4);}
+  .feedback.err{background:var(--err-bg); border-color:rgba(255,92,122,.4);}
+  .feedback .head{font-weight:700; margin-bottom:6px;}
+  .feedback.ok .head{color:var(--ok)}
+  .feedback.err .head{color:var(--err)}
+  .feedback .correta{margin:6px 0; font-weight:600;}
+  .feedback .exp{color:var(--text); opacity:.92; font-size:.95rem;}
+  .feedback .exp .lbl{color:var(--muted); text-transform:uppercase; font-size:.7rem; letter-spacing:.6px; display:block; margin-bottom:2px;}
+
+  .btn{
+    appearance:none; border:none; cursor:pointer; font-size:1rem; font-weight:600;
+    padding:14px 22px; border-radius:14px; color:#fff;
+    background:linear-gradient(90deg,var(--brand),var(--brand-2));
+    box-shadow:0 8px 24px rgba(108,140,255,.35); transition:transform .15s ease, opacity .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn:disabled{opacity:.5; cursor:not-allowed; transform:none}
+  .btn.ghost{background:transparent; border:1.5px solid var(--border); color:var(--text); box-shadow:none;}
+  .actions{display:flex; gap:12px; justify-content:center; margin-top:26px; flex-wrap:wrap;}
+
+  .center{text-align:center}
+  .muted{color:var(--muted)}
+  .loader{display:inline-block; width:20px; height:20px; border:3px solid rgba(255,255,255,.25); border-top-color:#fff; border-radius:50%; animation:spin .8s linear infinite; vertical-align:-4px; margin-right:8px;}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .error-box{background:var(--err-bg); border:1px solid rgba(255,92,122,.4); color:#ffd7df; padding:16px; border-radius:14px;}
+  .hero{padding:40px 0 8px; text-align:center;}
+  .hero p{color:var(--muted); max-width:560px; margin:8px auto 24px;}
+
+  /* Estilos do Dashboard e Idioma */
+  .config-bar { display:flex; gap:12px; justify-content:center; margin-bottom: 24px; }
+  .config-bar select { padding: 10px 16px; border-radius: 12px; background: var(--card); color: var(--text); border: 1px solid var(--border); font-size: 1rem; cursor: pointer; outline: none; }
+  
+  .dashboard { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 30px; text-align: left; }
+  @media (max-width: 600px) { .dashboard { grid-template-columns: 1fr; } }
+  .dash-card { background: var(--card); border: 1px solid var(--border); padding: 20px; border-radius: 16px; }
+  .dash-card h3 { margin: 0 0 16px 0; font-size: 1.1rem; color: var(--brand); }
+  
+  .bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 0.85rem;}
+  .bar-label { min-width: 80px; color: var(--muted); }
+  .bar-track { flex: 1; height: 10px; background: var(--bg); border-radius: 6px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--ok); transition: width 0.5s ease;}
+  .bar-fill.low { background: var(--err); }
+  
+  .review-item { padding: 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; font-size: 0.9rem; border-left: 4px solid var(--err); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="title">
+      <h1>Simulador <span class="grad">{{ exame|upper }}</span></h1>
+      <span class="subtitle">Azure AI Fundamentals · gerado por DeepSeek V4 Flash</span>
+    </div>
+    {% if fonte == "web" %}
+      <span class="badge on">● Fonte: Microsoft Learn</span>
+    {% elif fonte == "rag" %}
+      <span class="badge on">● RAG ativo (docs/)</span>
+    {% else %}
+      <span class="badge">Sem fonte externa</span>
+    {% endif %}
+  </header>
+
+  <div class="stats">
+    <div class="pill"><div class="n" id="st-total">0</div><div class="l">Respondidas</div></div>
+    <div class="pill ok"><div class="n" id="st-ok">0</div><div class="l">Acertos</div></div>
+    <div class="pill err"><div class="n" id="st-err">0</div><div class="l">Erros</div></div>
+    <div class="pill"><div class="n" id="st-pct">0%</div><div class="l">Aproveitamento</div></div>
+  </div>
+
+  <div class="progress"><div id="prog"></div></div>
+
+  <div id="app">
+    <div class="hero">
+      <p>Responda 5 questões por rodada no estilo da prova oficial <b>{{ exame|upper }}</b>.</p>
+      
+      <div class="config-bar">
+        <select id="lang-select">
+          <option value="Português do Brasil">Idioma: Português (BR)</option>
+          <option value="English">Language: English</option>
+        </select>
+        <button class="btn" id="start">Começar simulado</button>
+      </div>
+
+      <div id="dash-container" class="dashboard" style="display:none;">
+        <div class="dash-card">
+            <h3>Progresso (Últimos Dias)</h3>
+            <div class="dash-card" style="position: relative; height: 250px;">
+                <h3>Progresso (Acertos por Rodada)</h3>
+                <canvas id="progressoChart"></canvas>
+            </div>
+        </div>
+        <div class="dash-card">
+          <h3>Tópicos para Revisar</h3>
+          <div id="dash-review"></div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="actions" id="actions" style="display:none">
+    <button class="btn" id="next">Gerar próximas 5 perguntas</button>
+  </div>
+</div>
+
+<script>
+const $ = (s, el=document) => el.querySelector(s);
+const KEYS = ["A","B","C","D"];
+let respondidas = 0, lote = 0;
+
+async function carregarStats(){
+  try{
+    const r = await fetch("/api/stats");
+    const s = await r.json();
+    pintarStats(s);
+  }catch(e){}
+}
+function pintarStats(s){
+  $("#st-total").textContent = s.total;
+  $("#st-ok").textContent = s.acertos;
+  $("#st-err").textContent = s.erros;
+  const pct = s.total ? Math.round(100*s.acertos/s.total) : 0;
+  $("#st-pct").textContent = pct + "%";
+}
+
+function setLoading(msg){
+  $("#app").innerHTML = `<div class="card center">
+      <span class="loader"></span> ${msg}
+      <div class="muted" style="margin-top:8px">O DeepSeek está elaborando questões inéditas…</div>
+    </div>`;
+}
+
+async function carregarPerguntas(){
+  $("#actions").style.display = "none";
+  setLoading("Gerando 5 perguntas…");
+  try{
+    const r = await fetch("/api/questions");
+    const data = await r.json();
+    if(!r.ok || data.erro){ throw new Error(data.erro || "Falha ao gerar perguntas"); }
+    renderPerguntas(data.questions);
+  }catch(e){
+    $("#app").innerHTML = `<div class="card"><div class="error-box">
+        <b>Não consegui gerar as perguntas.</b><br>${e.message}
+        <div class="muted" style="margin-top:10px">Verifique se a variável DEEPSEEK_API_KEY está definida e tente de novo.</div>
+      </div></div>
+      <div class="center" style="margin-top:18px"><button class="btn" onclick="carregarPerguntas()">Tentar novamente</button></div>`;
+  }
+}
+
+function renderPerguntas(qs){
+  lote++;
+  respondidas = 0;
+  const total = qs.length;
+  const app = $("#app");
+  app.innerHTML = "";
+  qs.forEach((q, i) => app.appendChild(cardPergunta(q, i, total)));
+  $("#actions").style.display = "none";
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function cardPergunta(q, i, total){
+  const card = document.createElement("div");
+  card.className = "card";
+  card.dataset.answered = "0";
+
+  const opts = q.opcoes.map((txt, idx) => `
+    <button class="opt" data-idx="${idx}">
+      <span class="key">${KEYS[idx]}</span>
+      <span class="txt">${escapeHtml(txt)}</span>
+      <span class="mark"></span>
+    </button>`).join("");
+
+  card.innerHTML = `
+    <div class="q-top">
+      <span class="q-topic">${escapeHtml(q.topico || "AI-901")}</span>
+      <span class="q-num">Pergunta ${i+1} de ${total}</span>
+    </div>
+    <p class="q-text">${escapeHtml(q.pergunta)}</p>
+    <div class="opts"></div>
+    <div class="feedback"></div>
+  `;
+  const box = $(".opts", card);
+  box.innerHTML = opts;
+
+  box.querySelectorAll(".opt").forEach(btn => {
+    btn.addEventListener("click", () => responder(card, q, parseInt(btn.dataset.idx), total));
+  });
+  return card;
+}
+
+async function responder(card, q, escolhido, total){
+  if(card.dataset.answered === "1") return;
+  card.dataset.answered = "1";
+
+  const correto = q.indice_correto;
+  const acertou = escolhido === correto;
+  const botoes = card.querySelectorAll(".opt");
+
+  botoes.forEach(b => {
+    b.classList.add("locked");
+    const idx = parseInt(b.dataset.idx);
+    if(idx === correto){ b.classList.add("correct"); $(".mark", b).textContent = "✓"; }
+    if(idx === escolhido && !acertou){ b.classList.add("wrong"); $(".mark", b).textContent = "✗"; }
+  });
+
+  const fb = $(".feedback", card);
+  if(acertou){
+    fb.className = "feedback ok show";
+    fb.innerHTML = `<div class="head">✓ Correto!</div>
+      <div class="exp"><span class="lbl">Explicação</span>${escapeHtml(q.explicacao)}</div>`;
+  }else{
+    fb.className = "feedback err show";
+    fb.innerHTML = `<div class="head">✗ Resposta incorreta</div>
+      <div class="correta">Resposta certa: <b>${KEYS[correto]})</b> ${escapeHtml(q.opcoes[correto])}</div>
+      <div class="exp"><span class="lbl">Explicação</span>${escapeHtml(q.explicacao)}</div>`;
+  }
+
+  // Salva no CSV
+  try{
+    const r = await fetch("/api/answer", {
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({
+        topico:q.topico, pergunta:q.pergunta, opcoes:q.opcoes,
+        indice_correto:correto, resposta_usuario:escolhido, explicacao:q.explicacao
+      })
+    });
+    const res = await r.json();
+    if(res.stats) pintarStats(res.stats);
+  }catch(e){}
+
+  respondidas++;
+  $("#prog").style.width = Math.round(100*respondidas/total) + "%";
+  if(respondidas >= total){
+    $("#actions").style.display = "flex";
+  }
+}
+
+function escapeHtml(s){
+  return String(s||"").replace(/[&<>"']/g, c => (
+    {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]
+  ));
+}
+
+$("#start").addEventListener("click", carregarPerguntas);
+$("#next").addEventListener("click", carregarPerguntas);
+
+// Adicione esta função para buscar e montar o Dashboard
+async function carregarDashboard(){
+  try{
+    const r = await fetch("/api/dashboard");
+    const dash = await r.json();
+    
+    if(dash.historico_rodadas && dash.historico_rodadas.length > 0) {
+      $("#dash-container").style.display = "grid";
+      
+      // Destrói o gráfico anterior (se existir) para não encavalar ao recarregar a página
+      if(window.meuGrafico) window.meuGrafico.destroy();
+      
+      const ctx = document.getElementById('progressoChart').getContext('2d');
+      const rotulos = dash.historico_rodadas.map((_, i) => `Rodada ${i+1}`);
+      
+      window.meuGrafico = new Chart(ctx, {
+        type: 'line', // Eixo X e Y clássico
+        data: {
+          labels: rotulos,
+          datasets: [{
+            label: 'Acertos (máx 5)',
+            data: dash.historico_rodadas,
+            borderColor: '#6c8cff',
+            backgroundColor: 'rgba(108, 140, 255, 0.2)',
+            borderWidth: 3,
+            pointRadius: 4,
+            pointBackgroundColor: '#8a6cff',
+            fill: true,
+            tension: 0.3 // Deixa a linha suave
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: { 
+              beginAtZero: true, 
+              max: 5, // Como são 5 questões por rodada, o eixo Y trava em 5
+              ticks: { color: '#9aa3c2', stepSize: 1 },
+              grid: { color: '#2a3358' }
+            },
+            x: {
+              ticks: { color: '#9aa3c2' },
+              grid: { display: false }
+            }
+          },
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+
+      // Renderiza os tópicos para revisão
+      if(dash.topicos_revisar.length > 0){
+        const reviewHTML = dash.topicos_revisar.map(t => 
+          `<div class="review-item"><b>${t.erros} erro(s):</b> ${escapeHtml(t.topico)}</div>`
+        ).join("");
+        $("#dash-review").innerHTML = reviewHTML;
+      } else {
+        $("#dash-review").innerHTML = `<div class="muted">Nenhum erro registrado ainda. Continue assim!</div>`;
+      }
+    }
+  }catch(e){
+    console.error("Erro ao carregar dashboard", e);
+  }
+}
+
+async function carregarPerguntas() {
+  // 1. LÊ O IDIOMA PRIMEIRO (antes de apagar o conteúdo da tela)
+  const selectIdioma = document.getElementById("lang-select"); 
+  let idiomaSelecionado = "Português do Brasil"; 
+  if (selectIdioma) {
+      idiomaSelecionado = selectIdioma.value;
+  }
+
+  // 2. AGORA SIM, esconde as ações e mostra o Loading
+  $("#actions").style.display = "none";
+  setLoading(`Gerando 5 perguntas em ${idiomaSelecionado}…`); // Bônus: atualizei a mensagem para mostrar o idioma!
+
+  // 3. Tenta buscar as perguntas na API com o idioma correto
+  try {
+    const url = `/api/questions?idioma=${encodeURIComponent(idiomaSelecionado)}`;
+    const r = await fetch(url);
+    const data = await r.json();
+    
+    if (!r.ok || data.erro) { 
+        throw new Error(data.erro || "Falha ao gerar perguntas"); 
+    }
+    
+    // 4. Renderiza na tela
+    renderPerguntas(data.questions);
+    
+  } catch(e) {
+    // 5. Exibe erro
+    $("#app").innerHTML = `<div class="card"><div class="error-box">
+        <b>Não consegui gerar as perguntas.</b><br>${e.message}
+        <div class="muted" style="margin-top:10px">Verifique o terminal do Flask para mais detalhes.</div>
+      </div></div>
+      <div class="center" style="margin-top:18px"><button class="btn" onclick="carregarPerguntas()">Tentar novamente</button></div>`;
+  }
+}
+
+// Inicialize o dashboard e as stats ao abrir a página
+carregarStats();
+carregarDashboard(); // <--- ADICIONE ESTA LINHA NO FINAL DO SCRIPT
+
+</script>
+</body>
+</html>

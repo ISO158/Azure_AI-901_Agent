@@ -1,0 +1,40 @@
+# =========================================================================== #
+#  Dependencias do Simulador AI-901 (simulator.py + vectorizator.py)
+#  Testado e funcionando com Python 3.11 no Windows.
+#
+#  Instale tudo com:
+#      pip install -r requirements.txt
+#
+#  As versoes estao fixadas (==) para reproduzir exatamente o conjunto testado
+#  e evitar que o pip puxe versoes incompativeis.
+#  NOTA: torch e transformers sao instalados automaticamente pelo
+#        sentence-transformers e podem pesar ~2 GB. Use faiss-cpu (nao faiss-gpu)
+#        a menos que tenha CUDA configurado.
+# =========================================================================== #
+
+# --- Dependencias diretas (efetivamente importadas pelos scripts) ---------- #
+Flask==3.1.3              # servidor web do simulator.py
+requests==2.32.5          # chamadas HTTP (API DeepSeek + web scraping)
+beautifulsoup4==4.14.3    # parseamento HTML das paginas Microsoft Learn
+sentence-transformers>=3.0  # embeddings para RAG (simulator.py + vectorizator.py)
+faiss-cpu>=1.8.0          # busca vetorizada por similaridade (RAG)
+python-dotenv==1.0.1      # carregamento de variaveis do arquivo .env
+
+# --- Dependencias transitivas (o pip instala automaticamente; fixadas aqui  #
+#     apenas para travar o conjunto exato que foi validado) ----------------- #
+numpy>=1.26               # requerido pelo faiss-cpu / sentence-transformers
+scipy==1.16.3             # requerido pelo sentence-transformers
+joblib==1.5.3             # requerido pelo sentence-transformers
+threadpoolctl==3.6.0      # requerido pelo sentence-transformers
+Werkzeug==3.1.6           # requerido pelo Flask
+Jinja2==3.1.6             # requerido pelo Flask (render_template)
+click==8.3.1              # requerido pelo Flask
+itsdangerous==2.2.0       # requerido pelo Flask
+MarkupSafe==3.0.3         # requerido pelo Flask / Jinja2
+blinker==1.9.0            # requerido pelo Flask
+colorama==0.4.6 ; platform_system == "Windows"  # requerido pelo click no Windows
+urllib3==2.6.3            # requerido pelo requests
+certifi==2026.2.25        # requerido pelo requests
+charset-normalizer==3.4.5 # requerido pelo requests
+idna==3.11                # requerido pelo requests
+soupsieve>=2.5            # requerido pelo beautifulsoup4

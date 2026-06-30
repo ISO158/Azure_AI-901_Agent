@@ -1,0 +1,67 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que Ã© o Azure Vision nas Ferramentas Foundry?
+
+O Azure Vision fornece acesso a algoritmos avanÃ§ados que processam imagens e retornam informaÃ§Ãµes com base nos recursos visuais nos quais vocÃª estÃ¡ interessado. A tabela a seguir lista as principais categorias de produtos.
+
+O serviÃ§o de AnÃ¡lise de Imagem 4.0 no Azure Vision in Foundry Tools foi preterido e serÃ¡ desativado em 25 de setembro de 2028, apÃ³s o qual as chamadas feitas para o serviÃ§o falharÃ£o. Recomendamos que vocÃª alterne para uma das alternativas disponÃ­veis descritas no
+
+O serviÃ§o de DetecÃ§Ã£o Facial fornece algoritmos de IA que detectam, reconhecem e analisam rostos humanos em imagens. O software de reconhecimento facial Ã© importante em muitos cenÃ¡rios diferentes, como identificaÃ§Ã£o, controle de acesso sem toque e desfoque de rosto para maior privacidade. Siga o
+
+InÃ­cio rÃ¡pido de DetecÃ§Ã£o Facial
+
+O serviÃ§o de AnÃ¡lise de Imagem extrai muitos recursos visuais de imagens, como objetos, rostos, conteÃºdo para adulto e descriÃ§Ãµes de texto geradas automaticamente. Siga o
+
+guia de inÃ­cio rÃ¡pido da AnÃ¡lise de Imagem
+
+OCR (reconhecimento Ã³ptico de caracteres) (herdado)
+
+O serviÃ§o de OCR (reconhecimento Ã³ptico de caracteres) extrai textos de imagens. VocÃª pode usar a API de Leitura para extrair texto impresso e manuscrito de fotos e documentos. Ela usa os modelos baseados em aprendizado profundo e trabalha com textos em uma variedade de superfÃ­cies e em segundo plano. Essas superfÃ­cies e planos de fundo incluem documentos comerciais, faturas, recibos, cartazes, cartÃµes de visita, cartas e quadros de comunicaÃ§Ãµes. As APIs de OCR dÃ£o suporte Ã  extraÃ§Ã£o de textos impressos em
+
+Azure Vision para gerenciamento de ativos digitais
+
+A VisÃ£o do Azure pode alimentar muitos cenÃ¡rios de DAM (gerenciamento de ativos digitais). O DAM Ã© o processo comercial de organizar, armazenar e recuperar ativos de mÃ­dia avanÃ§ados e gerenciar permissÃµes e direitos digitais. Por exemplo, uma empresa pode querer agrupar e identificar imagens com base em logotipos visÃ­veis, rostos, objetos, cores e assim por diante. Ou talvez vocÃª queira gerar legendas automaticamente para imagens e anexar palavras-chave para que elas sejam pesquisÃ¡veis. Para obter uma soluÃ§Ã£o de DAM all-in-one usando ferramentas do Foundry, Pesquisa de IA do Azure  e relatÃ³rios inteligentes, consulte o
+
+Guia do Acelerador de SoluÃ§Ã£o de MineraÃ§Ã£o de Conhecimento
+
+no GitHub. Para obter outros exemplos de DAM, consulte o repositÃ³rio
+
+de Modelos de SoluÃ§Ã£o da VisÃ£o do Azure
+
+Para comeÃ§ar a integrar o Azure Vision ao seu aplicativo, siga um guia de inÃ­cio rÃ¡pido.
+
+Guia de inÃ­cio rÃ¡pido: OCR (reconhecimento Ã³ptico de caracteres)
+
+Guia de inÃ­cio rÃ¡pido: AnÃ¡lise de Imagem
+
+InÃ­cio RÃ¡pido: DetecÃ§Ã£o Facial do Azure
+
+A VisÃ£o do Azure pode analisar imagens que atendem aos seguintes requisitos:
+
+A imagem deve estar no formato JPEG, PNG, GIF ou BMP.
+
+O tamanho do arquivo da imagem deve ser menor que 4 megabytes (MB).
+
+As dimensÃµes da imagem devem ser maiores que 50 x 50 pixels.
+
+Para a API de Leitura, as dimensÃµes da imagem de entrada precisam estar entre 50 x 50 e 10,000 x 10,000 pixels.
+
+SeguranÃ§a e privacidade de dados
+
+Assim como acontece com todas as Ferramentas de FundaÃ§Ã£o, os desenvolvedores que usam o Azure Vision devem estar cientes das polÃ­ticas da Microsoft sobre os dados do cliente. Confira a
+
+na Central de Confiabilidade da Microsoft para saber mais.
+
+Siga um guia de inÃ­cio rÃ¡pido para implementar e executar um serviÃ§o na linguagem de desenvolvimento de sua preferÃªncia.
+
+Guia de inÃ­cio rÃ¡pido: OCR (reconhecimento Ã³ptico de caracteres)
+
+Guia de inÃ­cio rÃ¡pido: AnÃ¡lise de Imagem
+
+InÃ­cio RÃ¡pido: DetecÃ§Ã£o Facial
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

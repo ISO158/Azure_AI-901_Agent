@@ -1,0 +1,183 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que Ã© Pesquisa de IA do AzureÂ ?
+
+Pesquisa de IA do Azure  Ã© um serviÃ§o totalmente gerenciado e hospedado na nuvem que conecta seus dados Ã  IA. O serviÃ§o unifica o acesso ao conteÃºdo corporativo e da Web para que agentes e LLMs possam usar contexto, histÃ³rico de chat e sinais de vÃ¡rias fontes para produzir respostas confiÃ¡veis e fundamentadas.
+
+Pesquisa de IA do Azure  estÃ¡ disponÃ­vel em dois modelos de preÃ§os:
+
+: capacidade provisionada com preÃ§o fixo. VocÃª seleciona um nÃ­vel de serviÃ§o, e a cobranÃ§a Ã© feita por hora, com base em SUs (Unidades de Pesquisa). Melhor para cargas de trabalho estÃ¡veis, previsÃ­veis e de alta utilizaÃ§Ã£o.
+
+: preÃ§os baseados em consumo medidos por UNIDADES de ComputaÃ§Ã£o por hora (/hr) e por GB/mÃªs para armazenamento indexado. Melhor para cargas de trabalho pouco frequentes, com intermitÃªncia ou altamente variÃ¡veis.
+
+A camada desenvolvedor sem servidor estÃ¡ atualmente em versÃ£o prÃ©via. Essa versÃ£o prÃ©via Ã© fornecida sem um contrato de nÃ­vel de serviÃ§o e nÃ£o Ã© recomendada para cargas de trabalho de produÃ§Ã£o. Alguns recursos podem nÃ£o ter suporte ou podem ter restriÃ§Ã£o de recursos. Para obter mais informaÃ§Ãµes, consulte
+
+Termos de Uso Complementares para VersÃµes PrÃ©vias do Microsoft Azure
+
+A cobranÃ§a da camada Serverless Developer ainda nÃ£o estÃ¡ habilitada na prÃ©via. Os custos estimados para seu uso estÃ£o disponÃ­veis no portal Azure e na telemetria, mas esse uso nÃ£o aparecerÃ¡ em sua fatura de Azure durante esse perÃ­odo inicial. Microsoft fornecerÃ¡ pelo menos 30 dias de aviso prÃ©vio antes do inÃ­cio da cobranÃ§a. O adiamento da cobranÃ§a durante essa versÃ£o prÃ©via Ã© temporÃ¡rio. O Desenvolvedor sem servidor Ã© uma camada paga e vocÃª serÃ¡ responsÃ¡vel por todos os encargos acumulados apÃ³s o inÃ­cio da cobranÃ§a.
+
+A camada de Desenvolvedor sem Servidor nÃ£o dÃ¡ suporte Ã  migraÃ§Ã£o para ou de outros tipos de preÃ§o e alguns recursos disponÃ­veis em outras camadas nÃ£o tÃªm suporte durante a VisualizaÃ§Ã£o PÃºblica. Limites de serviÃ§o, recursos com suporte e detalhes de preÃ§os podem ser alterados antes da disponibilidade geral.
+
+Atualmente, a versÃ£o prÃ©via estÃ¡ disponÃ­vel apenas no Centro-Oeste dos EUA, Norte da SuÃ­Ã§a e Leste do JapÃ£o.
+
+e geraÃ§Ã£o aumentada por recuperaÃ§Ã£o (RAG) usando
+
+, em que o serviÃ§o orquestra o planejamento de consultas, a recuperaÃ§Ã£o e a construÃ§Ã£o da resposta. Esses recursos dÃ£o suporte a cenÃ¡rios que vÃ£o desde experiÃªncias de pesquisa tradicionais atÃ© agentes habilitados para IA e aplicativos de chat adequados para cenÃ¡rios corporativos e de consumidores.
+
+Quando vocÃª cria um serviÃ§o de pesquisa, os seguintes recursos sÃ£o incluÃ­dos:
+
+para pesquisa paralela, iterativa e assistida por LLM.
+
+em conteÃºdo local (indexado) e remoto.
+
+O enriquecimento de IA para agrupar, vetorizar e, de outra forma, tornar o conteÃºdo bruto pesquisÃ¡vel.
+
+Ajuste de relevÃ¢ncia para melhorar a correspondÃªncia de intenÃ§Ãµes e a qualidade do resultado.
+
+Azure escala, seguranÃ§a, monitoramento e conformidade.
+
+Azure integraÃ§Ãµes com plataformas de dados compatÃ­veis, Azure OpenAI e Microsoft Foundry.
+
+Por que usar Pesquisa de IA do Azure ?
+
+Agentes terrestres e chatbots em dados proprietÃ¡rios, empresariais ou da Web para respostas precisas e com reconhecimento de contexto.
+
+Acesse dados de Armazenamento de Blobs do Azure, Azure Cosmos DB, Microsoft SharePoint, Microsoft OneLake e outras fontes de dados com suporte. Escolha acesso indexado ou remoto com base em suas necessidades de atualizaÃ§Ã£o, latÃªncia e conformidade.
+
+Enriquecer e estruturar conteÃºdo no momento da indexaÃ§Ã£o ou consulta com ferramentas que executam segmentaÃ§Ã£o, incorporaÃ§Ã£o e transformaÃ§Ãµes assistidas por LLM.
+
+Combine a pesquisa de texto completo com a pesquisa de vetor (pesquisa hÃ­brida) para equilibrar a precisÃ£o e o recall.
+
+Consultar o conteÃºdo que contÃ©m texto e imagens em um Ãºnico pipeline multimodal.
+
+Implemente facilmente recursos relacionados Ã  pesquisa: ajuste de relevÃ¢ncia, navegaÃ§Ã£o facetada, filtros (incluindo pesquisa geo-espacial), mapeamento de sinÃ´nimos e preenchimento automÃ¡tico.
+
+ForneÃ§a seguranÃ§a empresarial, controle de acesso e conformidade por meio de Microsoft Entra, Link Privado do Azure, controle de acesso no nÃ­vel do documento e acesso baseado em funÃ§Ã£o.
+
+Dimensione e opere em produÃ§Ã£o com a confiabilidade do Azure, monitoramento e diagnÃ³stico (logs, mÃ©tricas e alertas) e ferramentas de automaÃ§Ã£o via API REST ou SDK.
+
+No modelo de preÃ§os sem servidor, o dimensionamento Ã© tratado automaticamente pelo serviÃ§o. Ao contrÃ¡rio dos modelos dedicados em que vocÃª configura rÃ©plicas e partiÃ§Ãµes, o Serverless usa limites de escala e nÃ­vel de serviÃ§o baseados em consumo para gerenciar a capacidade. Para obter mais informaÃ§Ãµes, consulte
+
+Otimizar custos com o modelo de preÃ§os sem servidor
+
+Para obter mais informaÃ§Ãµes sobre funcionalidades especÃ­ficas, consulte
+
+Features de Pesquisa de IA do Azure
+
+A pesquisa clÃ¡ssica Ã© um modelo de recuperaÃ§Ã£o baseado em Ã­ndice para consultas previsÃ­veis e de baixa latÃªncia. Cada consulta tem como destino um Ãºnico Ã­ndice de pesquisa predefinido e retorna documentos classificados em um ciclo de solicitaÃ§Ã£o-resposta. Nenhum planejamento auxiliado por LLM, nem iteraÃ§Ã£o ou sÃ­ntese ocorrem durante a recuperaÃ§Ã£o.
+
+Nessa arquitetura, seu serviÃ§o de pesquisa fica entre os armazenamentos de dados que contÃªm seu conteÃºdo nÃ£o processado e seu aplicativo cliente. O aplicativo Ã© responsÃ¡vel por enviar solicitaÃ§Ãµes de consulta para seu serviÃ§o de pesquisa e lidar com a resposta.
+
+Essa arquitetura tem duas cargas de trabalho primÃ¡rias:
+
+carrega o conteÃºdo em um Ã­ndice e o torna pesquisÃ¡vel. Internamente, o texto de entrada Ã© tokenizado e armazenado em Ã­ndices invertidos, enquanto os vetores de entrada sÃ£o armazenados em Ã­ndices de vetor. Pesquisa de IA do Azure  sÃ³ pode indexar documentos JSON. VocÃª pode usar o
+
+para carregar documentos JSON diretamente ou o
+
+(fluxo de trabalho do indexador ou aplicativo lÃ³gico) para recuperar e serializar dados em JSON.
+
+Durante a indexaÃ§Ã£o, vocÃª pode usar o
+
+para agrupar texto, gerar vetores e aplicar outras transformaÃ§Ãµes que criam estrutura e conteÃºdo. Pesquisa de IA do Azure  serializa a saÃ­da enriquecida em documentos JSON e os ingere no Ã­ndice.
+
+a um Ã­ndice preenchido com conteÃºdo pesquisÃ¡vel. Essa etapa ocorre quando seu aplicativo cliente envia uma solicitaÃ§Ã£o de consulta ao serviÃ§o de pesquisa. Em seu cÃ³digo, configure um cliente de pesquisa para lidar com solicitaÃ§Ãµes de
+
+, pesquisa difusa, preenchimento automÃ¡tico, pesquisa geogrÃ¡fica e outros tipos de consulta.
+
+Esse diagrama separa os mecanismos de indexaÃ§Ã£o e consulta para maior clareza, mas em Pesquisa de IA do Azure , eles sÃ£o o mesmo componente que opera em modos de leitura-gravaÃ§Ã£o e somente leitura.
+
+O que Ã© recuperaÃ§Ã£o por meio de agentes?
+
+recuperaÃ§Ã£o por meio de agentes
+
+Ã© um pipeline de mÃºltiplas consultas projetado para fluxos de trabalho complexos entre agentes. Cada consulta tem como destino uma
+
+que representa um domÃ­nio completo do conhecimento. Seu agente faz referÃªncia Ã  base de conhecimento sobre
+
+se basear, enquanto a base de conhecimento controla
+
+Uma base de dados de conhecimento consiste em uma ou mais
+
+, uma LLM opcional para planejamento de consultas e sÃ­ntese de respostas e parÃ¢metros que regem o comportamento de recuperaÃ§Ã£o. Cada consulta passa por planejamento, decomposiÃ§Ã£o em subconsultas focadas, recuperaÃ§Ã£o paralela de fontes de conhecimento, reclassificaÃ§Ã£o semÃ¢ntica e mesclagem de resultados. A resposta de trÃªs pontas Ã© otimizada para consumo de agente.
+
+Internamente, a recuperaÃ§Ã£o por meio de agentes se baseia na arquitetura de pesquisa clÃ¡ssica, adicionando uma camada de contexto (base de conhecimento) que orquestra a recuperaÃ§Ã£o de mÃºltiplas fontes. As fontes de conhecimento podem ser indexadas ou remotas: fontes indexadas usam os mesmos mecanismos de indexaÃ§Ã£o e consulta que a pesquisa clÃ¡ssica, enquanto fontes remotas ignoram a indexaÃ§Ã£o e sÃ£o consultadas ao vivo.
+
+A pesquisa clÃ¡ssica e a recuperaÃ§Ã£o agÃªncica sÃ£o modos complementares de recuperaÃ§Ã£o de informaÃ§Ãµes. Ambos sÃ£o compatÃ­veis com
+
+. No entanto, elas diferem na forma como o conteÃºdo Ã© ingerido e consultado. A tabela a seguir resume suas principais diferenÃ§as.
+
+Um Ã­ndice definido por um esquema
+
+Uma base de dados de conhecimento apontando para uma ou mais fontes de conhecimento
+
+Nenhum plano, apenas uma solicitaÃ§Ã£o
+
+Plano com suporte do LLM ou fornecido pelo usuÃ¡rio
+
+Pesquisar documentos em um Ã­ndice
+
+Recuperar de fontes de conhecimento
+
+Resultados de pesquisa nivelados com base no esquema
+
+Resposta formulada por LLM ou dados brutos de origem, log de atividades, referÃªncias
+
+DisponÃ­vel em geral, com alguns recursos em versÃ£o prÃ©via
+
+Suporte ao modelo de preÃ§os dedicado
+
+Suporte ao modelo de preÃ§os sem servidor
+
+VocÃª pode acessar Pesquisa de IA do Azure  por meio do portal Azure,
+
+O portal Ã© Ãºtil para administraÃ§Ã£o de serviÃ§os e gerenciamento de conteÃºdo, com ferramentas para a criaÃ§Ã£o de suas bases de dados de conhecimento, fontes de conhecimento, Ã­ndices, indexadores, conjuntos de habilidades e fontes de dados. APIs REST e SDKs sÃ£o Ãºteis para automaÃ§Ã£o de produÃ§Ã£o.
+
+Antes de comeÃ§ar, use esta lista de verificaÃ§Ã£o para tomar decisÃµes importantes:
+
+Escolher um modelo de preÃ§os e uma camada de serviÃ§o
+
+para obter ajuda com a escolha do modelo que melhor atenda Ã s suas necessidades.
+
+Escolha como deseja recuperar dados:
+
+VocÃª pode consultar diretamente de um Ã­ndice de pesquisa resultados previsÃ­veis e de baixa latÃªncia ou usar a recuperaÃ§Ã£o agente para consultar vÃ¡rios Ã­ndices por meio de uma base de dados de conhecimento. Se vocÃª estiver criando um aplicativo tradicional sem um agente ou chatbot, as consultas de Ã­ndice direto poderÃ£o atender Ã  maioria das necessidades com menor custo e complexidade. Se vocÃª quiser trabalhar em vÃ¡rias fontes de conhecimento ou dar suporte a cenÃ¡rios mais avanÃ§ados, considere a recuperaÃ§Ã£o agente com
+
+o mÃ­nimo de esforÃ§o de raciocÃ­nio
+
+Se vocÃª estiver usando a recuperaÃ§Ã£o agÃªntica, escolha uma
+
+. Para a pesquisa clÃ¡ssica, escolha uma regiÃ£o que ofereÃ§a os recursos e a capacidade necessÃ¡rios.
+
+Escolha um mÃ©todo de ingestÃ£o para conteÃºdo associado ao Ã­ndice:
+
+para recuperar e serializar dados em JSON. Se vocÃª nÃ£o tiver uma fonte de dados com suporte ou se seu conteÃºdo e Ã­ndice precisarem ser sincronizados em tempo real, o
+
+LLMs e agentes nÃ£o exigem vetores. Use-os somente se precisar de pesquisa de similaridade ou se tiver conteÃºdo que possa ser homogÃªneo em vetores. Pesquisa de IA do Azure  oferece
+
+VocÃª precisa de heranÃ§a de permissÃµes baseada em usuÃ¡rio?
+
+O SharePoint remoto foi projetado para esse cenÃ¡rio, mas vocÃª tambÃ©m pode herdar permissÃµes de usuÃ¡rio anexadas ao conteÃºdo no Armazenamento de Blobs do Azure ou no ADLS Gen2. Para todos os outros cenÃ¡rios, vocÃª pode usar a soluÃ§Ã£o alternativa de
+
+Escolha seus recursos de aprendizagem
+
+Esses guias de inÃ­cio rÃ¡pido e exemplos estÃ£o disponÃ­veis para ajudÃ¡-lo a comeÃ§ar.
+
+InÃ­cio RÃ¡pido: RecuperaÃ§Ã£o agÃªntica (
+
+InÃ­cio RÃ¡pido: Pesquisa de texto completo (
+
+InÃ­cio RÃ¡pido: Pesquisa de vetor (
+
+Microsoft mantÃ©m exemplos que usam APIs REST e linguagens de programaÃ§Ã£o do SDK com suporte:
+
+Exemplos de JavaScript/TypeScript
+
+Para obter ajuda com soluÃ§Ãµes complexas ou personalizadas,
+
+com profunda experiÃªncia em Pesquisa de IA do Azure .
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

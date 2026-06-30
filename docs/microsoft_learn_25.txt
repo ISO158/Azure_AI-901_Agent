@@ -1,0 +1,73 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O que sÃ£o anÃ¡lise de sentimento e mineraÃ§Ã£o de opiniÃ£o?
+
+A anÃ¡lise de sentimento e a mineraÃ§Ã£o de opiniÃ£o serÃ£o descontinuadas no Azure Language em
+
+. ApÃ³s essa data, esses recursos nÃ£o tÃªm mais suporte. Durante a janela de suporte, recomendamos que os usuÃ¡rios migrem cargas de trabalho existentes e direcionem todos os novos projetos para
+
+, que oferecem funcionalidades aprimoradas para a compreensÃ£o da linguagem natural e podem ser facilmente integrados aos seus aplicativos.
+
+AnÃ¡lise de sentimento e mineraÃ§Ã£o de opiniÃ£o sÃ£o recursos oferecidos pelo
+
+, uma coleÃ§Ã£o de algoritmos de machine learning e IA na nuvem para desenvolver aplicativos inteligentes que envolvem linguagem escrita. Esses recursos ajudam vocÃª a descobrir o que as pessoas pensam sobre sua marca ou tÃ³pico analisando texto em busca de sinais de sentimento positivo ou negativo. Eles tambÃ©m podem vincular esses sentimentos a aspectos especÃ­ficos do texto.
+
+A anÃ¡lise de sentimento e a mineraÃ§Ã£o de opiniÃ£o funcionam com uma variedade de
+
+O recurso de anÃ¡lise de sentimento atribui rÃ³tulos de sentimento, como "negativo", "neutro" e "positivo". O serviÃ§o determina esses rÃ³tulos usando a pontuaÃ§Ã£o de confianÃ§a mais alta. O sentimento Ã© avaliado no nÃ­vel da frase e no nÃ­vel do documento. Esse recurso tambÃ©m retorna pontuaÃ§Ãµes de confianÃ§a entre 0 e 1 para cada documento e frases dentro dele para um sentimento positivo, neutro e negativo.
+
+A mineraÃ§Ã£o de opiniÃ£o Ã© um recurso da anÃ¡lise de sentimento, tambÃ©m conhecida como anÃ¡lise de sentimento baseada em aspecto no NLP (Processamento de Linguagem Natural). Esse recurso fornece informaÃ§Ãµes mais granulares sobre as opiniÃµes relacionadas a palavras (como os atributos de produtos ou serviÃ§os) no texto.
+
+Para usar esse recurso, vocÃª envia dados para anÃ¡lise e manipula a saÃ­da da API em seu aplicativo. A anÃ¡lise Ã© realizada no estado em que se encontra, sem nenhuma personalizaÃ§Ã£o adicionada para o modelo usado nos seus dados.
+
+Crie um recurso de Azure Language no Foundry Tools, que concede acesso aos recursos oferecidos pelo Language. Ele gera uma senha (chamada de chave) e uma URL de ponto de extremidade que vocÃª usa para autenticar solicitaÃ§Ãµes de API.
+
+Crie uma solicitaÃ§Ã£o usando a API REST ou a biblioteca de cliente para C#, Java, JavaScript e Python. VocÃª tambÃ©m pode enviar chamadas assÃ­ncronas com uma solicitaÃ§Ã£o em lote para combinar solicitaÃ§Ãµes de API para vÃ¡rios recursos em uma sÃ³ chamada.
+
+Envie a solicitaÃ§Ã£o que contÃ©m seus dados de texto. A chave e o ponto de extremidade sÃ£o usados para autenticaÃ§Ã£o.
+
+Transmita por streaming ou armazene a resposta localmente.
+
+IntroduÃ§Ã£o Ã  anÃ¡lise de sentimento
+
+Para usar anÃ¡lise de sentimento, envie um texto nÃ£o estruturado bruto para anÃ¡lise e processe a saÃ­da da API no aplicativo. A anÃ¡lise Ã© realizada no estado em que se encontra, sem nenhuma personalizaÃ§Ã£o adicional para o modelo usado em seus dados. HÃ¡ duas maneiras de usar a anÃ¡lise de sentimento:
+
+Foundry Ã© uma plataforma baseada na Web que permite usar a vinculaÃ§Ã£o de entidades com exemplos de texto com seus prÃ³prios dados ao se inscrever. Para obter mais informaÃ§Ãµes, consulte o
+
+API REST ou biblioteca de clientes (SDK do Azure)
+
+Integre a anÃ¡lise de sentimento aos seus aplicativos usando a API REST ou a biblioteca de clientes disponÃ­vel em uma variedade de idiomas. Para obter mais informaÃ§Ãµes, confira o
+
+inÃ­cio rÃ¡pido da anÃ¡lise de sentimento
+
+Use o contÃªiner do Docker disponÃ­vel para
+
+. Esses contÃªineres do Docker permitem que vocÃª aproxime o serviÃ§o dos seus dados para fins de conformidade, seguranÃ§a ou outras razÃµes operacionais.
+
+DocumentaÃ§Ã£o de referÃªncia e exemplos de cÃ³digo
+
+Ao usar esse recurso em seus aplicativos, consulte a seguinte documentaÃ§Ã£o de referÃªncia e exemplos para o Azure Language in Foundry Tools:
+
+OpÃ§Ã£o/idioma de desenvolvimento
+
+Ao usar a anÃ¡lise de sentimento, consulte a seguinte documentaÃ§Ã£o de referÃªncia e exemplos para a Linguagem do Azure:
+
+OpÃ§Ã£o/idioma de desenvolvimento
+
+APIs REST (Tempo de ExecuÃ§Ã£o)
+
+Um sistema de IA abrange mais do que apenas a prÃ³pria tecnologia. Um sistema de IA inclui os indivÃ­duos que operam o sistema, as pessoas que experimentam seus efeitos e o ambiente mais amplo em que todas as funÃ§Ãµes do sistema desempenham um papel. Leia a
+
+nota de transparÃªncia sobre anÃ¡lise de sentimento
+
+para saber mais sobre o uso responsÃ¡vel de IA e a implantaÃ§Ã£o em seus sistemas.
+
+Comece com nossos artigos de inÃ­cio rÃ¡pido que contÃªm instruÃ§Ãµes sobre como utilizar o serviÃ§o pela primeira vez:
+
+Usar anÃ¡lise de sentimento e mineraÃ§Ã£o de opiniÃ£o
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

@@ -1,0 +1,29 @@
+IntroduÃ§Ã£o aos aplicativos e agentes de IA no Azure
+
+Saiba como comeÃ§ar a usar cargas de trabalho e soluÃ§Ãµes de IA no Microsoft Foundry. Comece com uma introduÃ§Ã£o bÃ¡sica e, em seguida, mergulhe em cargas de trabalho comuns de IA, como:
+
+Antes de iniciar esse roteiro de aprendizagem, vocÃª jÃ¡ deve ter uma compreensÃ£o bÃ¡sica dos conceitos de computaÃ§Ã£o e Python.
+
+Gostaria de solicitar um cÃ³digo de conquista?
+
+MÃ³dulos neste roteiro de aprendizagem
+
+Saiba como Microsoft permite que vocÃª crie IA com a tecnologia mais recente, com seguranÃ§a e em escala.
+
+IntroduÃ§Ã£o Ã  IA gerativa e agentes no Azure
+
+Saiba como usar modelos e agentes de IA geradores com Microsoft Foundry.
+
+IntroduÃ§Ã£o Ã  anÃ¡lise de texto no Azure
+
+Saiba como usar modelos de IA de uso geral e Azure Language in Foundry Tools e, em seguida, criar um aplicativo cliente Python leve que analisa texto.
+
+Saiba como reconhecer e sintetizar fala usando o Azure Speech nas Ferramentas Foundry.
+
+IntroduÃ§Ã£o Ã  pesquisa visual computacional no Azure
+
+Este mÃ³dulo apresenta funcionalidades de pesquisa visual computacional na Foundry, com foco em como os desenvolvedores podem analisar imagens e gerar conteÃºdo visual usando modelos multimodal, geraÃ§Ã£o de imagens e geraÃ§Ã£o de vÃ­deo.
+
+IntroduÃ§Ã£o Ã  extraÃ§Ã£o de informaÃ§Ãµes alimentadas por IA no Azure
+
+A IA oferece o poder de desbloquear insights dos seus dados. Saiba como usar o Azure Content Understanding nas Ferramentas de Fundimento para extrair informaÃ§Ãµes do conteÃºdo.

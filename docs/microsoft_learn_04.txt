@@ -1,0 +1,31 @@
+AI concepts for developers and technology professionals
+
+Learn core AI concepts and terminology, starting with a basic introduction and then diving into common AI workloads like:
+
+Natural language processing and text analysis
+
+Before starting this learning path, you should already have a basic understanding of computing concepts and math.
+
+Would you like to request an achievement code?
+
+Curious about artificial intelligence? Want to understand what the buzz is about? This module introduces you to the world of AI.
+
+Introduction to generative AI and agents
+
+Generative AI powers applications that can create content, answer questions, and assist with tasks. In this module, you'll explore the fundamentals of generative AI, including large language models (LLMs), prompts, and AI agents.
+
+Introduction to natural language processing concepts
+
+Natural language processing (NLP) supports applications that can analyze text to infer semantic meaning.
+
+Introduction to AI speech concepts
+
+Imagine AI apps and agents that you can talk to. Explore the concepts behind AI speech, including speech recognition and synthesis.
+
+Introduction to computer vision concepts
+
+Introduction to computer vision concepts
+
+Introduction to AI-powered information extraction concepts
+
+AI information extraction enables you to extract data values from documents, images, and other unstructured data sources.

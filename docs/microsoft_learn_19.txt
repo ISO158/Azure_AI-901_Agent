@@ -1,0 +1,159 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O serviÃ§o de AnÃ¡lise de Imagem 4.0 no Azure Vision in Foundry Tools foi preterido e serÃ¡ desativado em 25 de setembro de 2028, apÃ³s o qual as chamadas feitas para o serviÃ§o falharÃ£o. Recomendamos que vocÃª alterne para uma das alternativas disponÃ­veis descritas no
+
+O serviÃ§o anÃ¡lise de imagem do Azure Vision in Foundry Tools pode extrair uma ampla variedade de recursos visuais de suas imagens. Por exemplo, ele pode determinar se uma imagem apresenta conteÃºdo para adulto, localizar marcas ou objetos especÃ­ficos ou encontrar rostos humanos.
+
+A versÃ£o mais recente da AnÃ¡lise de Imagem, 4.0, que agora estÃ¡ disponÃ­vel em geral, tem novos recursos, como OCR sÃ­ncrono e detecÃ§Ã£o de pessoas.
+
+Use a AnÃ¡lise de Imagem por meio de um SDK da biblioteca de clientes ou chamando a
+
+Esta documentaÃ§Ã£o contÃ©m os seguintes tipos de artigos:
+
+sÃ£o instruÃ§Ãµes passo a passo que permitem fazer chamadas para o serviÃ§o e obter resultados em um perÃ­odo curto.
+
+contÃªm instruÃ§Ãµes para usar o serviÃ§o de maneiras mais especÃ­ficas ou personalizadas.
+
+fornecem explicaÃ§Ãµes detalhadas sobre a funcionalidade e os recursos do serviÃ§o.
+
+Para obter uma abordagem mais estruturada, siga um mÃ³dulo de treinamento de anÃ¡lise de imagem.
+
+Analisar imagens com o Azure Vision
+
+Selecione a versÃ£o da API de AnÃ¡lise de Imagem mais adequada Ã s suas necessidades.
+
+Leitura do texto, Legendas, Legendas densas, Marcas, DetecÃ§Ã£o de objetos, Pessoas, Corte inteligente
+
+Modelos melhores. Use a versÃ£o 4.0 se ela der suporte ao seu caso de uso.
+
+Etiquetas, objetos, descriÃ§Ãµes, marcas, rostos, tipo de imagem, esquema de cores, marcos, celebridades, conteÃºdo adulto, corte inteligente
+
+Maior variedade de recursos. Use a versÃ£o 3.2 se o caso de uso ainda nÃ£o tiver suporte na versÃ£o 4.0
+
+Recomendamos que vocÃª use a API de AnÃ¡lise de Imagem 4.0 se ela der suporte ao seu caso de uso. Use a versÃ£o 3.2 se o caso de uso ainda nÃ£o tiver suporte na versÃ£o 4.0.
+
+VocÃª tambÃ©m precisarÃ¡ usar a versÃ£o 3.2 se quiser criar legendas de imagem e seu recurso de VisÃ£o estiver fora das regiÃµes do Azure com suporte. O recurso de legenda de imagem na AnÃ¡lise de Imagem 4.0 sÃ³ tem suporte em determinadas regiÃµes do Azure. A legenda de imagem na versÃ£o 3.2 estÃ¡ disponÃ­vel em todas as regiÃµes da VisÃ£o do Azure. Confira a
+
+VocÃª pode analisar imagens para obter insights sobre seus recursos visuais e caracterÃ­sticas. A API Analisar Imagem fornece todos os recursos desta tabela. Para comeÃ§ar, siga um
+
+(somente versÃ£o prÃ©via v4.0) (preterido)
+
+Crie e treine modelos personalizados para classificaÃ§Ã£o de imagem ou detecÃ§Ã£o de objetos. Traga suas prÃ³prias imagens, rotule-as com marcas personalizadas e a AnÃ¡lise de Imagem treinarÃ¡ um modelo personalizado para seu caso de uso.
+
+A versÃ£o prÃ©via da VersÃ£o 4.0 da AnÃ¡lise de imagem oferece o recurso de extrair texto legÃ­vel de imagens. Em comparaÃ§Ã£o com a API de Leitura assÃ­ncrona de VisÃ£o Computacional 3.2, a nova versÃ£o oferece o familiar mecanismo OCR de leitura em uma API sÃ­ncrona unificada e aprimorada em desempenho, que facilita a obtenÃ§Ã£o de OCR e outros insights em uma Ãºnica chamada de API.
+
+A versÃ£o 4.0 da AnÃ¡lise de Imagem oferece a capacidade de detectar pessoas que aparecem nas imagens. A API retorna as coordenadas da caixa delimitadora de cada pessoa detectada, juntamente com uma pontuaÃ§Ã£o de confianÃ§a.
+
+Gere a legenda de uma imagem em uma linguagem compreendida por pessoas usando frases completas. Os algoritmos da Pesquisa Visual Computacional geram legendas com base nos objetos identificados na imagem.
+
+O modelo de legendagem de imagem da versÃ£o 4.0 Ã© uma implementaÃ§Ã£o mais avanÃ§ada e funciona com uma gama mais ampla de imagens de entrada. Ele sÃ³ estÃ¡ disponÃ­vel em determinadas regiÃµes geogrÃ¡ficas. Confira a
+
+A versÃ£o 4.0 tambÃ©m permite que vocÃª use legendas densas, o que gera legendas detalhadas para objetos individuais encontrados na imagem. A API retorna as coordenadas da caixa delimitadora (em pixels) de cada objeto encontrado na imagem, alÃ©m de uma legenda. VocÃª pode usar essa funcionalidade para gerar descriÃ§Ãµes de partes separadas de uma imagem.
+
+Gerar legendas de imagem (v3.2)
+
+A detecÃ§Ã£o de objetos Ã© semelhante Ã  marcaÃ§Ã£o, mas a API retorna as coordenadas da caixa delimitadora para cada tag aplicada. Por exemplo, se uma imagem contiver um cÃ£o, um gato e uma pessoa, a operaÃ§Ã£o Detectar listarÃ¡ esses objetos junto com suas coordenadas na imagem. VocÃª pode usar essa funcionalidade para processar ainda mais as relaÃ§Ãµes entre os objetos em uma imagem. TambÃ©m permite que vocÃª saiba quando hÃ¡ vÃ¡rias instÃ¢ncias da mesma tag em uma imagem.
+
+Identificar e marcar recursos visuais em uma imagem, de um conjunto de milhares de objetos reconhecÃ­veis, seres vivos, cenÃ¡rios e aÃ§Ãµes. Quando as marcas forem ambÃ­guas ou nÃ£o pertencerem a um conhecimento comum, a resposta da API fornecerÃ¡ dicas para esclarecer o contexto da tag. A marcaÃ§Ã£o nÃ£o estÃ¡ limitada ao assunto principal, como uma pessoa em primeiro plano, mas tambÃ©m inclui cenÃ¡rio (interno ou externo), mÃ³veis, ferramentas, plantas, animais, acessÃ³rios, gadgets e outros.
+
+Obter a Ã¡rea de interesse/corte inteligente
+
+Analise o conteÃºdo de uma imagem para retornar as coordenadas da
+
+que corresponde a uma proporÃ§Ã£o especificada. A VisÃ£o Computacional retorna as coordenadas da caixa delimitadora da regiÃ£o, de modo que o aplicativo solicitante possa modificar a imagem original conforme desejado.
+
+O modelo de corte inteligente da versÃ£o 4.0 Ã© uma implementaÃ§Ã£o mais avanÃ§ada e funciona com uma gama maior de imagens de entrada. Ele sÃ³ estÃ¡ disponÃ­vel em determinadas regiÃµes geogrÃ¡ficas. Confira a
+
+Identifique as marcas comerciais em imagens ou vÃ­deos de um banco de dados de milhares de logotipos globais. VocÃª pode usar esse recurso, por exemplo, para descobrir quais marcas sÃ£o mais populares em mÃ­dia social ou mais predominantes no posicionamento de produto de mÃ­dia.
+
+Identifique e categorize uma imagem inteira usando uma
+
+com hierarquias hereditÃ¡rias de pai/filho. As categorias podem ser usadas autonomamente ou com nossos novos modelos de marcaÃ§Ã£o.
+
+Atualmente, o inglÃªs Ã© o Ãºnico idioma com suporte para a marcaÃ§Ã£o e categorizaÃ§Ã£o de imagens.
+
+Detecte rostos em uma imagem e forneÃ§a informaÃ§Ãµes sobre cada rosto detectado. A VisÃ£o do Azure retorna as coordenadas, o retÃ¢ngulo, o gÃªnero e a idade de cada rosto detectado.
+
+dedicada para essas finalidades. Ela fornece uma anÃ¡lise mais detalhada, como identificaÃ§Ã£o facial e detecÃ§Ã£o de pose.
+
+Detecte caracterÃ­sticas de uma imagem, como se ela Ã© um desenho linear ou a probabilidade de ser um clip-art.
+
+Detectar conteÃºdo especÃ­fico do domÃ­nio
+
+Use modelos de domÃ­nio para detectar e identificar conteÃºdo especÃ­fico de um assunto em uma imagem, como celebridades e pontos turÃ­sticos. Por exemplo, se uma imagem contiver pessoas, a VisÃ£o do Azure poderÃ¡ usar um modelo de domÃ­nio para celebridades para determinar se as pessoas detectadas na imagem sÃ£o celebridades conhecidas.
+
+Detectar conteÃºdo especÃ­fico de um domÃ­nio
+
+Analise o uso de cores em uma imagem. A VisÃ£o do Azure pode determinar se uma imagem Ã© preta e branca ou de cor e, para imagens coloridas, identificar as cores dominantes e de destaque.
+
+Use a VisÃ£o do Azure para detectar conteÃºdo adulto em uma imagem e retornar pontuaÃ§Ãµes de confianÃ§a para classificaÃ§Ãµes diferentes. O limite para a sinalizaÃ§Ã£o de conteÃºdo pode ser definido em uma escala deslizante para acomodar suas preferÃªncias.
+
+Detectar conteÃºdo para adultos
+
+Reconhecimento de Produto (somente versÃ£o prÃ©via v4.0) (preterido)
+
+Esse recurso agora estÃ¡ desativado. Em 31 de marÃ§o de 2025, as funcionalidades de ClassificaÃ§Ã£o Personalizada de Imagens, DetecÃ§Ã£o Personalizada de Objetos e o Reconhecimento de Produtos da API de prÃ©-visualizaÃ§Ã£o Azure AI Image Analysis 4.0 foram desativadas. As chamadas Ã  API para esses serviÃ§os falharÃ£o.
+
+VisÃ£o Personalizada da IA do Azure
+
+, que estÃ¡ disponÃ­vel em geral. A VisÃ£o Personalizada oferece funcionalidade semelhante a esses recursos a serem descontinuados.
+
+As APIs de Reconhecimento de Produto permitem analisar fotos de prateleiras em uma loja de varejo. VocÃª pode detectar a presenÃ§a e a ausÃªncia de produtos, e obter as coordenadas da caixa delimitadora. Use junto com a personalizaÃ§Ã£o do modelo para treinar um modelo para identificar seus produtos especÃ­ficos. VocÃª tambÃ©m pode comparar os resultados do Reconhecimento de Produtos com o documento de planograma da sua loja.
+
+IncorporaÃ§Ãµes multimodais (somente v4.0)
+
+As APIs de inserÃ§Ãµes multimodais permitem a
+
+de imagens e consultas de texto. Eles convertem imagens em coordenadas em um espaÃ§o vetor multidimensional. Em seguida, vocÃª pode converter consultas de texto de entrada em vetores e corresponder imagens ao texto com base na proximidade semÃ¢ntica. Essa funcionalidade permite que vocÃª pesquise um conjunto de imagens usando texto, sem a necessidade de usar marcas de imagem ou outros metadados. A proximidade semÃ¢ntica geralmente produz melhores resultados na pesquisa.
+
+API inclui um modelo multilÃ­ngue que dÃ¡ suporte Ã  pesquisa de texto em 102 idiomas. O modelo original somente em inglÃªs ainda estÃ¡ disponÃ­vel, mas vocÃª nÃ£o pode combinÃ¡-lo com o novo modelo no mesmo Ã­ndice de pesquisa. Se vocÃª vetorizou texto e imagens usando o modelo somente em inglÃªs, esses vetores nÃ£o serÃ£o compatÃ­veis com vetores de texto e imagem multilÃ­ngues.
+
+Essas APIs sÃ³ estÃ£o disponÃ­veis em determinadas regiÃµes geogrÃ¡ficas. Confira a
+
+RemoÃ§Ã£o de tela de fundo (somente versÃ£o prÃ©via v4.0)
+
+Esse recurso agora estÃ¡ desativado. Em 31 de marÃ§o de 2025, a API de Segmento da AnÃ¡lise de Imagem 4.0 da IA do Azure e o serviÃ§o de remoÃ§Ã£o de plano de fundo foram desativados. As chamadas Ã  API para esses serviÃ§os falharÃ£o.
+
+de cÃ³digo aberto pode atender Ã s suas necessidades. Ele retorna um mapa alfa que marca a diferenÃ§a entre o primeiro plano e o plano de fundo, mas nÃ£o edita a imagem original para remover o plano de fundo. Instale o modelo Florence 2 e experimente o recurso de segmentaÃ§Ã£o por regiÃ£o.
+
+Para remoÃ§Ã£o de plano de fundo completa, considere uma ferramenta de terceiros como
+
+A AnÃ¡lise de Imagem funciona em imagens que atendem aos seguintes requisitos:
+
+A imagem deve estar no formato JPEG, PNG, GIF, BMP, WEBP, ICO, TIFF ou MPO
+
+O tamanho do arquivo da imagem deve ser menor que 20 MB (megabytes)
+
+As dimensÃµes da imagem devem ser maiores que 50 x 50 pixels e menores que 16.000 x 16.000 pixels
+
+Os requisitos de entrada para inserÃ§Ãµes multimodal sÃ£o diferentes e sÃ£o listados em
+
+A AnÃ¡lise de Imagem funciona em imagens que atendem aos seguintes requisitos:
+
+A imagem deve estar no formato JPEG, PNG, GIF ou BMP
+
+O tamanho do arquivo da imagem deve ser menor que 4 MB (megabytes)
+
+As dimensÃµes da imagem devem ser maiores que 50 x 50 pixels e menores que 16.000 x 16.000 pixels
+
+Diferentes recursos da AnÃ¡lise de Imagem estÃ£o disponÃ­veis para diferentes idiomas. Confira a pÃ¡gina de
+
+Para usar as APIs de AnÃ¡lise de Imagem, vocÃª deve criar o recurso Azure Vision in Foundry Tools em uma regiÃ£o com suporte. Os recursos da AnÃ¡lise de Imagem estÃ£o disponÃ­veis nas seguintes regiÃµes:
+
+SeguranÃ§a e privacidade de dados
+
+Assim como acontece com todas as Ferramentas de FundaÃ§Ã£o, os desenvolvedores que usam o serviÃ§o Azure Vision devem estar cientes das polÃ­ticas da Microsoft sobre os dados do cliente. Para saber mais, consulte a
+
+na Central de Confiabilidade da Microsoft.
+
+Comece a usar a AnÃ¡lise de Imagem seguindo o guia de inÃ­cio rÃ¡pido em sua linguagem de programaÃ§Ã£o e versÃ£o de API preferenciais:
+
+InÃ­cio RÃ¡pido (v4.0): API REST ou bibliotecas de clientes do ServiÃ§o Cognitivo do Azure para VisÃ£o
+
+InÃ­cio RÃ¡pido (v3.2): API REST do Vision ou bibliotecas de clientes
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

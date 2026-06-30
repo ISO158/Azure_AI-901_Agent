@@ -1,0 +1,123 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+ExtensÃ£o de ML da CLI do Azure v2 (atual)
+
+SDK do Python azure-ai-ml v2 (atual)
+
+A IA ResponsÃ¡vel (InteligÃªncia Artificial ResponsÃ¡vel) Ã© uma abordagem para desenvolver, avaliar e implantar sistemas de IA com seguranÃ§a, eticamente e com confianÃ§a. Os sistemas de IA resultam de muitas decisÃµes tomadas por seus criadores. A IA responsÃ¡vel ajuda a orientar essas decisÃµes, desde a definiÃ§Ã£o da finalidade do sistema atÃ© a interaÃ§Ã£o do usuÃ¡rio, em direÃ§Ã£o a resultados mais benÃ©ficos e equitativos. MantÃ©m as pessoas e seus objetivos no centro do design e respeita valores como imparcialidade, confiabilidade e transparÃªncia.
+
+, uma estrutura para a criaÃ§Ã£o de sistemas de IA com base em seis princÃ­pios: imparcialidade, confiabilidade e seguranÃ§a, privacidade e seguranÃ§a, inclusÃ£o, transparÃªncia e responsabilidade. Esses princÃ­pios sÃ£o a base de uma abordagem responsÃ¡vel e confiÃ¡vel para a IA, especialmente Ã  medida que a tecnologia inteligente se torna mais comum em produtos e serviÃ§os cotidianos.
+
+Este artigo explica como o Azure Machine Learning fornece ferramentas para ajudar desenvolvedores e cientistas de dados a implementar e operacionalizar esses seis princÃ­pios.
+
+Os sistemas de IA devem tratar todos de forma justa e evitar afetar grupos semelhantes de forma diferente. Por exemplo, quando os sistemas de IA fornecem orientaÃ§Ã£o sobre tratamento mÃ©dico, pedidos de emprÃ©stimo ou emprego, eles devem fazer as mesmas recomendaÃ§Ãµes para pessoas com sintomas semelhantes, circunstÃ¢ncias financeiras ou qualificaÃ§Ãµes.
+
+Imparcialidade e inclusÃ£o no Azure Machine Learning
+
+ajuda a avaliar a imparcialidade do modelo entre grupos confidenciais, como gÃªnero, etnia, idade e outras caracterÃ­sticas.
+
+Para criar confianÃ§a, os sistemas de IA devem operar de maneira confiÃ¡vel, segura e consistente. Eles devem funcionar como projetados, responder com seguranÃ§a a condiÃ§Ãµes inesperadas e resistir Ã  manipulaÃ§Ã£o prejudicial. Seu comportamento e capacidade de lidar com diferentes condiÃ§Ãµes refletem o intervalo de situaÃ§Ãµes que os desenvolvedores anteciparam durante o design e o teste.
+
+Confiabilidade e seguranÃ§a no Azure Machine Learning
+
+Obtenham uma compreensÃ£o profunda de como a falha Ã© distribuÃ­da para um modelo.
+
+Identifiquem coortes (subconjuntos) de dados com uma taxa de erro maior do que o parÃ¢metro de comparaÃ§Ã£o geral.
+
+Essas discrepÃ¢ncias podem ocorrer quando o sistema ou o modelo apresentar baixo desempenho para grupos demogrÃ¡ficos especÃ­ficos ou para condiÃ§Ãµes de entrada raramente observadas nos dados de treinamento.
+
+Quando os sistemas de IA informam decisÃµes que afetam a vida das pessoas, Ã© fundamental que as pessoas entendam como essas decisÃµes sÃ£o tomadas. Por exemplo, um banco pode usar um sistema de IA para decidir se uma pessoa Ã© confiÃ¡vel ou uma empresa pode usar um para selecionar candidatos a emprego.
+
+Uma parte crucial da transparÃªncia Ã©
+
+: fornecer explicaÃ§Ãµes Ãºteis sobre o comportamento do sistema de IA. Melhorar a interpretabilidade ajuda os stakeholders a entender como e por que os sistemas de IA funcionam, para que possam identificar problemas de desempenho, questÃµes de imparcialidade, prÃ¡ticas de exclusÃ£o ou resultados nÃ£o intencionais.
+
+TransparÃªncia no Azure Machine Learning
+
+ajudam a gerar descriÃ§Ãµes compreensÃ­veis do ser humano das previsÃµes de modelo.
+
+O componente de interpretabilidade do modelo fornece vÃ¡rias exibiÃ§Ãµes sobre o comportamento de um modelo:
+
+. Por exemplo, quais recursos afetam o comportamento geral de um modelo de alocaÃ§Ã£o de emprÃ©stimos?
+
+. Por exemplo, por que a solicitaÃ§Ã£o de emprÃ©stimo de um cliente foi aprovada ou rejeitada?
+
+ExplicaÃ§Ãµes de modelo de um coorte selecionado de pontos de dados
+
+. Por exemplo, quais recursos afetam o comportamento geral de um modelo de alocaÃ§Ã£o de emprÃ©stimos de receita inferior?
+
+O componente what-if contrafactual ajuda vocÃª a entender e depurar um modelo de machine learning mostrando como ele reage a alteraÃ§Ãµes de recursos e perturbaÃ§Ãµes.
+
+O Azure Machine Learning tambÃ©m dÃ¡ suporte
+
+a um scorecard de IA responsÃ¡vel
+
+. O scorecard Ã© um relatÃ³rio PDF personalizÃ¡vel que os desenvolvedores podem configurar, gerar, baixar e compartilhar com stakeholders tÃ©cnicos e nÃ£o tÃ©cnicos. Ele ajuda a educar os stakeholders sobre o conjunto de dados e a integridade do modelo, alcanÃ§ar a conformidade e criar confianÃ§a. O scorecard tambÃ©m pode dar suporte a revisÃµes de auditoria revelando caracterÃ­sticas do modelo de machine learning.
+
+Ã medida que a IA se torna mais comum, proteger a privacidade e proteger informaÃ§Ãµes pessoais e comerciais Ã© mais importante e complexo. A privacidade e a seguranÃ§a de dados exigem muita atenÃ§Ã£o porque os sistemas de IA precisam de dados para tomar previsÃµes e decisÃµes precisas. Os sistemas de IA precisam estar em conformidade com as leis de privacidade que:
+
+Exigem transparÃªncia sobre a coleta, o uso e o armazenamento de dados.
+
+Exigem que os consumidores tenham controles apropriados para escolher como os dados sÃ£o usados.
+
+Privacidade e seguranÃ§a no Azure Machine Learning
+
+: o Azure Machine Learning permite que administradores e desenvolvedores
+
+que estejam em conformidade com as polÃ­ticas da empresa. Com o Azure Machine Learning e a plataforma do Azure, vocÃª pode:
+
+Restringir o acesso a recursos e operaÃ§Ãµes por conta de usuÃ¡rio ou grupos.
+
+Restringir as comunicaÃ§Ãµes de rede de entrada e saÃ­da.
+
+Criptografar dados em trÃ¢nsito e em repouso.
+
+Examinar se hÃ¡ vulnerabilidades.
+
+Aplicar e auditar polÃ­ticas de configuraÃ§Ã£o.
+
+A Microsoft tambÃ©m criou dois pacotes de software livre para ajudar a implementar princÃ­pios de privacidade e seguranÃ§a:
+
+: a privacidade diferencial Ã© um conjunto de sistemas e prÃ¡ticas que ajuda a manter os dados de indivÃ­duos seguros e privados. Em soluÃ§Ãµes de machine learning, a privacidade diferencial pode ser necessÃ¡ria para conformidade regulatÃ³ria. SmartNoise Ã© um projeto de cÃ³digo aberto (codesenvolvido pela Microsoft) que contÃ©m diferentes componentes para a criaÃ§Ã£o de sistemas privados diferenciais globais.
+
+: Ã© um projeto de cÃ³digo aberto que consiste em uma ferramenta de linha de comando e uma camada de automaÃ§Ã£o genÃ©rica para permitir que os desenvolvedores simulem ataques cibernÃ©ticos contra sistemas de IA. Qualquer pessoa pode baixar a ferramenta e implantÃ¡-la por meio do Azure Cloud Shell, para ser executada no navegador ou localmente em um ambiente do Anaconda Python. Ele pode avaliar modelos de IA hospedados em vÃ¡rios ambientes de nuvem, locais ou na borda. A ferramenta Ã© independente de modelos de IA e dÃ¡ suporte a vÃ¡rios tipos de dados, incluindo texto, imagens ou entrada genÃ©rica.
+
+As pessoas que projetam e implantam sistemas de IA devem ser responsÃ¡veis pela forma como esses sistemas operam. As organizaÃ§Ãµes devem usar padrÃµes do setor para desenvolver normas de responsabilidade. Essas normas ajudam a garantir que os sistemas de IA nÃ£o sejam a autoridade final sobre decisÃµes que afetam a vida das pessoas e que os humanos mantenham controle significativo sobre sistemas altamente autÃ´nomos.
+
+Responsabilidade no Azure Machine Learning
+
+MLOps (operaÃ§Ãµes de machine learning)
+
+baseiam-se nos princÃ­pios e prÃ¡ticas do DevOps que melhoram a eficiÃªncia do fluxo de trabalho de IA. O Azure Machine Learning fornece estes recursos de MLOps para melhor responsabilidade:
+
+Registrar, empacotar e implantar modelos de qualquer lugar. TambÃ©m Ã© possÃ­vel rastrear os metadados associados necessÃ¡rios para usar o modelo.
+
+Capturar os dados de governanÃ§a para o ciclo de vida de machine learning de ponta a ponta. As informaÃ§Ãµes de linhagem registradas podem incluir quem publica modelos, por que as alteraÃ§Ãµes foram feitas e quando os modelos foram implantados ou usados em produÃ§Ã£o.
+
+Notificar e alertar sobre eventos no ciclo de vida de machine learning. Exemplos de eventos incluem a conclusÃ£o de experimento, o registro do modelo, a implantaÃ§Ã£o de modelo e a detecÃ§Ã£o de descompasso de dados.
+
+Monitorar aplicativos em relaÃ§Ã£o a problemas operacionais e problemas relacionados a machine learning. Comparar as entradas de modelo entre treinamento e inferÃªncia, explorar mÃ©tricas especÃ­ficas de modelo e fornecer monitoramento e alertas em sua infraestrutura de aprendizado de mÃ¡quina.
+
+no Azure Machine Learning cria responsabilidade habilitando a comunicaÃ§Ã£o entre partes interessadas. O scorecard capacita os desenvolvedores a configurar, baixar e compartilhar insights de integridade do modelo com stakeholders tÃ©cnicos e nÃ£o tÃ©cnicos. Compartilhar esses insights ajuda a criar confianÃ§a.
+
+O Azure Machine Learning tambÃ©m dÃ¡ suporte Ã  tomada de decisÃµes informando as decisÃµes de negÃ³cios por meio de:
+
+Insights baseados em dados, que ajudam os stakeholders a entender os efeitos do tratamento causal nos resultados usando apenas dados histÃ³ricos. Por exemplo, "Como um medicamento afetaria a pressÃ£o arterial de um paciente?" Esses insights vÃªm do componente de
+
+Insights baseados em modelos, que respondem a perguntas do usuÃ¡rio (como "O que posso fazer para obter um resultado diferente da ia na prÃ³xima vez?") para que eles possam tomar medidas. Esses insights sÃ£o fornecidos por meio do componente
+
+Para obter mais informaÃ§Ãµes sobre como implementar a IA ResponsÃ¡vel no Azure Machine Learning, consulte o
+
+Saiba como gerar o Painel de IA responsÃ¡vel por meio da
+
+interface do usuÃ¡rio do EstÃºdio do Azure Machine Learning
+
+com base nos insights observados em seu painel de IA ResponsÃ¡vel.
+
+para a criaÃ§Ã£o de sistemas de IA de acordo com seis princÃ­pios principais.
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

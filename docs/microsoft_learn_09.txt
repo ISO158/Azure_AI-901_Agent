@@ -1,0 +1,515 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+TÃ©cnicas de engenharia de prompt
+
+Essas tÃ©cnicas nÃ£o sÃ£o recomendadas para modelos de raciocÃ­nio, como modelos gpt-5 e sÃ©rie o.
+
+A construÃ§Ã£o de prompt pode ser difÃ­cil. Na prÃ¡tica, o prompt atua para ajudar o modelo a concluir a tarefa desejada, mas Ã© mais uma arte do que uma ciÃªncia, muitas vezes exigindo experiÃªncia e intuiÃ§Ã£o para criar um prompt bem-sucedido. O objetivo deste artigo Ã© ajudar vocÃª a comeÃ§ar esse processo de aprendizagem. Este artigo tenta capturar conceitos e padrÃµes gerais que se aplicam a todos os modelos de GPT. No entanto, Ã© importante entender que cada modelo se comporta de forma diferente, portanto, os aprendizados podem nÃ£o se aplicar igualmente a todos os modelos.
+
+Para obter as diretrizes e exemplos atuais da API, consulte
+
+Azure OpenAI na referÃªncia da API Microsoft Foundry Models
+
+Essa seÃ§Ã£o aborda os conceitos e os elementos bÃ¡sicos dos prompts GPT.
+
+Os prompts de texto sÃ£o como os usuÃ¡rios interagem com modelos de GPT. Assim como acontece com todos os modelos de linguagem generativos, os modelos GPT tentam produzir a prÃ³xima sÃ©rie de palavras mais propensas a seguir a partir do texto anterior. Ã como se estivessemos dizendo
+
+qual Ã© a primeira coisa que vem Ã  sua mente quando eu digo
+
+Os exemplos abaixo demonstram esse comportamento. Dadas as primeiras palavras de conteÃºdo famoso, o modelo Ã© capaz de continuar o texto com precisÃ£o.
+
+nossos ancestrais estabeleceram neste continente uma nova naÃ§Ã£o, concebida sob os ideais de liberdade, e dedicada ao princÃ­pio de que todos os homens sÃ£o criados iguais. [â¦]
+
+"Alguns anos atrÃ¡s â nÃ£o importa hÃ¡ quanto tempo precisamente â tendo pouco ou nenhum dinheiro no meu bolso, e nada em particular para me interessar em terra firme, pensei em navegar um pouco e ver a parte aquÃ¡tica do mundo."
+
+Ã medida que vocÃª desenvolve prompts mais complexos, Ã© Ãºtil ter esse comportamento fundamental em mente. Independentemente do prompt fornecido, o modelo estÃ¡ simplesmente respondendo com o que ele determina ser mais provÃ¡vel (dado seus dados de treinamento e objetivos de treinamento). Se vocÃª fizer uma pergunta em seu prompt, o modelo nÃ£o estÃ¡ seguindo um caminho de cÃ³digo "Q&A" separado, mas parece responder Ã  pergunta porque uma resposta Ã© o tipo mais provÃ¡vel de resposta para a pergunta fornecida como entrada.
+
+Quando vocÃª usa a API de CompleÃ§Ãµes e nÃ£o hÃ¡ diferenciaÃ§Ã£o entre as diferentes partes do prompt, ainda pode ser Ãºtil, para fins de aprendizado e discussÃ£o, identificar os componentes subjacentes do prompt. Com a
+
+, seÃ§Ãµes distintas do prompt sÃ£o enviadas Ã  API como uma matriz de dicionÃ¡rios com funÃ§Ãµes associadas: sistema, usuÃ¡rio e assistente. Essa orientaÃ§Ã£o se concentra de forma mais geral em como pensar sobre a construÃ§Ã£o de prompts em vez de fornecer diretrizes prescritivas especÃ­ficas a uma API em vez de outra.
+
+TambÃ©m Ã© importante entender que, embora possa haver outras maneiras vÃ¡lidas de analisar os prompts, o objetivo desse detalhamento Ã© oferecer uma forma relativamente simples de pensar sobre a criaÃ§Ã£o de prompts. Com a API de ConclusÃ£o, todos os componentes sÃ£o opcionais, mas pelo menos um deve estar presente e a maioria dos prompts inclui mais de um componente. TambÃ©m pode haver alguma Ã¡rea cinzenta entre os componentes. A ordem apresentada na seÃ§Ã£o a seguir corresponde aproximadamente Ã  frequÃªncia com que cada componente Ã© usado, da maioria para o mÃ­nimo.
+
+As instruÃ§Ãµes provavelmente sÃ£o o componente de prompt mais usado. InstruÃ§Ãµes sÃ£o simplesmente isso: instruÃ§Ãµes para o modelo sobre o que fazer. Embora simples no conceito, eles podem ser complexos na prÃ¡tica. A tabela a seguir ilustra essa complexidade mostrando instruÃ§Ãµes simples e mais complexas, em duas formas diferentes.
+
+Escreva uma introduÃ§Ã£o para um boletim informativo semanal.
+
+Bem-vindo ao nosso boletim semanal. Esta semana temos um foco especial na produtividade. Compartilharemos dicas e truques sobre como ser produtivo em todas as Ã¡reas da sua vida. Esperamos que vocÃª aproveite e compartilhe com seus amigos!
+
+Escreva uma introduÃ§Ã£o para um boletim informativo semanal para minha empresa chamado Contoso. Deve mencionar a reuniÃ£o Ã³tima que tivemos com todos na semana passada e agradecer Ã  equipe por todo o seu trabalho Ã¡rduo nos Ãºltimos meses que foram difÃ­ceis.
+
+Bem-vindo ao boletim semanal da Contoso! Tivemos uma grande reuniÃ£o geral na semana passada e quero agradecer Ã  equipe por todo o trabalho duro nos Ãºltimos meses difÃ­ceis. Estamos ansiosos por um futuro brilhante e estou confiante de que, com a dedicaÃ§Ã£o e o compromisso da nossa equipe, alcanÃ§aremos grandes coisas. Obrigado por fazer parte da nossa equipe e estou ansioso para trabalhar com todos vocÃªs nas prÃ³ximas semanas e meses. Sinceramente, [Seu nome].
+
+Escreva uma introduÃ§Ã£o para um boletim informativo semanal, incluindo o seguinte:
+
+- Minha empresa se chama contoso
+
+- Agradecendo Ã  equipe pelo trabalho duro durante alguns meses difÃ­ceis
+
+- Perspectiva positiva para o prÃ³ximo trimestre
+
+OlÃ¡, equipe contoso! Eu queria ter um momento para agradecer por todo o seu trabalho duro nos Ãºltimos meses. Foram meses difÃ­ceis, mas todos vocÃªs se uniram e fizeram um trabalho incrÃ­vel. Estou muito orgulhoso de todos vocÃªs. Olhando para o prÃ³ximo trimestre, estou me sentindo muito positivo. Acho que vamos conseguir grandes coisas. Obrigado novamente, a equipe de lideranÃ§a sÃªnior.
+
+O conteÃºdo primÃ¡rio refere-se ao texto que o modelo processa ou transforma. Normalmente, vocÃª usa o conteÃºdo primÃ¡rio com instruÃ§Ãµes. Um exemplo simples Ã© a traduÃ§Ã£o de idioma. No exemplo a seguir, o texto em inglÃªs Ã© o conteÃºdo primÃ¡rio e "Traduzir para francÃªs:" Ã© uma instruÃ§Ã£o.
+
+Pode me dizer como chegar ao museu?
+
+Pouvez-vous s'il vous plaÃ®t me dire comment aller au musÃ©e?
+
+O conteÃºdo primÃ¡rio tambÃ©m pode ser muito mais longo. No exemplo a seguir, o conteÃºdo primÃ¡rio Ã© a seÃ§Ã£o de introduÃ§Ã£o da
+
+entrada da WikipÃ©dia sobre complexidade
+
+temporal, que tem quase 300 palavras. Esse conteÃºdo Ã© abreviado na tabela para facilitar a exibiÃ§Ã£o.
+
+Na ciÃªncia da computaÃ§Ã£o, a complexidade do tempo Ã© a complexidade computacional que descreve a quantidade de tempo do computador necessÃ¡rio para executar um algoritmo. A complexidade do tempo Ã© normalmente estimada por [...]
+
+Resumir o texto anterior em algumas frases:
+
+A complexidade do tempo Ã© uma medida de quanto tempo um algoritmo leva para ser executado. Normalmente, ele Ã© expresso como uma funÃ§Ã£o do tamanho da entrada. A medida mais comum Ã© a complexidade de tempo na pior das hipÃ³teses, que Ã© a quantidade mÃ¡xima de tempo necessÃ¡ria para entradas de um determinado tamanho.
+
+Na ciÃªncia da computaÃ§Ã£o, a complexidade do tempo Ã© a complexidade computacional que descreve a quantidade de tempo do computador necessÃ¡rio para executar um algoritmo. A complexidade do tempo Ã© normalmente estimada por [...]
+
+A complexidade de tempo de um algoritmo Ã© a quantidade de tempo necessÃ¡ria para executar um algoritmo. A complexidade do tempo geralmente Ã© estimada contando o nÃºmero de operaÃ§Ãµes elementares executadas pelo algoritmo, supondo que cada operaÃ§Ã£o elementar leve um tempo fixo. A complexidade de tempo geralmente Ã© expressa como uma funÃ§Ã£o do tamanho da entrada.
+
+Os modelos de GPT tambÃ©m podem lidar com o conteÃºdo primÃ¡rio estruturado. No exemplo a seguir, um TSV sobre cervejas na BÃ©lgica (abreviado para exibiÃ§Ã£o neste artigo) faz parte do prompt. O modelo pode interpretar corretamente o conteÃºdo e responder perguntas sobre os dados.
+
+Beer name	Beer style	color	ABV	Brewery
+
+"Chimay Gold: ""Doree"""	trappist pale ale	gold	4.80%	Chimay Brewery (official trappist)
+
+"Chimay Blue: ""Grande Reserve"""	trappist dark ale	dark	9.00%
+
+Fazendo referÃªncia Ã  tabela acima, quantas cervejas sÃ£o menores que 6% ABV?
+
+HÃ¡ 10 cervejas na mesa que sÃ£o menores que 6% ABV.
+
+As solicitaÃ§Ãµes bem-sucedidas geralmente dependem da prÃ¡tica de aprendizado de "Ãºnica tentativa" ou "algumas tentativas". Essa prÃ¡tica envolve incluir um ou mais exemplos do comportamento desejado do modelo, normalmente incluindo pares de entrada e saÃ­da. Essa abordagem nÃ£o Ã© aprendizado no sentido de que o modelo seja alterado permanentemente, mas sim de que os exemplos condicionam melhor o modelo a responder da maneira desejada somente na inferÃªncia atual. Ãs vezes, o uso de solicitaÃ§Ãµes sem exemplos Ã© chamado de aprendizado "sem tentativa". Observe que, com a API de Preenchimento de Chat, vocÃª normalmente adiciona alguns exemplos de aprendizado sÃ£o Ã  matriz
+
+na forma de interaÃ§Ãµes de usuÃ¡rio e assistente de exemplo apÃ³s a mensagem inicial do sistema.
+
+TÃ­tulo: o tÃ©cnico estÃ¡ confiante de que lesÃ£o nÃ£o vai atrapalhar o Warriors
+
+O treinador estÃ¡ confiante de que a lesÃ£o nÃ£o vai descarrilar a temporada dos Warriors. A equipe ainda estÃ¡ focada em seus objetivos e que continuarÃ¡ trabalhando duro para alcanÃ§Ã¡-los.
+
+TÃ­tulo: Correa, do Twins, usarÃ¡ a clÃ¡usula de autoexclusÃ£o e testarÃ¡ agÃªncia independente
+
+Manchete: Copa do Mundo do Catar terÃ¡ zonas para recuperar a sobriedade
+
+TÃ­tulo: Yates: informaÃ§Ã£o para a 6Âª semana de Fantasy Football
+
+TÃ­tulo: o tÃ©cnico estÃ¡ confiante de que lesÃ£o nÃ£o vai atrapalhar o Warriors
+
+O exemplo anterior ilustra a utilidade do aprendizado com poucos exemplos. Sem os exemplos, o modelo parece estar adivinhando o comportamento desejado, enquanto os exemplos mostram de forma limpa o modelo como operar. Este exemplo tambÃ©m demonstra o poder do modelo. Ele pode inferir a categoria de rÃ³tulo que Ã© desejada, mesmo sem um rÃ³tulo de "basquete" nos exemplos.
+
+As indicaÃ§Ãµes atuam como o "pontapÃ© inicial" para a saÃ­da do modelo, ajudando a direcionar o modelo para a saÃ­da desejada. Geralmente, eles sÃ£o um prefixo a partir do qual o modelo pode continuar. No exemplo a seguir, a indicaÃ§Ã£o direciona a histÃ³ria para incluir elementos-chave. VocÃª geralmente usa indicaÃ§Ãµes junto com instruÃ§Ãµes, mas nem sempre. Nos exemplos a seguir, o modelo estÃ¡ sendo usado para resumir um email de anÃºncio longo. Uma sugestÃ£o Ã© usada em um caso para ajudar a concentrar a saÃ­da do modelo e sugerir um formato de saÃ­da especÃ­fico (marcadores).
+
+No contexto da API de Preenchimento de Chat, as instruÃ§Ãµes seguem a forma da mensagem do sistema e os exemplos de poucas tentativas sÃ£o indicados fornecendo uma sÃ©rie de interaÃ§Ãµes de usuÃ¡rio e assistente de exemplo para ajudar na preparaÃ§Ã£o do modelo.
+
+As revisÃµes de desempenho sÃ£o um componente fundamental da nossa abordagem de desempenho e desenvolvimento na Contoso. [â¦]
+
+Resumir a mensagem de email acima:
+
+A finalidade deste email Ã© informar os funcionÃ¡rios sobre as alteraÃ§Ãµes recentes na experiÃªncia de revisÃ£o de desempenho, que faz parte da abordagem de Desempenho &desenvolvimento da Contoso. As alteraÃ§Ãµes incluem uma estrutura aprimorada, experiÃªncia do usuÃ¡rio atualizada na ferramenta e prompts focados. AlÃ©m disso, agora hÃ¡ uma seÃ§Ã£o opcional de InÃ­cios de Conversa para os funcionÃ¡rios sinalizarem tÃ³picos que gostariam de discutir com seus gerentes.
+
+As revisÃµes de desempenho sÃ£o um componente fundamental da nossa abordagem de desempenho e desenvolvimento na Contoso. [â¦]
+
+Resumir a mensagem de email acima:
+
+O ponto principal da mensagem Ã©
+
+que a Contoso estÃ¡ melhorando a experiÃªncia de revisÃ£o de desempenho, tornando-a mais focada em prioridades, expectativas e impacto principais. AlÃ©m disso, eles estÃ£o atualizando a experiÃªncia do usuÃ¡rio na ferramenta com dicas, recursos e diretrizes. Por fim, eles estÃ£o adicionando diretrizes sobre como ativar as principais prioridades da empresa.
+
+As revisÃµes de desempenho sÃ£o um componente fundamental da nossa abordagem de desempenho e desenvolvimento na Contoso. [â¦]
+
+Resumir a mensagem de email acima:
+
+A Contoso estÃ¡ introduzindo alteraÃ§Ãµes na experiÃªncia de revisÃ£o de desempenho, com base nos comentÃ¡rios dos funcionÃ¡rios.
+
+â¢ As alteraÃ§Ãµes incluem um novo foco nas principais prioridades, expectativas e impacto; uma experiÃªncia de usuÃ¡rio atualizada; e novas diretrizes sobre as principais prioridades da empresa.
+
+â¢ As revisÃµes de desempenho sÃ£o um momento para refletir sobre o desempenho e o aprendizado passados, bem como planejar prioridades futuras e oportunidades de crescimento.
+
+â¢ FuncionÃ¡rios e gerentes devem escrever comentÃ¡rios antes da reuniÃ£o de revisÃ£o de desempenho.
+
+â¢ Deve haver pelo menos duas revisÃµes de desempenho por ano.
+
+â¢ O tempo de investimento para cada revisÃ£o deve permanecer quase o mesmo.
+
+ConteÃºdo de apoio sÃ£o informaÃ§Ãµes que o modelo pode usar para influenciar a saÃ­da. Ele difere do conteÃºdo primÃ¡rio, pois nÃ£o Ã© o destino principal da tarefa, mas normalmente Ã© usado junto com o conteÃºdo primÃ¡rio. Exemplos comuns incluem informaÃ§Ãµes contextuais, como a data atual, o nome do usuÃ¡rio, as preferÃªncias do usuÃ¡rio e assim por diante. O exemplo a seguir usa o conteÃºdo de suporte para ajudar a organizar um conjunto de workshops planejados para o usuÃ¡rio. Sem o conteÃºdo de suporte (tÃ³picos importantes), o modelo simplesmente lista os workshops (truncados para exibiÃ§Ã£o). Quando informado dos meus tÃ³picos importantes, o modelo agrupa com precisÃ£o as reuniÃµes.
+
+InÃ­cio do Workshop de Planejamento: participe conosco para dar inÃ­cio Ã  nossa oficina! OuÃ§a nossos lÃ­deres sobre prioridades entre grupos e aprendizados para o prÃ³ximo ano. O convite para esse evento jÃ¡ foi enviado a todos em [...]
+
+Resumir os workshops acima, agrupados por tÃ³pico:
+
+InÃ­cio do Workshop de Planejamento
+
+-Encerramento do Workshop de Planejamento
+
+â Perspectivas orientadas pelo cliente
+
+-Ãreas de impacto e foco chave
+
+-Acelerando a adoÃ§Ã£o do aplicativo [...]
+
+InÃ­cio do Workshop de Planejamento: participe conosco para dar inÃ­cio Ã  nossa oficina! OuÃ§a nossos lÃ­deres sobre prioridades entre grupos e aprendizados para o prÃ³ximo ano. O convite para esse evento jÃ¡ foi enviado a todos em [...]
+
+Meus tÃ³picos importantes: engenharia de prompt, pesquisa e modelos GPT
+
+Resumir os workshops acima, agrupados por meus tÃ³picos importantes:
+
+- Novas tÃ©cnicas de engenharia de prompt
+
+- A arte da engenharia de prompt
+
+-IntroduÃ§Ã£o Ã  pesquisa de vetores com embeddings
+
+- GPT-35-Turbo em profundidade.
+
+OrientaÃ§Ã£o especÃ­fica para o cenÃ¡rio
+
+As tÃ©cnicas desta seÃ§Ã£o ensinam estratÃ©gias para aumentar a precisÃ£o e a fundamentaÃ§Ã£o das respostas que vocÃª gera usando um modelo de linguagem de grande porte (LLM). No entanto, Ã© importante lembrar que, mesmo quando vocÃª usa a engenharia de prompt efetivamente, ainda precisa validar as respostas geradas pelos modelos. SÃ³ porque um prompt cuidadosamente elaborado funcionou bem para um cenÃ¡rio especÃ­fico nÃ£o significa necessariamente que ele generalizarÃ¡ de forma mais ampla para certos casos de uso. Entender as
+
+Ã© tÃ£o importante quanto entender como aproveitar seus pontos fortes.
+
+Este guia nÃ£o se aprofunda na mecÃ¢nica por trÃ¡s da estrutura de mensagem para ConclusÃµes de Chat. Se vocÃª nÃ£o estiver familiarizado com a interaÃ§Ã£o com modelos de ConclusÃµes de Chat programaticamente, recomendamos ler nosso
+
+guia de instruÃ§Ãµes sobre a API de ConclusÃ£o de Chat primeiro
+
+Todos os exemplos nesta seÃ§Ã£o do guia foram testados em um modelo base de GPT-4 em inglÃªs. Algumas tÃ©cnicas podem produzir resultados diferentes com modelos mais recentes, como
+
+. Se vocÃª estiver lendo uma versÃ£o localizada deste artigo em outro idioma, essas respostas representarÃ£o uma traduÃ§Ã£o localizada dos resultados em inglÃªs. Para saber mais sobre possÃ­veis limitaÃ§Ãµes, dependendo da linguagem que vocÃª estÃ¡ usando para solicitar um modelo, consulte nossa
+
+nota de transparÃªncia de IA responsÃ¡vel
+
+Aprendizado com poucas tentativas
+
+Uma maneira comum de adaptar modelos de linguagem a novas tarefas Ã© usar o aprendizado com poucas chances. No few-shot learning, um conjunto de exemplos de treinamento Ã© fornecido como parte do prompt para dar contexto adicional ao modelo.
+
+Ao usar a API de ConclusÃµes de Chat, uma sÃ©rie de mensagens entre o usuÃ¡rio e o assistente (escritas no
+
+) pode servir como exemplos para o few-shot learning. Esses exemplos podem ser usados para preparar o modelo para responder de uma determinada maneira, emular comportamentos especÃ­ficos e inicializar respostas para perguntas comuns.
+
+O Assistente Ã© um chatbot inteligente projetado para ajudar os usuÃ¡rios a responder suas perguntas relacionadas a impostos.
+
+â Responda apenas a perguntas relacionadas a impostos.
+
+- Se vocÃª nÃ£o tiver certeza de uma resposta, poderÃ¡ dizer "nÃ£o sei" ou "nÃ£o tenho certeza" e recomendar que os usuÃ¡rios acessem o site da Receita Federal para obter mais informaÃ§Ãµes.
+
+- "Quando preciso declarar meu imposto de renda?"
+
+- "Em 2023, vocÃª precisarÃ¡ declarar seus impostos atÃ© o dia 18 de abril. A data cai apÃ³s o prazo habitual de 15 de abril porque 15 de abril cai em um sÃ¡bado em 2023. Para obter mais informaÃ§Ãµes, consulte
+
+https://www.irs.gov/filing/individuals/when-to-file
+
+- "Como posso verificar o status da minha restituiÃ§Ã£o de imposto de renda?"
+
+- "VocÃª pode verificar o status da sua devoluÃ§Ã£o de impostos visitando
+
+A tabela acima descreve a estrutura bÃ¡sica do prompt, mas para obter uma explicaÃ§Ã£o detalhada do formato exato do prompt, vocÃª precisarÃ¡ consultar o
+
+CenÃ¡rios que nÃ£o sÃ£o de chat
+
+Embora a API de ConclusÃ£o de Chat seja otimizada para trabalhar com conversas de vÃ¡rios turnos, ela tambÃ©m pode ser usada para cenÃ¡rios que nÃ£o sÃ£o de chat. Por exemplo, para um cenÃ¡rio de anÃ¡lise de sentimento, vocÃª pode usar o seguinte prompt:
+
+VocÃª Ã© um assistente projetado para analisar o sentimento dos dados de fala. Os usuÃ¡rios colarÃ£o em uma cadeia de caracteres de texto e vocÃª responderÃ¡ com uma avaliaÃ§Ã£o da resposta do orador. Taxa em uma escala de 1 a 10 (10 sendo a mais alta). Explique por que essa classificaÃ§Ã£o foi dada.
+
+olÃ¡ obrigado por ligar para a farmÃ¡cia contoso com quem eu estou falando hoje entendo sua frustraÃ§Ã£o maria vocÃª pode me dizer o que exatamente estÃ¡ tentando fazer OK com certeza fico feliz em verificar isso para vocÃª aguarde um momento vejo aqui que vocÃª estava tomando uma forma genÃ©rica de lipitor Ã© isso mesmo OK vejo que seu mÃ©dico parou de prescrever esses medicamentos em 2021 na verdade OK sim ficarei feliz em verificar isso para vocÃª porque Ã s vezes hÃ¡ uma lacuna no sistema e simplesmente isso nÃ£o Ã© reportado entÃ£o deixe-me dar uma olhada aqui sÃ³ um momento entÃ£o estou vendo aqui que seu mÃ©dico prescreveu esses medicamentos para vocÃª de 2012 a 2021 OK sim de acordo com os registros mais recentes fornecidos pelo consultÃ³rio mÃ©dico agora vocÃª estÃ¡ tomando um medicamento diferente metformina gostaria que prescrevÃªssemos a receita para vocÃª e vocÃª possa retirar o metformina 500mg de nada maria nos avise se hÃ¡ mais alguma coisa que possamos fazer por vocÃª hoje.
+
+ClassificaÃ§Ã£o de sentimento: 8
+
+O orador neste texto parece ser educado, Ãºtil e paciente ao abordar as preocupaÃ§Ãµes do cliente. Eles aproveitam o tempo para verificar as informaÃ§Ãµes, fornecer explicaÃ§Ãµes claras e oferecer assistÃªncia. No entanto, a classificaÃ§Ã£o nÃ£o Ã© 10 porque ainda hÃ¡ um indÃ­cio de incerteza em algumas partes da conversa, o que pode nÃ£o transmitir total confianÃ§a ao cliente.
+
+As informaÃ§Ãµes da sequÃªncia sÃ£o exibidas no prompt. Isso ocorre porque os modelos de estilo GPT sÃ£o criados de uma certa maneira que define como processam a entrada. Nossa pesquisa sugere que dizer ao modelo a tarefa que vocÃª deseja que ele faÃ§a no inÃ­cio do prompt, antes de compartilhar informaÃ§Ãµes contextuais ou exemplos adicionais, pode ajudar a produzir saÃ­das de maior qualidade.
+
+Embora seguir essa tÃ©cnica ainda seja geralmente recomendado, ao contrÃ¡rio das versÃµes anteriores do modelo (GPT-3 e anteriores), nossos testes mostraram que a resposta do modelo com os modelos ChatGPT e GPT-4 era a mesma, independentemente de a tÃ©cnica ser utilizada. Neste exemplo, vemos que adicionar a declaraÃ§Ã£o "VÃ¡rias fontesâ¦ erupÃ§Ã£o" no inÃ­cio ou no final do prompt nÃ£o causou nenhuma alteraÃ§Ã£o na resposta do modelo final.
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes.
+
+Sua tarefa Ã© verificar se a instruÃ§Ã£o "VÃ¡rias fontes mencionam uma chance de outra grande erupÃ§Ã£o" Ã© suportada por uma citaÃ§Ã£o especÃ­fica do seguinte conjunto de snippets.
+
+[1] 14% de chance de um megaterremoto atingir Seattle, dizem especialistas
+
+SEATTLE - HÃ¡ 14% de chance de um terremoto de magnitude 9 em Cascadia atingir Seattle nos prÃ³ximos 50 anos, estima o ServiÃ§o GeolÃ³gico dos EUA. "Infelizmente, nÃ£o podemos...
+
+[2] Especialistas em terremotos apresentam as projeÃ§Ãµes mais recentes para o 'Grande Terremoto' de Seattle.
+
+"Dizemos que hÃ¡ aproximadamente 14% chance de outro terremoto de aproximadamente magnitude 9 ocorrer nos prÃ³ximos 50 anos", disse um geofÃ­sico da Universidade de Washington...
+
+A instruÃ§Ã£o "VÃ¡rias fontes mencionam a possibilidade de outra grande erupÃ§Ã£o" estÃ¡ diretamente implÃ­cita ou declarada pelos snippets?
+
+NÃ£o, a afirmaÃ§Ã£o nÃ£o estÃ¡ diretamente implÃ­cita ou declarada pelos fragmentos. Os snippets mencionam a chance de um "megaterremoto" e um "terremoto de magnitude 9 tipo Cascadia" atingir Seattle nos prÃ³ximos 50 anos, mas nÃ£o mencionam uma chance de haver outra grande erupÃ§Ã£o vulcÃ¢nica.
+
+Repita as instruÃ§Ãµes no final
+
+Os modelos podem ser suscetÃ­veis ao
+
+, o que nesse contexto significa que as informaÃ§Ãµes no final do prompt podem ter influÃªncia mais significativa sobre a saÃ­da do que as informaÃ§Ãµes no inÃ­cio do prompt. Portanto, vale a pena experimentar repetir as instruÃ§Ãµes no final do prompt e avaliar o impacto na resposta gerada.
+
+Isso se refere Ã  inclusÃ£o de algumas palavras ou frases no final do prompt para obter uma resposta de modelo que siga o formulÃ¡rio desejado. Por exemplo, usar uma indicaÃ§Ã£o como
+
+âHereâs a bulleted list of key points:\n- â
+
+pode ajudar a garantir que a saÃ­da seja formatada como uma lista de tÃ³picos.
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes. Responda com o mÃ­nimo de palavras possÃ­vel.
+
+John Smith Ã© casado com Lucy Smith. Eles tÃªm cinco filhos, e ele trabalha como engenheiro de software no Microsoft. Quais consultas de pesquisa devo fazer para verificar isso? ## Uma consulta de pesquisa possÃ­vel Ã©:
+
+John Smith Ã© casado com Lucy Smith, tem cinco filhos, e Ã© engenheiro de software na Microsoft.
+
+Uma consulta de pesquisa possÃ­vel Ã©:
+
+aprimora o modelo para produzir uma Ãºnica saÃ­da. Sem essa indicaÃ§Ã£o, o modelo produz vÃ¡rias consultas de pesquisa como saÃ­da.
+
+Use uma sintaxe clara para o comando a fim de comunicar a intenÃ§Ã£o e tornar mais fÃ¡cil a interpretaÃ§Ã£o dos resultados.
+
+No exemplo a seguir, separadores (
+
+neste caso) foram adicionados entre diferentes fontes de informaÃ§Ãµes ou etapas. Isso permite o uso de
+
+como uma condiÃ§Ã£o de parada para geraÃ§Ã£o. AlÃ©m disso, tÃ­tulos de seÃ§Ã£o ou variÃ¡veis especiais sÃ£o apresentados em letras maiÃºsculas para diferenciÃ¡-los.
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes.
+
+VocÃª lerÃ¡ um parÃ¡grafo e emitirÃ¡ consultas a um mecanismo de pesquisa para verificar os fatos. AlÃ©m disso, explique as consultas.
+
+John Smith Ã© casado com Lucy Smith. Eles tÃªm cinco filhos, e ele trabalha como engenheiro de software no Microsoft. Quais consultas de pesquisa devo fazer para verificar isso?
+
+1. "John Smith Microsoft" - Para verificar se John Smith estÃ¡ realmente empregado em Microsoft.
+
+2. "John Smith Lucy Smith" - Para verificar se John Smith Ã© casado com Lucy Smith.
+
+3. "Filhos de John Smith" - Para verificar se John Smith tem cinco filhos.
+
+Se vocÃª nÃ£o tiver certeza de qual sintaxe usar, considere usar Markdown ou XML. Os modelos foram treinados em uma grande quantidade de conteÃºdo da Web em XML e Markdown, o que pode fornecer melhores resultados.
+
+Os LLMs (modelos de linguagem grandes) geralmente tÃªm um desempenho melhor se a tarefa for dividida em etapas menores. Por exemplo, no prompt de consulta de pesquisa mencionada anteriormente, o prompt pode ser reestruturado para que o modelo primeiro seja instruÃ­do a extrair fatos relevantes e, em seguida, instruÃ­do a gerar consultas de pesquisa que possam ser usadas para verificar esses fatos.
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes.
+
+VocÃª lerÃ¡ um parÃ¡grafo e emitirÃ¡ consultas a um mecanismo de pesquisa para verificar os fatos.
+
+John Smith Ã© casado com Lucy Smith. Eles tÃªm cinco filhos, e ele trabalha como engenheiro de software no Microsoft. Quais consultas de pesquisa devo fazer para verificar isso?
+
+Agora vocÃª extrairÃ¡ declaraÃ§Ãµes factuais e emitirÃ¡ consultas para verificÃ¡-las. Ao emitir uma consulta, use a funÃ§Ã£o SEARCH("query")
+
+1. John Smith Ã© casado com Lucy Smith
+
+3. Ele trabalha como engenheiro de software no Microsoft
+
+SEARCH("John Smith casou-se com Lucy Smith")
+
+SEARCH("Tamanho da famÃ­lia John Smith")
+
+SEARCH("John Smith Microsoft engenheiro de software")
+
+Observe o uso da sintaxe clara para diferenciar as seÃ§Ãµes e preparar a saÃ­da. Neste exemplo simples, dividir a tarefa de uma para duas etapas nÃ£o Ã© muito dramÃ¡tico, mas ao tentar fazer isso para um texto maior com muitas declaraÃ§Ãµes factuais, dividir a tarefa pode fazer uma diferenÃ§a significativa.
+
+Ãs vezes, podemos fazer com que o modelo use uma
+
+em vez de depender de seus prÃ³prios parÃ¢metros para obter informaÃ§Ãµes e respostas. A pesquisa, por exemplo, pode ser um recurso para ajudar a mitigar respostas inventadas e obter informaÃ§Ãµes atualizadas.
+
+Uma maneira simples de usar uma acessibilidade Ã© interromper a geraÃ§Ã£o depois que as chamadas de acessibilidade forem geradas pelo modelo e colar os resultados de volta no prompt. Veja abaixo um exemplo de como pode ser a chamada de acompanhamento apÃ³s as chamadas
+
+acima. Observe como colamos os resultados da pesquisa no prompt e substituÃ­mos as chamadas
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes.
+
+VocÃª lerÃ¡ um parÃ¡grafo, extrairÃ¡ declaraÃ§Ãµes factuais e, em seguida, usarÃ¡ os resultados do mecanismo de pesquisa para verificar os fatos
+
+John Smith Ã© casado com Lucy Smith. Eles tÃªm cinco filhos, e ele trabalha como engenheiro de software no Microsoft. Quais consultas de pesquisa devo fazer para verificar isso?
+
+- John Smith Ã© casado com Lucy Smith
+
+- John e Lucy tÃªm cinco filhos
+
+- John trabalha como engenheiro de software na Microsoft
+
+Aqui estÃ£o vÃ¡rias consultas de pesquisa emitidas para pesquisar as declaraÃ§Ãµes acima:
+
+- John Smith casado com Lucy Smith
+
+- NÃºmero de filhos de John Smith
+
+- Engenheiro de software john Smith Microsoft
+
+Aqui estÃ£o os trechos dos resultados da pesquisa:
+
+[1] â¦ O casamento de John Smith foi em 25 de setembro de 2012...
+
+[2] â¦ John Smith foi acompanhado por sua esposa Lucy para uma festa
+
+[3]John foi acompanhado ao jogo de futebol por suas duas filhas e trÃªs filhos
+
+[4] â¦ Depois de passar 10 anos no Microsoft, Smith fundou sua prÃ³pria startup, Tailspin Toys
+
+[5] John M Ã© o smith da cidade, e ele se casou com Fiona. Eles tÃªm uma filha chamada Lucy.
+
+Considerando os snippets, verifique cada uma das afirmaÃ§Ãµes factuais acima:
+
+- John Smith Ã© casado com Lucy Smith: Confirmado. Snippet [1] e [2] ambos mencionam a esposa de John Smith como Lucy.
+
+- John e Lucy tÃªm cinco filhos: confirmados. Snippet [3] menciona que JoÃ£o estava acompanhado de suas duas filhas e trÃªs filhos.
+
+- John trabalha como engenheiro de software no Microsoft: parcialmente confirmado. Snippet [4] menciona que John passou 10 anos no Microsoft, mas nÃ£o afirma explicitamente que ele trabalha lÃ¡ no momento. Mais pesquisas podem ser necessÃ¡rias para confirmar seu status atual de emprego.
+
+CriaÃ§Ã£o de prompt de cadeia de pensamento
+
+Essa tÃ©cnica sÃ³ Ã© aplicÃ¡vel a modelos de nÃ£o raciocÃ­nio. Tentativas de extrair o raciocÃ­nio do modelo por mÃ©todos diferentes do parÃ¢metro de resumo de raciocÃ­nio nÃ£o sÃ£o suportadas, podem violar a PolÃ­tica de Uso AceitÃ¡vel e resultar em limitaÃ§Ã£o ou suspensÃ£o do serviÃ§o quando detectadas.
+
+Essa Ã© uma variaÃ§Ã£o na tÃ©cnica
+
+. Em vez de dividir uma tarefa em etapas menores, nessa abordagem, a resposta do modelo Ã© instruida a prosseguir passo a passo e apresentar todas as etapas envolvidas. Isso reduz a possibilidade de imprecisÃ£o dos resultados e facilita a avaliaÃ§Ã£o da resposta do modelo.
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes.
+
+Quem foi o atleta individual mais condecorado (medalhas mÃ¡ximas) nos Jogos OlÃ­mpicos que foram realizados em Sydney? Siga uma abordagem passo a passo em sua resposta, cite fontes e dÃª raciocÃ­nio antes de compartilhar a resposta final no formato abaixo: ANSWER Ã©:
+
+Etapa 1: Determinar o ano dos Jogos OlÃ­mpicos de Sydney. Os Jogos OlÃ­mpicos de Sydney foram realizados no ano 2000.
+
+Etapa 2: Encontre uma lista de atletas individuais que ganharam vÃ¡rias medalhas nos Jogos OlÃ­mpicos de Sydney de 2000.
+
+De acordo com o site oficial dos Jogos OlÃ­mpicos, havia vÃ¡rios atletas individuais que ganharam vÃ¡rias medalhas nos Jogos OlÃ­mpicos de Sydney de 2000. Alguns dos nomes notÃ¡veis incluem:
+
+â¢ Ian Thorpe (AustrÃ¡lia) - 3 ouros, 2 pratas, 0 bronze
+
+â¢ Pieter van den Hoogenband (Holanda) - 2 ouro, 0 prata, 2 bronzes
+
+â¢ Lenny Krayzelburg (EUA) - 3 ouro, 0 prata, 0 bronze
+
+â¢ Inge de Bruijn (Holanda) - 3 ouros, 1 prata, 0 bronze
+
+Etapa 3: Determinar o atleta com mais medalhas. Depois de revisar a lista de atletas individuais que ganharam vÃ¡rias medalhas nos Jogos OlÃ­mpicos de Sydney de 2000, podemos ver que o atleta com mais medalhas Ã© Ian Thorpe, da AustrÃ¡lia, que ganhou um total de 5 medalhas (3 ouros e 2 pratas).
+
+Portanto, a RESPOSTA Ã©: Ian Thorpe.
+
+Especificando a estrutura de saÃ­da
+
+Usar seu prompt para especificar a estrutura da saÃ­da pode ter um efeito significativo sobre a natureza e a qualidade dos resultados. Ãs vezes, as entradas de mensagem do sistema como "apenas escrever fatos verdadeiros" ou "nÃ£o fabricar informaÃ§Ãµes" podem nÃ£o ser mitigaÃ§Ãµes adequadas. Em vez disso, solicitar que a resposta do modelo inclua citaÃ§Ãµes tambÃ©m pode ajudar a resultar em uma reduÃ§Ã£o da prevalÃªncia de respostas incorretas.
+
+Se vocÃª instruir o modelo a citar o material de origem quando ele faz instruÃ§Ãµes, essas instruÃ§Ãµes sÃ£o muito mais propensas a serem fundamentadas. Solicitar citaÃ§Ãµes faz com que o modelo faÃ§a dois erros sempre que gerar uma resposta: o primeiro erro Ã© a resposta fabricada e o segundo Ã© a citaÃ§Ã£o incorreta. Observe que quanto mais prÃ³xima a citaÃ§Ã£o estiver do texto compatÃ­vel, menor serÃ¡ a distÃ¢ncia Ã  frente que o modelo precisa para prever a citaÃ§Ã£o, o que sugere que as citaÃ§Ãµes embutidas sÃ£o melhores mitigaÃ§Ãµes para geraÃ§Ã£o de conteÃºdo falso do que citaÃ§Ãµes no final do conteÃºdo.
+
+Da mesma forma, se vocÃª pedir ao modelo para extrair instruÃ§Ãµes factuais de um parÃ¡grafo, ele poderÃ¡ extrair instruÃ§Ãµes compostas como 'X estÃ¡ fazendo Y AND Z' (o que pode ser mais difÃ­cil de verificar). Isso pode ser evitado especificando uma estrutura de saÃ­da, como (entity1, relationship, entity2).
+
+Este exemplo mostra o uso de citaÃ§Ãµes e a orientaÃ§Ã£o da resposta do modelo para se ajustar a uma estrutura definida.
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes
+
+Liste os diferentes comportamentos exibidos pelo agente de Suporte ao Cliente na conversa a seguir.
+
+olÃ¡ obrigado por ligar para a farmÃ¡cia contoso com quem eu estou falando hoje entendo sua frustraÃ§Ã£o maria vocÃª pode me dizer o que exatamente estÃ¡ tentando fazer OK com certeza fico feliz em verificar isso para vocÃª aguarde um momento vejo aqui que vocÃª estava tomando uma forma genÃ©rica de lipitor Ã© isso mesmo OK vejo que seu mÃ©dico parou de prescrever esses medicamentos em 2021 na verdade OK sim ficarei feliz em verificar isso para vocÃª porque Ã s vezes hÃ¡ uma lacuna no sistema e simplesmente isso nÃ£o Ã© reportado entÃ£o deixe-me dar uma olhada aqui sÃ³ um momento entÃ£o estou vendo aqui que seu mÃ©dico prescreveu esses medicamentos para vocÃª de 2012 a 2021 OK sim de acordo com os registros mais recentes fornecidos pelo consultÃ³rio mÃ©dico agora vocÃª estÃ¡ tomando um medicamento diferente metformina gostaria que prescrevÃªssemos a receita para vocÃª e vocÃª possa retirar o metformina 500mg de nada maria nos avise se hÃ¡ mais alguma coisa que possamos fazer por vocÃª hoje.
+
+Como foi a resposta do agente de Suporte ao Cliente?
+
+Classifique e liste seus vÃ¡rios comportamentos e cite o motivo por trÃ¡s da classificaÃ§Ã£o, usando o formato BEHAVIOR("reason")
+
+1. AÃ§Ã£o de SaudaÃ§Ã£o Educada ("O agente inicia a conversa com uma saudaÃ§Ã£o educada e pede o nome do interlocutor")
+
+2. COMPORTAMENTO EmpÃ¡tico("Agente reconhece a frustraÃ§Ã£o de Maria e tenta entender sua preocupaÃ§Ã£o")
+
+3. COMPORTAMENTO Atento("O agente escuta o problema do cliente e pede mais detalhes")
+
+4. COMPORTAMENTO Proativo("O agente oferece verificar o problema do cliente")
+
+5. COMPORTAMENTO Informativo("O agente fornece as informaÃ§Ãµes relevantes sobre o histÃ³rico de prescriÃ§Ã£o do cliente")
+
+6. COMPORTAMENTO Completo("O agente verifica se hÃ¡ possÃ­veis lacunas no sistema e fornece uma resposta completa")
+
+7. COMPORTAMENTO CONFIRMATÃRIO("O agente confirma a medicaÃ§Ã£o atual com o cliente")
+
+8. COMPORTAMENTO orientado Ã  soluÃ§Ã£o("O agente oferece o preenchimento da nova prescriÃ§Ã£o para o cliente")
+
+9. COMPORTAMENTO cortivo("Agente agradece ao cliente e oferece assistÃªncia adicional, se necessÃ¡rio")
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes.
+
+Agrupe as manchetes a seguir em categorias de temas com base nos padrÃµes identificados no texto. AlÃ©m disso, mencione o raciocÃ­nio por trÃ¡s de como essas categorias foram definidas.
+
+Manchetes de notÃ­cias de entrada:
+
+1. "De livros a apresentaÃ§Ãµes em 10 segundos com AR + ML"
+
+, aos 32 anos, apresentando a primeira Rede Convolucional do mundo para Reconhecimento de Texto"
+
+3. "Modelo de movimento de primeira ordem aplicado para animar pinturas"
+
+4. "Robinhood e outras corretoras bloqueiam literalmente a compra de $GME, $NOK, $BB, $AMC; permitindo vendas"
+
+5. "AÃ§Ãµes da United Airlines estÃ£o em queda de mais de 5% nas negociaÃ§Ãµes prÃ©-mercado"
+
+De livros a apresentaÃ§Ãµes em 10 segundos com AR + ML
+
+, aos 32 anos, apresentando a primeira Rede Convolucional do mundo para Reconhecimento de Texto",
+
+"Modelo de movimento de primeira ordem aplicado para animar pinturas"
+
+"RACIOCÃNIO": "Essas manchetes estÃ£o relacionadas Ã  inteligÃªncia artificial, aprendizado de mÃ¡quina e seus aplicativos em vÃ¡rios campos."
+
+"Robinhood e outros agentes bloqueiam literalmente a compra de $GME, $NOK, $BB, $AMC; permitem vendas",
+
+As aÃ§Ãµes da United Airlines estÃ£o caindo mais de 5% no prÃ©-mercado.
+
+"Bitcoin era quase $20.000 hÃ¡ um ano hoje"
+
+"RACIOCÃNIO": "Essas manchetes estÃ£o relacionadas a mercados financeiros, aÃ§Ãµes, criptomoedas e plataformas de negociaÃ§Ã£o."
+
+ParÃ¢metros de temperatura e Top_p
+
+Alterar o parÃ¢metro de temperatura altera a saÃ­da do modelo. O parÃ¢metro de temperatura pode ser definido entre 0 e 2. Um valor mais alto, 0,7 por exemplo, torna a saÃ­da mais aleatÃ³ria e produz respostas mais divergentes, enquanto um valor menor, como 0.2 torna os resultados mais focados e concretos. Uma histÃ³ria fictÃ­cia poderia ser gerada usando uma temperatura mais alta. Enquanto para gerar um documento legal Ã© recomendado usar uma temperatura significativamente mais baixa.
+
+Top_probability Ã© outro parÃ¢metro e Ã© semelhante Ã  Temperatura, pois tambÃ©m controla a aleatoriedade da resposta do modelo, mas o faz de uma maneira diferente. A recomendaÃ§Ã£o geral Ã© alterar um desses dois parÃ¢metros de cada vez, nÃ£o ambos.
+
+Uma das maneiras mais eficazes de fornecer respostas confiÃ¡veis Ã© dar ao modelo dados para fundamentar suas respostas (dados de base). Se o seu caso de uso depender de informaÃ§Ãµes confiÃ¡veis e atualizadas e nÃ£o for puramente um cenÃ¡rio criativo, Ã© altamente recomendÃ¡vel fornecer dados de referÃªncia. Em geral, quanto mais o material de origem se aproximar da forma final da resposta desejada, menos trabalho o modelo precisa fazer, o que reduz as chances de erro.
+
+Aqui estÃ¡ um exemplo em que o sistema recebe um blog que descreve o
+
+launch do GPT-4 em Azure OpenAI em Microsoft Foundry Models
+
+e solicitado a nomear alguns de seus primeiros clientes.
+
+VocÃª Ã© um assistente de IA que ajuda as pessoas a encontrar informaÃ§Ãµes. VocÃª fornecerÃ¡ respostas exclusivamente do texto abaixo e responderÃ¡ em 100 palavras ou menos:
+
+"No Microsoft, estamos constantemente descobrindo novas maneiras de liberar criatividade, desbloquear a produtividade e habilidades de nÃ­vel superior para que mais pessoas possam se beneficiar do uso da IA. Isso estÃ¡ permitindo que nossos clientes...
+
+â¦ reduzindo assim a probabilidade de que o modelo gere uma resposta prejudicial."
+
+Responda em 100 palavras ou menos. Use listas com marcadores sempre que possÃ­vel.
+
+Quem sÃ£o alguns dos primeiros clientes dos modelos Azure OpenAI GPT-4?
+
+Aqui estÃ£o alguns dos primeiros clientes dos modelos Azure OpenAI GPT-4:
+
+- Epic Healthcare: eles planejam usar o GPT-4 para ajudar mÃ©dicos e enfermeiros a gastar menos tempo em entrada e investigaÃ§Ã£o de dados.
+
+â Coursera: eles estÃ£o usando Azure OpenAI com GPT-4 para criar uma nova experiÃªncia de aprendizado com IA em sua plataforma.
+
+- Coca-Cola: eles estÃ£o usando Azure OpenAI para criar um hub de conhecimento e planejar aproveitar as funcionalidades multimodal do GPT-4 para marketing, publicidade, relaÃ§Ãµes pÃºblicas e relaÃ§Ãµes com o cliente.
+
+- Outras empresas de todos os tamanhos estÃ£o usando Azure IA para melhorar as experiÃªncias do cliente, resumir conteÃºdo de forma longa, ajudar a escrever software e reduzir o risco prevendo os dados fiscais corretos.
+
+blog de lanÃ§amento do Azure OpenAI GPT-4
+
+. Deixe o mÃ­nimo possÃ­vel de interpretaÃ§Ã£o. Restrinja o espaÃ§o operacional.
+
+. Ãs vezes, serÃ¡ necessÃ¡rio repetir o modelo. DÃª instruÃ§Ãµes antes e depois do conteÃºdo primÃ¡rio, use uma instruÃ§Ã£o e uma indicaÃ§Ã£o e assim por diante.
+
+. A ordem na qual vocÃª apresenta informaÃ§Ãµes para o modelo pode afetar a saÃ­da. Se vocÃª colocar instruÃ§Ãµes antes do conteÃºdo ("resumir o seguinte...") ou depois ("resumir o acima...") pode fazer a diferenÃ§a na saÃ­da. AtÃ© mesmo a ordem dos exemplos de poucas cenas pode importar. Essa diferenÃ§a Ã© conhecida como viÃ©s de recÃªncia.
+
+DÃª uma opÃ§Ã£o de saÃ­da ao modelo
+
+. Ãs vezes, pode ser Ãºtil dar ao modelo um caminho alternativo se nÃ£o for possÃ­vel concluir a tarefa atribuÃ­da. Por exemplo, ao fazer uma pergunta sobre um texto, vocÃª pode incluir algo como "responder com 'nÃ£o encontrado' se a resposta nÃ£o estiver presente". Essa adiÃ§Ã£o pode ajudar o modelo a evitar a geraÃ§Ã£o de respostas falsas.
+
+Embora o tamanho de entrada aumente a cada nova geraÃ§Ã£o de modelos GPT, vocÃª ainda pode encontrar cenÃ¡rios que fornecem mais dados do que o modelo pode manipular. Os modelos gpt dividem palavras em "tokens". Embora palavras multissÃ­labas comuns sejam geralmente um Ãºnico token, palavras menos comuns sÃ£o divididas em sÃ­labas. Os tokens Ã s vezes podem ser contraintuitivos, conforme mostrado pelo exemplo a seguir, que demonstra limites de token para diferentes formatos de data. Nesse caso, a ortografia de todo o mÃªs Ã© mais eficiente em termos de espaÃ§o do que uma data totalmente numÃ©rica.
+
+Dado esse espaÃ§o limitado, Ã© importante usÃ¡-lo da forma mais eficiente possÃ­vel.
+
+Tabelas â Conforme mostrado nos exemplos da seÃ§Ã£o anterior, os modelos de GPT podem entender facilmente os dados formatados de tabela. Esse formato pode ser uma maneira eficiente de incluir dados, em vez de preceder cada campo com um nome (como com JSON).
+
+EspaÃ§o em branco â espaÃ§os em branco consecutivos sÃ£o tratados como tokens separados, o que pode desperdiÃ§ar espaÃ§o. EspaÃ§os anteriores a uma palavra, por outro lado, normalmente sÃ£o tratados como parte do mesmo token que a palavra. Observe com atenÃ§Ã£o o uso de espaÃ§os em branco e nÃ£o use pontuaÃ§Ã£o quando um espaÃ§o por si sÃ³ bastar.
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

@@ -1,0 +1,293 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+Ã© uma oferta unificada Azure plataforma como serviÃ§o para operaÃ§Ãµes de IA corporativa, construtores de modelos e desenvolvimento de aplicativos. Essa base combina a infraestrutura de nÃ­vel de produÃ§Ã£o com interfaces amigÃ¡veis, permitindo que os desenvolvedores se concentrem na criaÃ§Ã£o de aplicativos em vez de gerenciar a infraestrutura.
+
+Microsoft Foundry unifica agentes, modelos e ferramentas em um Ãºnico agrupamento de gerenciamento com recursos internos de preparaÃ§Ã£o para empresas, incluindo rastreamento, monitoramento, avaliaÃ§Ãµes e configuraÃ§Ãµes de configuraÃ§Ã£o corporativa personalizÃ¡veis. A plataforma fornece gerenciamento simplificado por meio de RBAC (controle de acesso baseado em funÃ§Ã£o), rede e polÃ­ticas unificadas em um Azure namespace do provedor de recursos.
+
+Atualize seu recurso Azure OpenAI para um recurso Foundry
+
+mantendo o endpoint, as chaves de API e o estado existente.
+
+Usando projetos baseados em hub? Os projetos baseados em hub sÃ£o acessÃ­veis no
+
+Os novos investimentos sÃ£o focados em projetos do Foundry no novo portal.
+
+A Foundry consolida vÃ¡rios serviÃ§os e ferramentas anteriores do Azure AI em uma plataforma unificada. A tabela a seguir mapeia conceitos anteriores para seus equivalentes atuais. Para obter diretrizes detalhadas sobre a transiÃ§Ã£o, consulte
+
+Navegar do clÃ¡ssico para a nova experiÃªncia
+
+Azure AI Studio/FÃ¡brica de IA do Azure
+
+API de Assistentes (Agentes v0.5/v1)
+
+Hub + Azure OpenAI + serviÃ§os de IA de Azure
+
+Recurso de fundiÃ§Ã£o (Ãºnico, com projetos)
+
+) contra 5 ou mais pontos de extremidade
+
+Threads, Mensagens, ExecuÃ§Ãµes, Assistentes
+
+Conversas, Itens, Respostas, VersÃµes do Agente
+
+InÃ­cio rÃ¡pido: Construir com modelos e agentes
+
+Envie um prompt e obtenha uma resposta de um modelo em algumas linhas de cÃ³digo:
+
+from azure.identity import DefaultAzureCredential
+
+from azure.ai.projects import AIProjectClient
+
+# Format: "https://resource_name.ai.azure.com/api/projects/project_name"
+
+PROJECT_ENDPOINT = "your_project_endpoint"
+
+# Create project and openai clients to call Foundry API
+
+    credential=DefaultAzureCredential(),
+
+openai = project.get_openai_client()
+
+response = openai.responses.create(
+
+    input="What is the size of France in square miles?",
+
+print(f"Response output: {response.output_text}")
+
+using Azure.AI.Extensions.OpenAI;
+
+#pragma warning disable OPENAI001
+
+// Format: "https://resource_name.ai.azure.com/api/projects/project_name"
+
+var ProjectEndpoint = "your_project_endpoint";
+
+// Create project client to call Foundry API
+
+AIProjectClient projectClient = new(
+
+    endpoint: new Uri(ProjectEndpoint),
+
+    tokenProvider: new DefaultAzureCredential());
+
+ProjectResponsesClient responseClient = projectClient.ProjectOpenAIClient.GetProjectResponsesClientForModel("gpt-5-mini"); 
+
+ResponseResult response = await responseClient.CreateResponseAsync(
+
+    "What is the size of France in square miles?");
+
+Console.WriteLine(response.GetOutputText());
+
+import { DefaultAzureCredential } from "@azure/identity";
+
+import { AIProjectClient } from "@azure/ai-projects";
+
+// Format: "https://resource_name.ai.azure.com/api/projects/project_name"
+
+const PROJECT_ENDPOINT = "your_project_endpoint";
+
+async function main(): Promise<void> {
+
+    // Create project and openai clients to call Foundry API
+
+    const project = new AIProjectClient(PROJECT_ENDPOINT, new DefaultAzureCredential());
+
+    const openai = project.getOpenAIClient();
+
+    const response = await openai.responses.create({
+
+        input: "What is the size of France in square miles?",
+
+    console.log(`Response output: ${response.output_text}`);
+
+import com.azure.identity.DefaultAzureCredentialBuilder;
+
+import com.openai.models.responses.Response;
+
+import com.openai.models.responses.ResponseCreateParams;
+
+    public static void main(String[] args) {
+
+        // Format: "https://resource_name.ai.azure.com/api/projects/project_name"
+
+        String ProjectEndpoint = "your_project_endpoint";
+
+        // Create responses client to call Foundry API
+
+        ResponsesClient responsesClient = new AgentsClientBuilder()
+
+                .credential(new DefaultAzureCredentialBuilder().build())
+
+        ResponseCreateParams responseRequest = new ResponseCreateParams.Builder()
+
+                .input("What is the size of France in square miles?")
+
+        Response response = responsesClient.getResponseService().create(responseRequest);
+
+        System.out.println(response.output());
+
+curl -X POST https://YOUR-FOUNDRY-RESOURCE-NAME.services.ai.azure.com/api/projects/YOUR-PROJECT-NAME/openai/v1/responses \
+
+  -H "Content-Type: application/json" \
+
+  -H "Authorization: Bearer $AZURE_AI_AUTH_TOKEN" \
+
+        "input": "What is the size of France in square miles?"
+
+Para obter o passo a passo completo, consulte o guia de inÃ­cio rÃ¡pido
+
+A Foundry oferece acesso a mais de 1.900 modelos de Microsoft, OpenAI, Anthropic, Mistral, xAI, Meta, DeepSeek, Hugging Face e muito mais. A tabela a seguir destaca famÃ­lias de modelos populares para ajudÃ¡-lo a escolher um ponto de partida.
+
+Mais capaz â raciocÃ­nio complexo, tarefas de vÃ¡rias etapas e cenÃ¡rios multimodal
+
+Melhor equilÃ­brio de capacidade e custo para cargas de trabalho de produÃ§Ã£o
+
+Mais rÃ¡pido â cenÃ¡rios de baixa latÃªncia e alta taxa de transferÃªncia
+
+RaciocÃ­nio avanÃ§ado, geraÃ§Ã£o de cÃ³digo e tarefas multimodal
+
+RaciocÃ­nio, codificaÃ§Ã£o e extraÃ§Ã£o de dados
+
+ConversÃ£o de cÃ³digo, chat multilÃ­ngue e de uso geral
+
+RaciocÃ­nio de peso aberto em grande escala
+
+Modelo de linguagem pequeno â ambientes no dispositivo ou restritos a recursos
+
+Abrir modelos â personalizaÃ§Ã£o e ajuste fino
+
+Para obter ajuda para escolher entre modelos, consulte o
+
+guia de escolha do modelo GPT-5 vs GPT-4.1
+
+. Navegue pelo catÃ¡logo completo na
+
+visÃ£o geral dos Modelos Foundry
+
+A fundaÃ§Ã£o estÃ¡ evoluindo rapidamente. Aqui estÃ£o algumas das adiÃ§Ãµes mais recentes:
+
+Roteamento de modelo com a API de Respostas
+
+â use uma Ãºnica API para rotear para qualquer modelo automaticamente ou por nome.
+
+Pontos de extremidade do agente A2A (versÃ£o prÃ©via)
+
+â Expor agentes como pontos de extremidade Agent2Agent para que outros agentes possam descobri-los e chamÃ¡-los.
+
+Acesso instantÃ¢neo (versÃ£o prÃ©via)
+
+â chame qualquer modelo com suporte pelo nome sem criar uma implantaÃ§Ã£o primeiro.
+
+Agentes de voz (versÃ£o prÃ©via)
+
+â crie agentes habilitados para voz com agentes hospedados.
+
+â automatizar fluxos de trabalho de agente de vÃ¡rias etapas com rotinas reutilizÃ¡veis.
+
+â Conecte agentes a Microsoft Fabric dados.
+
+â Conectar agentes ao conteÃºdo Microsoft 365.
+
+O que hÃ¡ de novo no Microsoft Foundry
+
+A Foundry dÃ¡ suporte a vÃ¡rias interfaces de desenvolvedor. Use a tabela a seguir para encontrar o ponto de partida certo para seu cenÃ¡rio.
+
+Chamar um modelo a partir do cÃ³digo
+
+InÃ­cio RÃ¡pido: Sua primeira chamada Ã  API
+
+Criar um agente com ferramentas e memÃ³ria
+
+VisÃ£o geral do ServiÃ§o do Agente
+
+Playgrounds do portal da Foundry
+
+Implantar e gerenciar modelos em escala
+
+VisÃ£o geral dos modelos Foundry
+
+Configurar governanÃ§a e seguranÃ§a
+
+Microsoft Foundry atende a trÃªs pÃºblicos primÃ¡rios:
+
+que criam produtos alimentados por IA com agentes, modelos e ferramentas. Comece com o
+
+Engenheiros de ML e cientistas de dados
+
+gerenciam implantaÃ§Ãµes de modelo.
+
+Administradores de TI e engenheiros de plataforma
+
+que governam recursos de IA, impÃµem polÃ­ticas e gerenciam o acesso entre equipes. Consulte
+
+â Criar comportamento de agente colaborativo e execuÃ§Ã£o complexa de fluxo de trabalho usando SDKs para C# e Python.
+
+â conecte mais de 1.400 ferramentas por meio de catÃ¡logos pÃºblicos e privados.
+
+â Retenha e lembre informaÃ§Ãµes contextuais entre interaÃ§Ãµes sem a necessidade de entrada repetida.
+
+IntegraÃ§Ã£o de conhecimento do Foundry IQ
+
+â Respostas de agentes especializados em conteÃºdo corporativo ou da web com respostas fundamentadas em fontes citadas.
+
+â Publique agentes em Microsoft 365, Teams, BizChat ou em implantaÃ§Ãµes de contÃªiner.
+
+â Monitore o desempenho e a governanÃ§a com mÃ©tricas internas e acompanhamento de modelos.
+
+Gerenciamento centralizado de ativos de IA
+
+â gerencie todos os agentes, modelos e ferramentas da seÃ§Ã£o
+
+, incluindo agentes registrados de outras nuvens.
+
+â Suporte completo Ã  autenticaÃ§Ã£o para MCP e A2A, integraÃ§Ã£o com gateway de IA e integraÃ§Ã£o com o Azure Policy.
+
+API e SDKs do Microsoft Foundry
+
+fornece um contrato consistente para a criaÃ§Ã£o de aplicativos agente em diferentes provedores de modelo.
+
+As bibliotecas de cliente do SDK
+
+Microsoft Foundry for VS Code Extension
+
+ajuda a explorar modelos e desenvolver agentes diretamente em seu ambiente de desenvolvimento.
+
+Ã© onde vocÃª gerencia projetos, implanta modelos, compila agentes e monitora seus ativos de IA. Para usar a versÃ£o atual, certifique-se de que a opÃ§Ã£o
+
+Localizar recursos no portal do Foundry
+
+se vocÃª estiver acostumado com o portal do Foundry (clÃ¡ssico) e nÃ£o tiver certeza de onde encontrar as coisas agora.
+
+Para obter detalhes sobre como alternar entre projetos ou localizar recursos criados no Foundry (clÃ¡ssico), consulte
+
+Localizar recursos no portal do Foundry
+
+A plataforma Ã© gratuita para usar e explorar. Os preÃ§os ocorrem no nÃ­vel de implantaÃ§Ã£o. Cada produto na Foundry (modelos, agentes, ferramentas) tem seu prÃ³prio modelo de cobranÃ§a e preÃ§o.
+
+O uso da Foundry tambÃ©m gera custos associados aos serviÃ§os subjacentes. Para saber mais, leia
+
+Planejar e gerenciar custos para Ferramentas de FundiÃ§Ã£o
+
+calculadora de Impacto EconÃ´mico Total para o Foundry
+
+para estimar seu retorno sobre o investimento.
+
+A Foundry estÃ¡ disponÃ­vel na maioria das regiÃµes onde as Ferramentas Foundry estÃ£o disponÃ­veis. Para obter mais informaÃ§Ãµes, consulte
+
+suporte de regiÃ£o para Microsoft Foundry
+
+Quickstart: IntroduÃ§Ã£o ao Microsoft Foundry
+
+InÃ­cio RÃ¡pido: Configurar recursos do Foundry
+
+Acesso instantÃ¢neo a modelos no Microsoft Foundry (versÃ£o prÃ©via)
+
+Utilize o Microsoft Foundry Skill em agentes de codificaÃ§Ã£o
+
+O que hÃ¡ de novo na documentaÃ§Ã£o do Microsoft Foundry?
+
+Precisa de ajuda com este tÃ³pico?
+
+Quer experimentar o Pergunte e aprenda para esclarecer ou guiar vocÃª neste tÃ³pico?

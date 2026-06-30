@@ -1,0 +1,35 @@
+Conceitos de IA para desenvolvedores e profissionais de tecnologia
+
+Aprenda os principais conceitos de IA e terminologia, comeÃ§ando com uma introduÃ§Ã£o bÃ¡sica e, em seguida, mergulhando em cargas de trabalho comuns de IA como:
+
+Processamento de linguagem natural e anÃ¡lise de texto
+
+Antes de iniciar esse roteiro de aprendizagem, vocÃª jÃ¡ deve ter uma compreensÃ£o bÃ¡sica dos conceitos de computaÃ§Ã£o e matemÃ¡tica.
+
+Gostaria de solicitar um cÃ³digo de conquista?
+
+MÃ³dulos neste roteiro de aprendizagem
+
+IntroduÃ§Ã£o aos conceitos de IA
+
+Curioso sobre inteligÃªncia artificial? Quer entender do que se trata tudo isso? Este mÃ³dulo apresenta o mundo da IA.
+
+IntroduÃ§Ã£o Ã  IA gerativa e aos agentes
+
+A IA gera aplicativos que podem criar conteÃºdo, responder perguntas e ajudar nas tarefas. Neste mÃ³dulo, vocÃª explorarÃ¡ os conceitos bÃ¡sicos da IA generativa, incluindo LLMs (grandes modelos de linguagem), prompts e agentes de IA.
+
+IntroduÃ§Ã£o aos conceitos de processamento de linguagem natural
+
+O NLP (processamento de linguagem natural) dÃ¡ suporte a aplicativos que podem analisar texto para inferir significado semÃ¢ntico.
+
+IntroduÃ§Ã£o aos conceitos de fala de IA
+
+Imagine aplicativos e agentes de IA com os quais vocÃª pode conversar. Explore os conceitos por trÃ¡s da fala de IA, incluindo reconhecimento de fala e sÃ­ntese.
+
+IntroduÃ§Ã£o aos conceitos de pesquisa visual computacional
+
+IntroduÃ§Ã£o aos conceitos de pesquisa visual computacional
+
+IntroduÃ§Ã£o aos conceitos de extraÃ§Ã£o de informaÃ§Ãµes alimentados por IA
+
+A extraÃ§Ã£o de informaÃ§Ãµes de IA permite extrair valores de dados de documentos, imagens e outras fontes de dados nÃ£o estruturadas.

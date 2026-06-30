@@ -1,0 +1,137 @@
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+O acesso a essa pÃ¡gina exige autorizaÃ§Ã£o. VocÃª pode tentar
+
+Guia de estudo para o Exame AI-901: Fundamentos de IA do Microsoft Azure
+
+Este guia de estudo explica o que esperar do exame e inclui um resumo dos tÃ³picos que ele pode abranger, alÃ©m de links para recursos adicionais. As informaÃ§Ãµes e os materiais neste documento devem ajudÃ¡-lo a se concentrar nos estudos enquanto vocÃª se prepara para o exame.
+
+Algumas certificaÃ§Ãµes exigem apenas a aprovaÃ§Ã£o de um exame, enquanto outras exigem a aprovaÃ§Ã£o de vÃ¡rios exames.
+
+Microsoft certificaÃ§Ãµes de associado, expert e especialidade expiram anualmente. VocÃª pode renovar passando uma avaliaÃ§Ã£o online
+
+Conectar seu perfil de certificaÃ§Ã£o ao Microsoft Learn permite agendar e renovar exames e compartilhar e imprimir certificados.
+
+PontuaÃ§Ã£o do exame e relatÃ³rios de pontuaÃ§Ã£o
+
+Para ser aprovado, Ã© necessÃ¡rio obter uma pontuaÃ§Ã£o de 700 ou mais.
+
+VocÃª pode explorar o ambiente do exame visitando nosso espaÃ§o de simulaÃ§Ã£o do exame.
+
+Se vocÃª usar dispositivos assistenciais, exigir tempo extra ou precisar de modificaÃ§Ã£o em qualquer parte da experiÃªncia do exame, poderÃ¡ solicitar uma acomodaÃ§Ã£o.
+
+Fazer uma avaliaÃ§Ã£o simulada gratuita
+
+Teste suas habilidades com perguntas prÃ¡ticas para ajudÃ¡-lo a se preparar para o exame.
+
+Nossos exames sÃ£o atualizados periodicamente para refletir as habilidades necessÃ¡rias para executar uma funÃ§Ã£o. IncluÃ­mos duas versÃµes dos objetivos das habilidades avaliadas, dependendo de quando vocÃª farÃ¡ o exame.
+
+A versÃ£o em inglÃªs do exame Ã© sempre atualizada primeiro. Alguns exames sÃ£o traduzidos para outros idiomas e sÃ£o atualizados aproximadamente oito semanas apÃ³s a versÃ£o em inglÃªs ser atualizada. Embora Microsoft faÃ§a todos os esforÃ§os para atualizar os exames localizados, como observado, pode haver momentos em que as versÃµes localizadas de um exame nÃ£o sÃ£o atualizadas neste agendamento. Outros idiomas disponÃ­veis estÃ£o listados na seÃ§Ã£o
+
+. Se o exame nÃ£o estiver disponÃ­vel em seu idioma preferencial, vocÃª poderÃ¡ solicitar mais 30 minutos para concluir o exame.
+
+Os marcadores que seguem cada uma das habilidades medidas destinam-se a ilustrar como estamos avaliando essa habilidade. TÃ³picos relacionados podem ser abordados no exame.
+
+A maioria das perguntas aborda recursos que estÃ£o em disponibilidade geral. O exame poderÃ¡ conter perguntas sobre os recursos de versÃ£o prÃ©via se esses recursos forem comumente usados. VocÃª deve estar familiarizado com APIs REST, SDKs e CLIs.
+
+Habilidades medidas a partir de 15 de abril de 2026
+
+Como candidato para esta CertificaÃ§Ã£o Microsoft, vocÃª estÃ¡ no inÃ­cio de sua carreira no desenvolvimento de soluÃ§Ãµes de IA.
+
+Para este exame, vocÃª deve ter conhecimento conceitual das soluÃ§Ãµes de IA em Azure e as habilidades tÃ©cnicas fundamentais para trabalhar com elas. VocÃª tambÃ©m precisa ter conhecimento de sintaxe de programaÃ§Ã£o Python e tÃ©cnicas de programaÃ§Ã£o e deve estar familiarizado com os recursos do Azure.
+
+Identificar os conceitos e os recursos de IA (40 a 45%)
+
+Implementar soluÃ§Ãµes de IA usando Microsoft Foundry (55 a 60%)
+
+Identificar os conceitos e os recursos de IA (40 a 45%)
+
+Descrever princÃ­pios da IA responsÃ¡vel
+
+Descrever consideraÃ§Ãµes sobre imparcialidade em uma soluÃ§Ã£o de IA
+
+Descrever consideraÃ§Ãµes sobre confiabilidade e seguranÃ§a em uma soluÃ§Ã£o de IA
+
+Descrever consideraÃ§Ãµes sobre privacidade e seguranÃ§a em uma soluÃ§Ã£o de IA
+
+Descrever consideraÃ§Ãµes sobre inclusÃ£o em uma soluÃ§Ã£o de IA
+
+Descrever consideraÃ§Ãµes sobre transparÃªncia em uma soluÃ§Ã£o de IA
+
+Descrever consideraÃ§Ãµes sobre a responsabilidade em uma soluÃ§Ã£o de IA
+
+Identificar componentes e configuraÃ§Ãµes do modelo de IA
+
+Descrever como os modelos de IA gerativos funcionam
+
+Identificar um modelo de IA apropriado, com base em funcionalidades
+
+Identificar as opÃ§Ãµes de implantaÃ§Ã£o de modelo e os parÃ¢metros de configuraÃ§Ã£o apropriados
+
+Identificar cargas de trabalho de IA
+
+Identificar cenÃ¡rios para cargas de trabalho comuns de IA, incluindo IA generativa e agente, anÃ¡lise de texto, fala, pesquisa visual computacional e extraÃ§Ã£o de informaÃ§Ãµes
+
+Descrever tÃ©cnicas comuns de anÃ¡lise de texto, incluindo extraÃ§Ã£o de palavra-chave, detecÃ§Ã£o de entidade, anÃ¡lise de sentimento e resumo
+
+Identificar funcionalidades e capacidades do reconhecimento de fala e da sÃ­ntese de fala
+
+Identificar recursos e funcionalidades de visÃ£o computacional e modelos de geraÃ§Ã£o de imagem
+
+Identificar tÃ©cnicas para extrair informaÃ§Ãµes de texto, imagens, Ã¡udio e vÃ­deos
+
+Implementar soluÃ§Ãµes de IA usando Microsoft Foundry (55 a 60%)
+
+Implementar aplicativos e agentes de IA generativos usando o Foundry
+
+Criar prompts eficazes para o sistema e para o usuÃ¡rio em modelos de IA generativos
+
+Implantar um modelo e interagir com ele no portal do Foundry
+
+Criar um aplicativo cliente de chat leve usando o SDK do Foundry
+
+Criar e testar uma soluÃ§Ã£o de agente Ãºnico no portal do Foundry
+
+Criar um aplicativo cliente leve para um agente
+
+Implementar soluÃ§Ãµes de IA para texto e fala usando o Foundry
+
+Criar um aplicativo leve que inclua anÃ¡lise de texto
+
+Responder aos prompts falados usando um modelo multimodal jÃ¡ implantado
+
+Criar um aplicativo leve usando o Azure Speech in Foundry Tools
+
+Implementar soluÃ§Ãµes de IA com recursos de pesquisa visual computacional e geraÃ§Ã£o de imagem usando o Foundry
+
+Interpretar os dados visuais nos prompts usando um modelo multimodal jÃ¡ implementado
+
+Criar novas saÃ­das visuais usando modelos generativos
+
+Criar um aplicativo leve que inclua recursos de visÃ£o
+
+Implementar soluÃ§Ãµes de IA para extraÃ§Ã£o de informaÃ§Ãµes usando o Foundry
+
+Extrair informaÃ§Ãµes de documentos e formulÃ¡rios usando o Azure Content Understanding nas Ferramentas Foundry
+
+Extrair informaÃ§Ãµes de imagens usando o Content Understanding
+
+Extrair informaÃ§Ãµes de Ã¡udio e vÃ­deo usando o Content Understanding
+
+Criar um aplicativo leve com recursos de extraÃ§Ã£o de informaÃ§Ãµes usando o Content Understanding
+
+Recomendamos que vocÃª treine e tenha experiÃªncia prÃ¡tica antes de fazer o exame. Oferecemos opÃ§Ãµes de auto-estudo e treinamento em sala de aula, bem como links para documentaÃ§Ã£o, sites da comunidade e vÃ­deos.
+
+Links de aprendizado e documentaÃ§Ã£o
+
+Escolha entre caminhos e mÃ³dulos de aprendizagem autodirigidos ou faÃ§a um curso ministrado por instrutor
+
+Tecnologia de processamento de linguagem natural
+
+Microsoft Q& A | Microsoft Docs
+
+InteligÃªncia Artificial e Aprendizado de MÃ¡quina Hub
+
+Microsoft Learn â Microsoft Tech Community
+
+Explore outros shows do Microsoft Learn
